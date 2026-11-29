@@ -4372,8 +4372,8 @@
     "edge": 8.6,
     "pick": "home",
     "pick_label": "MIA +5.5",
-    "outcome": null,
-    "result": null
+    "outcome": "loss",
+    "result": -11.0
    },
    {
     "game": "WAS @ ARI",
@@ -4396,8 +4396,8 @@
     "edge": 5.92,
     "pick": "home",
     "pick_label": "IND +6.0",
-    "outcome": null,
-    "result": null
+    "outcome": "win",
+    "result": -4.0
    },
    {
     "game": "NO @ CIN",
@@ -4408,8 +4408,8 @@
     "edge": -5.36,
     "pick": "away",
     "pick_label": "NO +10.0",
-    "outcome": null,
-    "result": null
+    "outcome": "push",
+    "result": 10.0
    },
    {
     "game": "DEN @ PIT",
@@ -4609,9 +4609,9 @@
     "wind_mph": 16.1,
     "expected_adj": -6.26,
     "gameday": "2026-11-29",
-    "outcome": null,
-    "actual_total": null,
-    "residual": null
+    "outcome": "over",
+    "actual_total": 49.0,
+    "residual": 1.5
    },
    {
     "game": "DEN @ PIT",
