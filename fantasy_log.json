@@ -355,8 +355,8 @@
     "proj": 8.6,
     "actual": null,
     "bar": null,
-    "beat_bar": null,
-    "outcome": null
+    "beat_bar": false,
+    "outcome": "dnp"
    },
    {
     "kind": "waiver",
@@ -364,10 +364,10 @@
     "position": "WR",
     "team": "HOU",
     "proj": 8.43,
-    "actual": null,
-    "bar": null,
-    "beat_bar": null,
-    "outcome": null
+    "actual": 10.5,
+    "bar": 12.2,
+    "beat_bar": false,
+    "outcome": "graded"
    },
    {
     "kind": "waiver",
@@ -375,10 +375,10 @@
     "position": "TE",
     "team": "CIN",
     "proj": 8.27,
-    "actual": null,
-    "bar": null,
-    "beat_bar": null,
-    "outcome": null
+    "actual": 7.4,
+    "bar": 11.6,
+    "beat_bar": false,
+    "outcome": "graded"
    },
    {
     "kind": "waiver",
@@ -386,6 +386,102 @@
     "position": "WR",
     "team": "PIT",
     "proj": 8.17,
+    "actual": 0.0,
+    "bar": 12.2,
+    "beat_bar": false,
+    "outcome": "graded"
+   },
+   {
+    "kind": "waiver",
+    "player": "Malik Washington",
+    "position": "WR",
+    "team": "MIA",
+    "proj": 8.09,
+    "actual": 12.1,
+    "bar": 12.2,
+    "beat_bar": false,
+    "outcome": "graded"
+   },
+   {
+    "kind": "waiver",
+    "player": "Greg Dulcich",
+    "position": "TE",
+    "team": "MIA",
+    "proj": 8.01,
+    "actual": 9.7,
+    "bar": 11.6,
+    "beat_bar": false,
+    "outcome": "graded"
+   },
+   {
+    "kind": "waiver",
+    "player": "Jawhar Jordan",
+    "position": "RB",
+    "team": "HOU",
+    "proj": 7.45,
+    "actual": null,
+    "bar": null,
+    "beat_bar": false,
+    "outcome": "dnp"
+   },
+   {
+    "kind": "waiver",
+    "player": "DeMario Douglas",
+    "position": "WR",
+    "team": "NE",
+    "proj": 7.36,
+    "actual": 22.5,
+    "bar": 12.2,
+    "beat_bar": true,
+    "outcome": "graded"
+   },
+   {
+    "kind": "waiver",
+    "player": "Darnell Washington",
+    "position": "TE",
+    "team": "PIT",
+    "proj": 6.67,
+    "actual": 3.2,
+    "bar": 11.6,
+    "beat_bar": false,
+    "outcome": "graded"
+   }
+  ],
+  "graded": true
+ },
+ "2026-06": {
+  "season": 2026,
+  "week": 6,
+  "generated": "2026-10-18T09:14:47",
+  "recs": [
+   {
+    "kind": "waiver",
+    "player": "Devaughn Vele",
+    "position": "WR",
+    "team": "NO",
+    "proj": 9.85,
+    "actual": null,
+    "bar": null,
+    "beat_bar": null,
+    "outcome": null
+   },
+   {
+    "kind": "waiver",
+    "player": "Germie Bernard",
+    "position": "WR",
+    "team": "PIT",
+    "proj": 9.59,
+    "actual": null,
+    "bar": null,
+    "beat_bar": null,
+    "outcome": null
+   },
+   {
+    "kind": "waiver",
+    "player": "Tre Tucker",
+    "position": "WR",
+    "team": "LV",
+    "proj": 9.37,
     "actual": null,
     "bar": null,
     "beat_bar": null,
@@ -396,7 +492,40 @@
     "player": "Malik Washington",
     "position": "WR",
     "team": "MIA",
-    "proj": 8.09,
+    "proj": 9.15,
+    "actual": null,
+    "bar": null,
+    "beat_bar": null,
+    "outcome": null
+   },
+   {
+    "kind": "waiver",
+    "player": "Albert Okwuegbunam",
+    "position": "TE",
+    "team": "LV",
+    "proj": 8.6,
+    "actual": null,
+    "bar": null,
+    "beat_bar": null,
+    "outcome": null
+   },
+   {
+    "kind": "waiver",
+    "player": "Mike Gesicki",
+    "position": "TE",
+    "team": "CIN",
+    "proj": 7.94,
+    "actual": null,
+    "bar": null,
+    "beat_bar": null,
+    "outcome": null
+   },
+   {
+    "kind": "waiver",
+    "player": "Zach Ertz",
+    "position": "TE",
+    "team": "PHI",
+    "proj": 7.01,
     "actual": null,
     "bar": null,
     "beat_bar": null,
@@ -407,40 +536,7 @@
     "player": "Greg Dulcich",
     "position": "TE",
     "team": "MIA",
-    "proj": 8.01,
-    "actual": null,
-    "bar": null,
-    "beat_bar": null,
-    "outcome": null
-   },
-   {
-    "kind": "waiver",
-    "player": "Jawhar Jordan",
-    "position": "RB",
-    "team": "HOU",
-    "proj": 7.45,
-    "actual": null,
-    "bar": null,
-    "beat_bar": null,
-    "outcome": null
-   },
-   {
-    "kind": "waiver",
-    "player": "DeMario Douglas",
-    "position": "WR",
-    "team": "NE",
-    "proj": 7.36,
-    "actual": null,
-    "bar": null,
-    "beat_bar": null,
-    "outcome": null
-   },
-   {
-    "kind": "waiver",
-    "player": "Darnell Washington",
-    "position": "TE",
-    "team": "PIT",
-    "proj": 6.67,
+    "proj": 6.96,
     "actual": null,
     "bar": null,
     "beat_bar": null,
