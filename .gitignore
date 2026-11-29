@@ -65,3 +65,6 @@ newsletter_out/*
 
 # Play-by-play cache for nba_shot_eval.py (re-downloadable, ~600 files a season)
 pbp_cache/
+
+# Play-by-play cache for nfl_market_model.py (re-downloadable from nflverse)
+.cache/
