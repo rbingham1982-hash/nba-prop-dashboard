@@ -4133,11 +4133,11 @@
   "outcome": null,
   "winner": null,
   "last": {
-   "home_odds": 106,
-   "away_odds": -124,
-   "home_prob": 0.4672
+   "home_odds": 112,
+   "away_odds": -132,
+   "home_prob": 0.4533
   },
-  "last_seen": "2026-11-28T16:43:05"
+  "last_seen": "2026-11-28T18:43:09"
  },
  "BKN @ CHA|2026-11-28T23:10": {
   "label": "BKN @ CHA",
@@ -4248,11 +4248,11 @@
   "outcome": null,
   "winner": null,
   "last": {
-   "home_odds": 168,
-   "away_odds": -200,
-   "home_prob": 0.3589
+   "home_odds": 156,
+   "away_odds": -186,
+   "home_prob": 0.3752
   },
-  "last_seen": "2026-11-28T16:43:05"
+  "last_seen": "2026-11-28T18:43:09"
  },
  "BOS @ OKC|2026-11-28T07:59": {
   "label": "BOS @ OKC",
@@ -4345,5 +4345,120 @@
    "home_prob": 0.5287
   },
   "last_seen": "2026-11-28T16:43:05"
+ },
+ "ORL @ DEN|2026-11-29T00:51": {
+  "label": "ORL @ DEN",
+  "home_name": "Denver Nuggets",
+  "away_name": "Orlando Magic",
+  "start_time": "2026-11-29T00:51:00.000Z",
+  "luck_home": -0.46,
+  "luck_away": 2.1,
+  "bet": "home",
+  "first_seen": "2026-11-28T18:43:09",
+  "first": {
+   "home_odds": 210,
+   "away_odds": -330,
+   "home_prob": 0.2959
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": 210,
+   "away_odds": -330,
+   "home_prob": 0.2959
+  },
+  "last_seen": "2026-11-28T18:43:09"
+ },
+ "BOS @ OKC|2026-11-29T01:03": {
+  "label": "BOS @ OKC",
+  "home_name": "Oklahoma City Thunder",
+  "away_name": "Boston Celtics",
+  "start_time": "2026-11-29T01:03:00.000Z",
+  "luck_home": 0.5,
+  "luck_away": -3.19,
+  "bet": "away",
+  "first_seen": "2026-11-28T18:43:09",
+  "first": {
+   "home_odds": -105,
+   "away_odds": -135,
+   "home_prob": 0.4713
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -105,
+   "away_odds": -135,
+   "home_prob": 0.4713
+  },
+  "last_seen": "2026-11-28T18:43:09"
+ },
+ "LAL @ OKC|2026-11-29T01:07": {
+  "label": "LAL @ OKC",
+  "home_name": "Oklahoma City Thunder",
+  "away_name": "Los Angeles Lakers",
+  "start_time": "2026-11-29T01:07:00.000Z",
+  "luck_home": 0.5,
+  "luck_away": -2.41,
+  "bet": "away",
+  "first_seen": "2026-11-28T18:43:09",
+  "first": {
+   "home_odds": -135,
+   "away_odds": -105,
+   "home_prob": 0.5287
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -135,
+   "away_odds": -105,
+   "home_prob": 0.5287
+  },
+  "last_seen": "2026-11-28T18:43:09"
+ },
+ "DEN @ ORL|2026-11-29T01:19": {
+  "label": "DEN @ ORL",
+  "home_name": "Orlando Magic",
+  "away_name": "Denver Nuggets",
+  "start_time": "2026-11-29T01:19:00.000Z",
+  "luck_home": 2.1,
+  "luck_away": -0.46,
+  "bet": "away",
+  "first_seen": "2026-11-28T18:43:09",
+  "first": {
+   "home_odds": -135,
+   "away_odds": -105,
+   "home_prob": 0.5287
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -135,
+   "away_odds": -105,
+   "home_prob": 0.5287
+  },
+  "last_seen": "2026-11-28T18:43:09"
+ },
+ "OKC @ BOS|2026-11-29T01:27": {
+  "label": "OKC @ BOS",
+  "home_name": "Boston Celtics",
+  "away_name": "Oklahoma City Thunder",
+  "start_time": "2026-11-29T01:27:00.000Z",
+  "luck_home": -3.19,
+  "luck_away": 0.5,
+  "bet": "home",
+  "first_seen": "2026-11-28T18:43:09",
+  "first": {
+   "home_odds": 100,
+   "away_odds": -140,
+   "home_prob": 0.4615
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": 100,
+   "away_odds": -140,
+   "home_prob": 0.4615
+  },
+  "last_seen": "2026-11-28T18:43:09"
  }
 }
