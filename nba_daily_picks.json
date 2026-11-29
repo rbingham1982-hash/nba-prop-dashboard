@@ -6347,9 +6347,9 @@
     "edge": 6.61,
     "pick": "away",
     "pick_label": "PHI +13.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 131,
+    "away_pts": 93,
     "published": false
    },
    {
@@ -6364,9 +6364,9 @@
     "edge": 2.99,
     "pick": "home",
     "pick_label": "CHI +1.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 108,
+    "away_pts": 107,
     "published": true
    },
    {
@@ -6381,9 +6381,9 @@
     "edge": 2.89,
     "pick": "away",
     "pick_label": "BKN +6.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 116,
+    "away_pts": 118,
     "published": true
    },
    {
@@ -6398,9 +6398,9 @@
     "edge": 1.48,
     "pick": "home",
     "pick_label": "MIL +12.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 119,
+    "away_pts": 111,
     "published": false
    }
   ],
@@ -6420,8 +6420,8 @@
     "implied_prob": 0.6781,
     "blended_prob": 0.6781,
     "edge": -0.0295,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 2.0
    },
    {
     "player": "Isaac Okoro",
@@ -6435,8 +6435,8 @@
     "implied_prob": 0.6384,
     "blended_prob": 0.6384,
     "edge": -0.0055,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 2.0
    },
    {
     "player": "Tari Eason",
@@ -6450,8 +6450,8 @@
     "implied_prob": 0.6317,
     "blended_prob": 0.6317,
     "edge": -0.206,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 4.0
    },
    {
     "player": "Obi Toppin",
@@ -6465,8 +6465,8 @@
     "implied_prob": 0.5581,
     "blended_prob": 0.5581,
     "edge": 0.089,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 15.0
    },
    {
     "player": "Andrew Nembhard",
@@ -6480,8 +6480,8 @@
     "implied_prob": 0.5539,
     "blended_prob": 0.5539,
     "edge": 0.0761,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 19.0
    }
   ],
   "parlay_withheld_price": {
