@@ -9405,7 +9405,7 @@
    "home_odds": -240,
    "away_odds": 198
   },
-  "last_seen": "2026-11-29T15:40:31"
+  "last_seen": "2026-11-29T16:11:10"
  },
  "SAS @ DAL|2026-12-05T02:40": {
   "label": "SAS @ DAL",
@@ -9429,7 +9429,7 @@
    "home_odds": 260,
    "away_odds": -320
   },
-  "last_seen": "2026-11-29T15:40:31"
+  "last_seen": "2026-11-29T16:11:10"
  },
  "LAL @ BOS|2026-11-28T23:27": {
   "label": "LAL @ BOS",
@@ -9525,7 +9525,7 @@
    "home_odds": -210,
    "away_odds": 176
   },
-  "last_seen": "2026-11-29T15:40:31"
+  "last_seen": "2026-11-29T16:11:10"
  },
  "ORL @ DEN|2026-11-29T00:51": {
   "label": "ORL @ DEN",
@@ -9592,12 +9592,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.8282,
-   "odds": -620,
-   "home_odds": -620,
-   "away_odds": 460
+   "fav_prob": 0.8448,
+   "odds": -720,
+   "home_odds": -720,
+   "away_odds": 520
   },
-  "last_seen": "2026-11-29T15:40:31"
+  "last_seen": "2026-11-29T16:11:10"
  },
  "MIN @ SAC|2026-11-30T02:10": {
   "label": "MIN @ SAC",
@@ -9621,7 +9621,7 @@
    "home_odds": 300,
    "away_odds": -375
   },
-  "last_seen": "2026-11-29T15:40:31"
+  "last_seen": "2026-11-29T16:11:10"
  },
  "TOR @ BKN|2026-11-29T07:39": {
   "label": "TOR @ BKN",
@@ -9694,5 +9694,29 @@
    "away_odds": -300
   },
   "last_seen": "2026-11-29T15:40:31"
+ },
+ "BOS @ LAL|2026-11-29T22:27": {
+  "label": "BOS @ LAL",
+  "home_name": "Los Angeles Lakers",
+  "away_name": "Boston Celtics",
+  "start_time": "2026-11-29T22:27:00.000Z",
+  "first_seen": "2026-11-29T16:11:10",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.6832,
+   "odds": -290,
+   "home_odds": -290,
+   "away_odds": 190
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.6832,
+   "odds": -290,
+   "home_odds": -290,
+   "away_odds": 190
+  },
+  "last_seen": "2026-11-29T16:11:10"
  }
 }
