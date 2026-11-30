@@ -743,10 +743,13 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "first_seen": "2026-11-17T19:42:14",
   "first_line": 2.5,
-  "outcome": null,
+  "outcome": "graded",
   "last_line": 1.5,
   "last_odds": -115,
-  "last_seen": "2026-11-29T01:37:05"
+  "last_seen": "2026-11-29T01:37:05",
+  "margin": 3.0,
+  "last_result": "win",
+  "first_result": "win"
  },
  "Carolina Panthers @ Tampa Bay Buccaneers|2026-12-01T01:16": {
   "dog": "Carolina Panthers",
@@ -758,8 +761,8 @@
   "first_line": 1.5,
   "outcome": null,
   "last_line": 3.0,
-  "last_odds": -104,
-  "last_seen": "2026-11-29T19:25:37"
+  "last_odds": 100,
+  "last_seen": "2026-11-30T02:34:13"
  },
  "Pittsburgh Steelers @ Philadelphia Eagles|2026-11-22T18:01": {
   "dog": "Philadelphia Eagles",
@@ -803,8 +806,8 @@
   "first_line": 1.5,
   "outcome": null,
   "last_line": 1.5,
-  "last_odds": -115,
-  "last_seen": "2026-11-29T19:25:37"
+  "last_odds": -110,
+  "last_seen": "2026-11-30T02:34:13"
  },
  "Jacksonville Jaguars @ Chicago Bears|2026-12-06T18:01": {
   "dog": "Jacksonville Jaguars",
@@ -816,8 +819,8 @@
   "first_line": 2.5,
   "outcome": null,
   "last_line": 3.5,
-  "last_odds": -105,
-  "last_seen": "2026-11-29T19:25:37"
+  "last_odds": -114,
+  "last_seen": "2026-11-30T02:34:13"
  },
  "Detroit Lions @ Atlanta Falcons|2026-12-06T18:01": {
   "dog": "Atlanta Falcons",
@@ -830,7 +833,7 @@
   "outcome": null,
   "last_line": 4.5,
   "last_odds": -115,
-  "last_seen": "2026-11-29T19:25:37"
+  "last_seen": "2026-11-30T02:34:13"
  },
  "Philadelphia Eagles @ Arizona Cardinals|2026-12-06T21:06": {
   "dog": "Arizona Cardinals",
@@ -843,7 +846,7 @@
   "outcome": null,
   "last_line": 3.5,
   "last_odds": -115,
-  "last_seen": "2026-11-29T19:25:37"
+  "last_seen": "2026-11-30T02:34:13"
  },
  "Houston Texans @ Pittsburgh Steelers|2026-12-07T01:21": {
   "dog": "Pittsburgh Steelers",
@@ -855,7 +858,7 @@
   "first_line": 3.0,
   "outcome": null,
   "last_line": 3.0,
-  "last_odds": -110,
-  "last_seen": "2026-11-29T19:25:37"
+  "last_odds": -115,
+  "last_seen": "2026-11-30T02:34:13"
  }
 }

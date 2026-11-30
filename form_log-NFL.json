@@ -62388,7 +62388,7 @@
   "start_time": "2026-11-27T20:01:00.000Z",
   "game_day": "2026-11-27",
   "logged_at": "2026-11-23T22:22:01",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "bo nix|Passing TDs|1.5|35610249": {
@@ -62718,7 +62718,7 @@
   "start_time": "2026-11-27T20:01:00.000Z",
   "game_day": "2026-11-27",
   "logged_at": "2026-11-23T22:22:01",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "dalton kincaid|Receiving Yards|45.5|35607552": {
@@ -62806,8 +62806,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T04:00:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 4.0
  },
  "aj barner|Receiving Yards|23.5|36331655": {
   "player": "AJ Barner",
@@ -62828,8 +62828,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T04:00:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 16.0
  },
  "cooper kupp|Receptions|2.5|36331655": {
   "player": "Cooper Kupp",
@@ -62850,8 +62850,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T04:00:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 4.0
  },
  "joe milton|Passing TDs|0.5|35599534": {
   "player": "Joe Milton III",
@@ -63268,8 +63268,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "cj stroud|Passing Yards|255.5|36331650": {
   "player": "C.J. Stroud",
@@ -63290,8 +63290,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 346.0
  },
  "sam darnold|Passing Yards|230.5|36331655": {
   "player": "Sam Darnold",
@@ -63312,8 +63312,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 211.0
  },
  "sam darnold|Passing TDs|1.5|36331655": {
   "player": "Sam Darnold",
@@ -63334,8 +63334,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 2.0
  },
  "jadarian price|Receiving Yards|9.5|36331655": {
   "player": "Jadarian Price",
@@ -63356,8 +63356,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 7.0
  },
  "jadarian price|Receptions|1.5|36331655": {
   "player": "Jadarian Price",
@@ -63378,8 +63378,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "kirk cousins|Passing Yards|249.5|36331656": {
   "player": "Kirk Cousins",
@@ -63400,8 +63400,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 186.0
  },
  "tj hockenson|Receptions|4.5|36331656": {
   "player": "T.J. Hockenson",
@@ -63422,8 +63422,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 5.0
  },
  "jauan jennings|Receiving Yards|30.5|36331656": {
   "player": "Jauan Jennings",
@@ -63444,8 +63444,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 10.0
  },
  "drake london|Receiving Yards|67.5|36331656": {
   "player": "Drake London",
@@ -63466,8 +63466,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 108.0
  },
  "tj hockenson|Receiving Yards|44.5|36331656": {
   "player": "T.J. Hockenson",
@@ -63488,8 +63488,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 73.0
  },
  "bijan robinson|Receiving Yards|19.5|36331656": {
   "player": "Bijan Robinson",
@@ -63510,8 +63510,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 32.0
  },
  "justin jefferson|Receptions|6.5|36331656": {
   "player": "Justin Jefferson",
@@ -63532,8 +63532,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "drake london|Receptions|5.5|36331656": {
   "player": "Drake London",
@@ -63554,8 +63554,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 6.0
  },
  "kyle pitts|Receiving Yards|25.5|36331656": {
   "player": "Kyle Pitts",
@@ -63576,8 +63576,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 19.0
  },
  "aaron jones|Receptions|1.5|36331656": {
   "player": "Aaron Jones",
@@ -63598,8 +63598,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 3.0
  },
  "jauan jennings|Receptions|2.5|36331656": {
   "player": "Jauan Jennings",
@@ -63620,8 +63620,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "justin jefferson|Receiving Yards|85.5|36331656": {
   "player": "Justin Jefferson",
@@ -63642,8 +63642,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "tai felton|Receptions|2.5|36331656": {
   "player": "Tai Felton",
@@ -63664,8 +63664,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "jordan mason|Rushing Yards|57.5|36331656": {
   "player": "Jordan Mason",
@@ -63686,8 +63686,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 58.0
  },
  "bijan robinson|Rushing Yards|75.5|36331656": {
   "player": "Bijan Robinson",
@@ -63708,8 +63708,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 151.0
  },
  "aaron jones|Rushing Yards|37.5|36331656": {
   "player": "Aaron Jones",
@@ -63730,8 +63730,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-24T21:06:52",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 40.0
  },
  "baker mayfield|Passing TDs|1.5|36331659": {
   "player": "Baker Mayfield",
@@ -64346,8 +64346,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T02:44:03",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 141.0
  },
  "tyler shough|Passing TDs|1.5|36331649": {
   "player": "Tyler Shough",
@@ -64368,8 +64368,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T02:44:03",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "tyler shough|Passing Yards|242.5|36331649": {
   "player": "Tyler Shough",
@@ -64390,8 +64390,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T02:44:03",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 238.0
  },
  "jj mccarthy|Passing TDs|1.5|36331652": {
   "player": "J.J McCarthy",
@@ -64412,8 +64412,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T02:44:03",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "jauan jennings|Receiving Yards|29.5|36331656": {
   "player": "Jauan Jennings",
@@ -64434,8 +64434,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T02:44:03",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 10.0
  },
  "darius cooper|Receiving Yards|30.5|35599534": {
   "player": "Darius Cooper",
@@ -64896,8 +64896,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 238.0
  },
  "chris olave|Receiving Yards|70.5|36331649": {
   "player": "Chris Olave",
@@ -64918,8 +64918,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 129.0
  },
  "mike gesicki|Receptions|2.5|36331649": {
   "player": "Mike Gesicki",
@@ -64940,8 +64940,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "mike gesicki|Receiving Yards|23.5|36331649": {
   "player": "Mike Gesicki",
@@ -64962,8 +64962,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 11.0
  },
  "tee higgins|Receiving Yards|68.5|36331649": {
   "player": "Tee Higgins",
@@ -65006,8 +65006,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 5.0
  },
  "devaughn vele|Receptions|3.5|36331649": {
   "player": "Devaughn Vele",
@@ -65028,8 +65028,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 3.0
  },
  "travis etienne|Receiving Yards|13.5|36331649": {
   "player": "Travis Etienne",
@@ -65050,8 +65050,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 22.0
  },
  "samaje perine|Rushing Yards|26.5|36331649": {
   "player": "Samaje Perine",
@@ -65072,8 +65072,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 64.0
  },
  "travis etienne|Rushing Yards|48.5|36331649": {
   "player": "Travis Etienne",
@@ -65094,8 +65094,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 47.0
  },
  "cj stroud|Passing Yards|257.5|36331650": {
   "player": "C.J. Stroud",
@@ -65116,8 +65116,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 346.0
  },
  "xavier hutchinson|Receiving Yards|28.5|36331650": {
   "player": "Xavier Hutchinson",
@@ -65138,8 +65138,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 11.0
  },
  "marvin harrison|Receiving Yards|21.5|36331650": {
   "player": "Marvin Harrison Jr.",
@@ -65160,8 +65160,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 63.0
  },
  "zay flowers|Receiving Yards|74.5|36331650": {
   "player": "Zay Flowers",
@@ -65182,8 +65182,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 110.0
  },
  "josh cuevas|Receptions|1.5|36331650": {
   "player": "Josh Cuevas",
@@ -65226,8 +65226,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 6.0
  },
  "woody marks|Receptions|1.5|36331650": {
   "player": "Woody Marks",
@@ -65248,8 +65248,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 4.0
  },
  "derrick henry|Receiving Yards|7.5|36331650": {
   "player": "Derrick Henry",
@@ -65270,8 +65270,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 3.0
  },
  "zay flowers|Receptions|6.5|36331650": {
   "player": "Zay Flowers",
@@ -65292,8 +65292,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 5.0
  },
  "rashod bateman|Receptions|2.5|36331650": {
   "player": "Rashod Bateman",
@@ -65314,8 +65314,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "dalton schultz|Receptions|2.5|36331650": {
   "player": "Dalton Schultz",
@@ -65336,8 +65336,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 3.0
  },
  "rashod bateman|Receiving Yards|35.5|36331650": {
   "player": "Rashod Bateman",
@@ -65358,8 +65358,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "mark andrews|Receiving Yards|22.5|36331650": {
   "player": "Mark Andrews",
@@ -65380,8 +65380,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 20.0
  },
  "david montgomery|Rushing Yards|44.5|36331650": {
   "player": "David Montgomery",
@@ -65402,8 +65402,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 35.0
  },
  "derrick henry|Rushing Yards|54.5|36331650": {
   "player": "Derrick Henry",
@@ -65424,8 +65424,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 83.0
  },
  "deshaun watson|Passing TDs|1.5|36331651": {
   "player": "Deshaun Watson",
@@ -65446,8 +65446,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "kc concepcion|Receiving Yards|47.5|36331651": {
   "player": "KC Concepcion",
@@ -65468,8 +65468,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 62.0
  },
  "denzel boston|Receiving Yards|48.5|36331651": {
   "player": "Denzel Boston",
@@ -65512,8 +65512,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 5.0
  },
  "tre tucker|Receptions|2.5|36331651": {
   "player": "Tre Tucker",
@@ -65534,8 +65534,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "quinshon judkins|Rushing Yards|56.5|36331651": {
   "player": "Quinshon Judkins",
@@ -65556,8 +65556,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 42.0
  },
  "dylan sampson|Rushing Yards|18.5|36331651": {
   "player": "Dylan Sampson",
@@ -65578,8 +65578,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 11.0
  },
  "ashton jeanty|Rushing Yards|42.5|36331651": {
   "player": "Ashton Jeanty",
@@ -65600,8 +65600,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 42.0
  },
  "mike washington|Rushing Yards|32.5|36331651": {
   "player": "Mike Washington Jr.",
@@ -65622,8 +65622,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 19.0
  },
  "kc concepcion|Rushing Yards|3.5|36331651": {
   "player": "KC Concepcion",
@@ -65644,8 +65644,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "anthony gould|Receiving Yards|17.5|36331652": {
   "player": "Anthony Gould",
@@ -65666,8 +65666,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 61.0
  },
  "malik nabers|Receiving Yards|63.5|36331652": {
   "player": "Malik Nabers",
@@ -65688,8 +65688,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 77.0
  },
  "darnell mooney|Receiving Yards|17.5|36331652": {
   "player": "Darnell Mooney",
@@ -65710,8 +65710,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": -2.0
  },
  "darnell mooney|Receptions|1.5|36331652": {
   "player": "Darnell Mooney",
@@ -65732,8 +65732,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "laquon treadwell|Receiving Yards|21.5|36331652": {
   "player": "Laquon Treadwell",
@@ -65754,8 +65754,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 12.0
  },
  "laquon treadwell|Receptions|1.5|36331652": {
   "player": "Laquon Treadwell",
@@ -65776,8 +65776,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "deion burks|Receiving Yards|17.5|36331652": {
   "player": "Deion Burks",
@@ -65798,8 +65798,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 17.0
  },
  "anthony gould|Receptions|1.5|36331652": {
   "player": "Anthony Gould",
@@ -65820,8 +65820,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "deion burks|Receptions|1.5|36331652": {
   "player": "Deion Burks",
@@ -65842,8 +65842,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "tyler warren|Receiving Yards|28.5|36331652": {
   "player": "Tyler Warren",
@@ -65864,8 +65864,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 63.0
  },
  "cam skattebo|Receptions|2.5|36331652": {
   "player": "Cam Skattebo",
@@ -65886,8 +65886,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "ashton dulin|Receptions|1.5|36331652": {
   "player": "Ashton Dulin",
@@ -65908,8 +65908,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "cam skattebo|Receiving Yards|15.5|36331652": {
   "player": "Cam Skattebo",
@@ -65930,8 +65930,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 10.0
  },
  "cam skattebo|Rushing Yards|74.5|36331652": {
   "player": "Cam Skattebo",
@@ -65952,8 +65952,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 53.0
  },
  "jonathan taylor|Rushing Yards|69.5|36331652": {
   "player": "Jonathan Taylor",
@@ -65974,8 +65974,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 133.0
  },
  "geno smith|Passing Yards|204.5|36331653": {
   "player": "Geno Smith",
@@ -65996,8 +65996,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 243.0
  },
  "garrett wilson|Receiving Yards|53.5|36331653": {
   "player": "Garrett Wilson",
@@ -66018,8 +66018,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 94.0
  },
  "malik washington|Receptions|3.5|36331653": {
   "player": "Malik Washington",
@@ -66040,8 +66040,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 2.0
  },
  "chris bell|Receiving Yards|14.5|36331653": {
   "player": "Chris Bell",
@@ -66062,8 +66062,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 24.0
  },
  "kenyon sadiq|Receptions|1.5|36331653": {
   "player": "Kenyon Sadiq",
@@ -66084,8 +66084,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 2.0
  },
  "chris bell|Receptions|1.5|36331653": {
   "player": "Chris Bell",
@@ -66106,8 +66106,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 3.0
  },
  "greg dulcich|Receiving Yards|24.5|36331653": {
   "player": "Greg Dulcich",
@@ -66128,8 +66128,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 48.0
  },
  "caleb douglas|Receptions|3.5|36331653": {
   "player": "Caleb Douglas",
@@ -66150,8 +66150,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 3.0
  },
  "garrett wilson|Receptions|4.5|36331653": {
   "player": "Garrett Wilson",
@@ -66172,8 +66172,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 4.0
  },
  "ollie gordon|Receptions|2.5|36331653": {
   "player": "Ollie Gordon II",
@@ -66194,8 +66194,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 7.0
  },
  "adonai mitchell|Receiving Yards|38.5|36331653": {
   "player": "Adonai Mitchell",
@@ -66216,8 +66216,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 65.0
  },
  "adonai mitchell|Receptions|2.5|36331653": {
   "player": "Adonai Mitchell",
@@ -66238,8 +66238,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 3.0
  },
  "greg dulcich|Receptions|2.5|36331653": {
   "player": "Greg Dulcich",
@@ -66260,8 +66260,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 7.0
  },
  "ollie gordon|Receiving Yards|10.5|36331653": {
   "player": "Ollie Gordon II",
@@ -66282,8 +66282,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 48.0
  },
  "breece hall|Rushing Yards|59.5|36331653": {
   "player": "Breece Hall",
@@ -66304,8 +66304,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 23.0
  },
  "jaylen wright|Rushing Yards|10.5|36331653": {
   "player": "Jaylen Wright",
@@ -66326,8 +66326,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "brian thomas|Receiving Yards|18.5|36331654": {
   "player": "Brian Thomas Jr.",
@@ -66348,8 +66348,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 7.0
  },
  "brenton strange|Receiving Yards|28.5|36331654": {
   "player": "Brenton Strange",
@@ -66370,8 +66370,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 58.0
  },
  "parker washington|Receiving Yards|70.5|36331654": {
   "player": "Parker Washington",
@@ -66414,8 +66414,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 6.0
  },
  "chimere dike|Receiving Yards|27.5|36331654": {
   "player": "Chimere Dike",
@@ -66436,8 +66436,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 27.0
  },
  "parker washington|Receptions|4.5|36331654": {
   "player": "Parker Washington",
@@ -66480,8 +66480,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 58.0
  },
  "brenton strange|Receptions|2.5|36331654": {
   "player": "Brenton Strange",
@@ -66502,8 +66502,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 5.0
  },
  "brian thomas|Receptions|1.5|36331654": {
   "player": "Brian Thomas Jr.",
@@ -66524,8 +66524,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "josh cameron|Receptions|2.5|36331654": {
   "player": "Josh Cameron",
@@ -66546,8 +66546,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 5.0
  },
  "cam ward|Rushing Yards|7.5|36331654": {
   "player": "Cam Ward",
@@ -66568,8 +66568,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 43.0
  },
  "sam darnold|Passing Yards|227.5|36331655": {
   "player": "Sam Darnold",
@@ -66590,8 +66590,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 211.0
  },
  "jauan jennings|Receiving Yards|28.5|36331656": {
   "player": "Jauan Jennings",
@@ -66612,8 +66612,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 10.0
  },
  "jayden daniels|Passing TDs|1.5|36331657": {
   "player": "Jayden Daniels",
@@ -66634,8 +66634,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "simi fehoko|Receiving Yards|19.5|36331657": {
   "player": "Simi Fehoko",
@@ -66656,8 +66656,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 49.0
  },
  "antonio williams|Receptions|3.5|36331657": {
   "player": "Antonio Williams",
@@ -66678,8 +66678,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 4.0
  },
  "zay jones|Receptions|1.5|36331657": {
   "player": "Zay Jones",
@@ -66700,8 +66700,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "stefon diggs|Receptions|4.5|36331657": {
   "player": "Stefon Diggs",
@@ -66722,8 +66722,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 7.0
  },
  "bam knight|Receptions|1.5|36331657": {
   "player": "Bam Knight",
@@ -66744,8 +66744,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "simi fehoko|Receptions|1.5|36331657": {
   "player": "Simi Fehoko",
@@ -66766,8 +66766,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 4.0
  },
  "trey mcbride|Receiving Yards|59.5|36331657": {
   "player": "Trey McBride",
@@ -66788,8 +66788,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 67.0
  },
  "tyler allgeier|Rushing Yards|32.5|36331657": {
   "player": "Tyler Allgeier",
@@ -66810,8 +66810,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 83.0
  },
  "jacory croskey-merritt|Rushing Yards|53.5|36331657": {
   "player": "Jacory Croskey-Merritt",
@@ -66832,8 +66832,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 14.0
  },
  "jayden daniels|Rushing Yards|31.5|36331657": {
   "player": "Jayden Daniels",
@@ -66854,8 +66854,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 27.0
  },
  "eli raridon|Receptions|1.5|36331658": {
   "player": "Eli Raridon",
@@ -66876,8 +66876,8 @@
   "start_time": "2026-11-29T21:06:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 3.0
  },
  "eli raridon|Receiving Yards|16.5|36331658": {
   "player": "Eli Raridon",
@@ -66898,8 +66898,8 @@
   "start_time": "2026-11-29T21:06:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 69.0
  },
  "rhamondre stevenson|Receiving Yards|13.5|36331658": {
   "player": "Rhamondre Stevenson",
@@ -66920,8 +66920,8 @@
   "start_time": "2026-11-29T21:06:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 31.0
  },
  "omarion hampton|Rushing Yards|66.5|36331658": {
   "player": "Omarion Hampton",
@@ -66942,8 +66942,8 @@
   "start_time": "2026-11-29T21:06:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-25T20:18:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 100.0
  },
  "chris godwin|Receiving Yards|21.5|36331659": {
   "player": "Chris Godwin",
@@ -67008,8 +67008,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-26T02:28:53",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 14.0
  },
  "omarion hampton|Rushing Yards|64.5|36331658": {
   "player": "Omarion Hampton",
@@ -67030,8 +67030,8 @@
   "start_time": "2026-11-29T21:06:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-26T02:28:53",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 100.0
  },
  "troy franklin|Receiving Yards|4.5|35610249": {
   "player": "Troy Franklin",
@@ -67118,8 +67118,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-26T20:18:05",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 77.0
  },
  "cam skattebo|Rushing Yards|75.5|36331652": {
   "player": "Cam Skattebo",
@@ -67140,8 +67140,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-26T20:18:05",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 53.0
  },
  "travis hunter|Receiving Yards|7.5|36331654": {
   "player": "Travis Hunter",
@@ -67162,8 +67162,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-26T20:18:05",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 29.0
  },
  "parker washington|Receiving Yards|68.5|36331654": {
   "player": "Parker Washington",
@@ -67206,8 +67206,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-26T20:18:05",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 27.0
  },
  "josh cameron|Receiving Yards|26.5|36331654": {
   "player": "Josh Cameron",
@@ -67228,8 +67228,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-26T20:18:05",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 58.0
  },
  "travis hunter|Receptions|1.5|36331654": {
   "player": "Travis Hunter",
@@ -67250,8 +67250,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-26T20:18:05",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 2.0
  },
  "calvin ridley|Receiving Yards|13.5|36331654": {
   "player": "Calvin Ridley",
@@ -67272,8 +67272,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-26T20:18:05",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 9.0
  },
  "calvin ridley|Receptions|1.5|36331654": {
   "player": "Calvin Ridley",
@@ -67294,8 +67294,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-26T20:18:05",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "omarion hampton|Rushing Yards|63.5|36331658": {
   "player": "Omarion Hampton",
@@ -67316,8 +67316,8 @@
   "start_time": "2026-11-29T21:06:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-26T20:18:05",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 100.0
  },
  "jalen coker|Receiving Yards|44.5|36331659": {
   "player": "Jalen Coker",
@@ -67382,8 +67382,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T02:43:18",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 7.0
  },
  "tyler shough|Passing Yards|233.5|36331649": {
   "player": "Tyler Shough",
@@ -67404,8 +67404,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 238.0
  },
  "tee higgins|Receiving Yards|66.5|36331649": {
   "player": "Tee Higgins",
@@ -67448,8 +67448,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 9.0
  },
  "samaje perine|Receptions|1.5|36331649": {
   "player": "Samaje Perine",
@@ -67470,8 +67470,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "noah fant|Receptions|2.5|36331649": {
   "player": "Noah Fant",
@@ -67492,8 +67492,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "samaje perine|Rushing Yards|27.5|36331649": {
   "player": "Samaje Perine",
@@ -67514,8 +67514,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 64.0
  },
  "marvin harrison|Receiving Yards|25.5|36331650": {
   "player": "Marvin Harrison Jr.",
@@ -67536,8 +67536,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 63.0
  },
  "marvin harrison|Receptions|2.5|36331650": {
   "player": "Marvin Harrison Jr.",
@@ -67558,8 +67558,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 4.0
  },
  "derrick henry|Receptions|2.5|36331650": {
   "player": "Derrick Henry",
@@ -67580,8 +67580,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "derrick henry|Receiving Yards|8.5|36331650": {
   "player": "Derrick Henry",
@@ -67602,8 +67602,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 3.0
  },
  "nico collins|Receiving Yards|59.5|36331650": {
   "player": "Nico Collins",
@@ -67624,8 +67624,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 102.0
  },
  "kc concepcion|Receiving Yards|49.5|36331651": {
   "player": "KC Concepcion",
@@ -67646,8 +67646,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 62.0
  },
  "quinshon judkins|Rushing Yards|59.5|36331651": {
   "player": "Quinshon Judkins",
@@ -67668,8 +67668,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 42.0
  },
  "mike washington|Rushing Yards|31.5|36331651": {
   "player": "Mike Washington Jr.",
@@ -67690,8 +67690,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 19.0
  },
  "garrett wilson|Receiving Yards|57.5|36331653": {
   "player": "Garrett Wilson",
@@ -67712,8 +67712,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 94.0
  },
  "brian thomas|Receiving Yards|31.5|36331654": {
   "player": "Brian Thomas Jr.",
@@ -67734,8 +67734,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 7.0
  },
  "brenton strange|Receiving Yards|39.5|36331654": {
   "player": "Brenton Strange",
@@ -67756,8 +67756,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 58.0
  },
  "travis hunter|Receiving Yards|13.5|36331654": {
   "player": "Travis Hunter",
@@ -67778,8 +67778,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 29.0
  },
  "daniel bellinger|Receiving Yards|7.5|36331654": {
   "player": "Daniel Bellinger",
@@ -67800,8 +67800,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": -1.0
  },
  "jakobi meyers|Receiving Yards|68.5|36331654": {
   "player": "Jakobi Meyers",
@@ -67822,8 +67822,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 60.0
  },
  "jakobi meyers|Receptions|4.5|36331654": {
   "player": "Jakobi Meyers",
@@ -67844,8 +67844,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 6.0
  },
  "daniel bellinger|Receptions|1.5|36331654": {
   "player": "Daniel Bellinger",
@@ -67866,8 +67866,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "chris rodriguez|Receptions|1.5|36331654": {
   "player": "Chris Rodriguez Jr.",
@@ -67888,8 +67888,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "josh cameron|Receiving Yards|43.5|36331654": {
   "player": "Josh Cameron",
@@ -67910,8 +67910,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 58.0
  },
  "brenton strange|Receptions|3.5|36331654": {
   "player": "Brenton Strange",
@@ -67932,8 +67932,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 5.0
  },
  "brian thomas|Receptions|2.5|36331654": {
   "player": "Brian Thomas Jr.",
@@ -67954,8 +67954,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "josh cameron|Receptions|3.5|36331654": {
   "player": "Josh Cameron",
@@ -67976,8 +67976,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 5.0
  },
  "chris rodriguez|Rushing Yards|80.5|36331654": {
   "player": "Chris Rodriguez Jr.",
@@ -67998,8 +67998,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 38.0
  },
  "ameer abdullah|Rushing Yards|18.5|36331654": {
   "player": "Ameer Abdullah",
@@ -68020,8 +68020,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 43.0
  },
  "mac jones|Passing Yards|212.5|36331655": {
   "player": "Mac Jones",
@@ -68042,8 +68042,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 225.0
  },
  "mac jones|Passing TDs|1.5|36331655": {
   "player": "Mac Jones",
@@ -68064,8 +68064,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 2.0
  },
  "drake london|Receiving Yards|71.5|36331656": {
   "player": "Drake London",
@@ -68086,8 +68086,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 108.0
  },
  "bijan robinson|Receiving Yards|21.5|36331656": {
   "player": "Bijan Robinson",
@@ -68108,8 +68108,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 32.0
  },
  "kyle pitts|Receiving Yards|29.5|36331656": {
   "player": "Kyle Pitts",
@@ -68130,8 +68130,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 19.0
  },
  "austin ekeler|Receiving Yards|8.5|36331657": {
   "player": "Austin Ekeler",
@@ -68152,8 +68152,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 9.0
  },
  "tyler allgeier|Rushing Yards|26.5|36331657": {
   "player": "Tyler Allgeier",
@@ -68174,8 +68174,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 83.0
  },
  "omarion hampton|Receiving Yards|7.5|36331658": {
   "player": "Omarion Hampton",
@@ -68196,8 +68196,8 @@
   "start_time": "2026-11-29T21:06:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 19.0
  },
  "rhamondre stevenson|Receiving Yards|14.5|36331658": {
   "player": "Rhamondre Stevenson",
@@ -68218,8 +68218,8 @@
   "start_time": "2026-11-29T21:06:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 31.0
  },
  "kyle williams|Receiving Yards|10.5|36331658": {
   "player": "Kyle Williams",
@@ -68240,8 +68240,8 @@
   "start_time": "2026-11-29T21:06:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "quentin johnston|Receptions|1.5|36331658": {
   "player": "Quentin Johnston",
@@ -68262,8 +68262,8 @@
   "start_time": "2026-11-29T21:06:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "efton chism|Receptions|1.5|36331658": {
   "player": "Efton Chism III",
@@ -68306,8 +68306,8 @@
   "start_time": "2026-11-29T21:06:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "omarion hampton|Receptions|1.5|36331658": {
   "player": "Omarion Hampton",
@@ -68328,8 +68328,8 @@
   "start_time": "2026-11-29T21:06:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 2.0
  },
  "rhamondre stevenson|Rushing Yards|48.5|36331658": {
   "player": "Rhamondre Stevenson",
@@ -68350,8 +68350,8 @@
   "start_time": "2026-11-29T21:06:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-27T20:05:19",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 109.0
  },
  "david montgomery|Rushing Yards|43.5|36331650": {
   "player": "David Montgomery",
@@ -68372,8 +68372,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T01:56:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 35.0
  },
  "kc concepcion|Receiving Yards|51.5|36331651": {
   "player": "KC Concepcion",
@@ -68394,8 +68394,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T01:56:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 62.0
  },
  "jaylen wright|Rushing Yards|13.5|36331653": {
   "player": "Jaylen Wright",
@@ -68416,8 +68416,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T01:56:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "daniel bellinger|Receiving Yards|6.5|36331654": {
   "player": "Daniel Bellinger",
@@ -68438,8 +68438,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T01:56:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": -1.0
  },
  "chris rodriguez|Rushing Yards|77.5|36331654": {
   "player": "Chris Rodriguez Jr.",
@@ -68460,8 +68460,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T01:56:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 38.0
  },
  "mac jones|Rushing Yards|7.5|36331655": {
   "player": "Mac Jones",
@@ -68482,8 +68482,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T01:56:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 18.0
  },
  "jacory croskey-merritt|Receptions|1.5|36331657": {
   "player": "Jacory Croskey-Merritt",
@@ -68504,8 +68504,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T01:56:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 2.0
  },
  "jacory croskey-merritt|Rushing Yards|52.5|36331657": {
   "player": "Jacory Croskey-Merritt",
@@ -68526,8 +68526,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T01:56:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 14.0
  },
  "kyle williams|Receiving Yards|11.5|36331658": {
   "player": "Kyle Williams",
@@ -68548,8 +68548,8 @@
   "start_time": "2026-11-29T21:06:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T01:56:58",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "noah fant|Receiving Yards|19.5|36331649": {
   "player": "Noah Fant",
@@ -68570,8 +68570,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 9.0
  },
  "chris olave|Receiving Yards|68.5|36331649": {
   "player": "Chris Olave",
@@ -68592,8 +68592,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 129.0
  },
  "samaje perine|Rushing Yards|28.5|36331649": {
   "player": "Samaje Perine",
@@ -68614,8 +68614,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 64.0
  },
  "nico collins|Receiving Yards|60.5|36331650": {
   "player": "Nico Collins",
@@ -68636,8 +68636,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 102.0
  },
  "derrick henry|Rushing Yards|53.5|36331650": {
   "player": "Derrick Henry",
@@ -68658,8 +68658,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 83.0
  },
  "jalen nailor|Receiving Yards|14.5|36331651": {
   "player": "Jalen Nailor",
@@ -68702,8 +68702,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 42.0
  },
  "laquon treadwell|Receiving Yards|19.5|36331652": {
   "player": "Laquon Treadwell",
@@ -68724,8 +68724,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 12.0
  },
  "deion burks|Receiving Yards|16.5|36331652": {
   "player": "Deion Burks",
@@ -68746,8 +68746,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 17.0
  },
  "geno smith|Passing Yards|202.5|36331653": {
   "player": "Geno Smith",
@@ -68768,8 +68768,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 243.0
  },
  "breece hall|Rushing Yards|62.5|36331653": {
   "player": "Breece Hall",
@@ -68790,8 +68790,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 23.0
  },
  "jaylen wright|Rushing Yards|12.5|36331653": {
   "player": "Jaylen Wright",
@@ -68812,8 +68812,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "brian thomas|Receiving Yards|29.5|36331654": {
   "player": "Brian Thomas Jr.",
@@ -68834,8 +68834,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 7.0
  },
  "travis hunter|Receiving Yards|12.5|36331654": {
   "player": "Travis Hunter",
@@ -68856,8 +68856,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 29.0
  },
  "chimere dike|Receiving Yards|29.5|36331654": {
   "player": "Chimere Dike",
@@ -68878,8 +68878,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 27.0
  },
  "chris rodriguez|Rushing Yards|76.5|36331654": {
   "player": "Chris Rodriguez Jr.",
@@ -68900,8 +68900,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 38.0
  },
  "mac jones|Passing Yards|207.5|36331655": {
   "player": "Mac Jones",
@@ -68922,8 +68922,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 225.0
  },
  "jadarian price|Receiving Yards|8.5|36331655": {
   "player": "Jadarian Price",
@@ -68944,8 +68944,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 7.0
  },
  "aj barner|Receiving Yards|21.5|36331655": {
   "player": "AJ Barner",
@@ -68966,8 +68966,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 16.0
  },
  "mac jones|Rushing Yards|6.5|36331655": {
   "player": "Mac Jones",
@@ -68988,8 +68988,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 18.0
  },
  "jauan jennings|Receiving Yards|24.5|36331656": {
   "player": "Jauan Jennings",
@@ -69010,8 +69010,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 10.0
  },
  "drake london|Receiving Yards|72.5|36331656": {
   "player": "Drake London",
@@ -69032,8 +69032,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 108.0
  },
  "beaux collins|Receptions|0.5|36331656": {
   "player": "Beaux Collins",
@@ -69054,8 +69054,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 1.0
  },
  "beaux collins|Receiving Yards|11.5|36331656": {
   "player": "Beaux Collins",
@@ -69076,8 +69076,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 6.0
  },
  "olamide zaccheaus|Receiving Yards|15.5|36331656": {
   "player": "Olamide Zaccheaus",
@@ -69098,8 +69098,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "olamide zaccheaus|Receptions|1.5|36331656": {
   "player": "Olamide Zaccheaus",
@@ -69120,8 +69120,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "simi fehoko|Receiving Yards|18.5|36331657": {
   "player": "Simi Fehoko",
@@ -69142,8 +69142,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 49.0
  },
  "austin ekeler|Receiving Yards|9.5|36331657": {
   "player": "Austin Ekeler",
@@ -69164,8 +69164,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 9.0
  },
  "tyler allgeier|Receiving Yards|6.5|36331657": {
   "player": "Tyler Allgeier",
@@ -69186,8 +69186,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 13.0
  },
  "trey mcbride|Receiving Yards|60.5|36331657": {
   "player": "Trey McBride",
@@ -69208,8 +69208,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 67.0
  },
  "tyler allgeier|Rushing Yards|27.5|36331657": {
   "player": "Tyler Allgeier",
@@ -69230,8 +69230,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T16:42:27",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 83.0
  },
  "cade otton|Receiving Yards|24.5|36331659": {
   "player": "Cade Otton",
@@ -69274,8 +69274,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T18:42:32",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 3.0
  },
  "chimere dike|Receiving Yards|30.5|36331654": {
   "player": "Chimere Dike",
@@ -69296,8 +69296,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T18:42:32",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 27.0
  },
  "sam darnold|Passing Yards|224.5|36331655": {
   "player": "Sam Darnold",
@@ -69318,8 +69318,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T18:42:32",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 211.0
  },
  "beaux collins|Receiving Yards|9.5|36331656": {
   "player": "Beaux Collins",
@@ -69340,8 +69340,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-28T18:42:32",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 6.0
  },
  "tyler shough|Passing Yards|231.5|36331649": {
   "player": "Tyler Shough",
@@ -69362,8 +69362,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T01:36:22",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 238.0
  },
  "xavier hutchinson|Receiving Yards|31.5|36331650": {
   "player": "Xavier Hutchinson",
@@ -69384,8 +69384,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T01:36:22",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 11.0
  },
  "marvin harrison|Receiving Yards|24.5|36331650": {
   "player": "Marvin Harrison Jr.",
@@ -69406,8 +69406,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T01:36:22",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 63.0
  },
  "nico collins|Receiving Yards|61.5|36331650": {
   "player": "Nico Collins",
@@ -69428,8 +69428,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T01:36:22",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 102.0
  },
  "laquon treadwell|Receiving Yards|18.5|36331652": {
   "player": "Laquon Treadwell",
@@ -69450,8 +69450,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T01:36:22",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 12.0
  },
  "deion burks|Receiving Yards|15.5|36331652": {
   "player": "Deion Burks",
@@ -69472,8 +69472,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T01:36:22",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 17.0
  },
  "isaiah williams|Receptions|1.5|36331653": {
   "player": "Isaiah Williams",
@@ -69494,8 +69494,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T01:36:22",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "isaiah williams|Receiving Yards|11.5|36331653": {
   "player": "Isaiah Williams",
@@ -69516,8 +69516,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T01:36:22",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 5.0
  },
  "jaylen wright|Rushing Yards|11.5|36331653": {
   "player": "Jaylen Wright",
@@ -69538,8 +69538,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T01:36:22",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "ollie gordon|Rushing Yards|69.5|36331653": {
   "player": "Ollie Gordon II",
@@ -69560,8 +69560,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T01:36:22",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 65.0
  },
  "jakobi meyers|Receiving Yards|67.5|36331654": {
   "player": "Jakobi Meyers",
@@ -69582,8 +69582,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T01:36:22",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 60.0
  },
  "josh cameron|Receiving Yards|41.5|36331654": {
   "player": "Josh Cameron",
@@ -69604,8 +69604,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T01:36:22",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 58.0
  },
  "cam ward|Rushing Yards|9.5|36331654": {
   "player": "Cam Ward",
@@ -69626,8 +69626,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T01:36:22",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 43.0
  },
  "aj barner|Receiving Yards|20.5|36331655": {
   "player": "AJ Barner",
@@ -69648,8 +69648,8 @@
   "start_time": "2026-11-29T21:26:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T01:36:22",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 16.0
  },
  "jordan mason|Rushing Yards|56.5|36331656": {
   "player": "Jordan Mason",
@@ -69670,8 +69670,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T01:36:22",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 58.0
  },
  "aaron jones|Rushing Yards|36.5|36331656": {
   "player": "Aaron Jones",
@@ -69692,8 +69692,8 @@
   "start_time": "2026-11-29T18:01:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T01:36:22",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 40.0
  },
  "omarion hampton|Receiving Yards|6.5|36331658": {
   "player": "Omarion Hampton",
@@ -69714,8 +69714,8 @@
   "start_time": "2026-11-29T21:06:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T01:36:22",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 19.0
  },
  "jack bech|Receiving Yards|26.5|36331651": {
   "player": "Jack Bech",
@@ -69736,8 +69736,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T15:40:16",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 3.0
  },
  "kc concepcion|Receiving Yards|46.5|36331651": {
   "player": "KC Concepcion",
@@ -69758,8 +69758,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T15:40:16",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 62.0
  },
  "jack bech|Receptions|2.5|36331651": {
   "player": "Jack Bech",
@@ -69780,8 +69780,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T15:40:16",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "jalen nailor|Receiving Yards|15.5|36331651": {
   "player": "Jalen Nailor",
@@ -69824,8 +69824,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T15:40:16",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 3.0
  },
  "jerry jeudy|Receptions|2.5|36331651": {
   "player": "Jerry Jeudy",
@@ -69846,8 +69846,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T15:40:16",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 5.0
  },
  "dylan sampson|Rushing Yards|19.5|36331651": {
   "player": "Dylan Sampson",
@@ -69868,8 +69868,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T15:40:16",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 11.0
  },
  "emeka egbuka|Receiving Yards|38.5|36331659": {
   "player": "Emeka Egbuka",
@@ -69912,8 +69912,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T16:48:26",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 3.0
  },
  "quinshon judkins|Rushing Yards|61.5|36331651": {
   "player": "Quinshon Judkins",
@@ -69934,8 +69934,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T18:36:46",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 42.0
  },
  "dylan sampson|Rushing Yards|20.5|36331651": {
   "player": "Dylan Sampson",
@@ -69956,8 +69956,8 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T18:36:46",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 11.0
  },
  "mike washington|Rushing Yards|30.5|36331651": {
   "player": "Mike Washington Jr.",
@@ -69978,6 +69978,336 @@
   "start_time": "2026-11-30T01:21:00.000Z",
   "game_day": "2026-11-29",
   "logged_at": "2026-11-29T18:36:46",
+  "outcome": "win",
+  "actual": 19.0
+ },
+ "matthew stafford|Passing TDs|1.5|36359276": {
+  "player": "Matthew Stafford",
+  "stat": "Passing TDs",
+  "line": 1.5,
+  "side": "under",
+  "american_odds": -245,
+  "fair_prob": 0.6888,
+  "med5": 1.0,
+  "last5": [
+   3.0,
+   1.0,
+   1.0,
+   3.0,
+   0.0
+  ],
+  "game": "KC @ LA",
+  "start_time": "2026-12-04T01:16:00.000Z",
+  "game_day": "2026-12-03",
+  "logged_at": "2026-11-30T02:33:55",
+  "outcome": null,
+  "actual": null
+ },
+ "matthew stafford|Passing Yards|210.5|36359276": {
+  "player": "Matthew Stafford",
+  "stat": "Passing Yards",
+  "line": 210.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 195.0,
+  "last5": [
+   195.0,
+   157.0,
+   228.0,
+   249.0,
+   140.0
+  ],
+  "game": "KC @ LA",
+  "start_time": "2026-12-04T01:16:00.000Z",
+  "game_day": "2026-12-03",
+  "logged_at": "2026-11-30T02:33:55",
+  "outcome": null,
+  "actual": null
+ },
+ "xavier worthy|Receiving Yards|19.5|36359276": {
+  "player": "Xavier Worthy",
+  "stat": "Receiving Yards",
+  "line": 19.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 13.0,
+  "last5": [
+   13.0,
+   48.0,
+   0.0,
+   38.0,
+   0.0
+  ],
+  "game": "KC @ LA",
+  "start_time": "2026-12-04T01:16:00.000Z",
+  "game_day": "2026-12-03",
+  "logged_at": "2026-11-30T02:33:55",
+  "outcome": null,
+  "actual": null
+ },
+ "blake corum|Receptions|2.5|36359276": {
+  "player": "Blake Corum",
+  "stat": "Receptions",
+  "line": 2.5,
+  "side": "under",
+  "american_odds": -160,
+  "fair_prob": 0.6002,
+  "med5": 1.0,
+  "last5": [
+   1.0,
+   0.0,
+   0.0,
+   3.0,
+   2.0
+  ],
+  "game": "KC @ LA",
+  "start_time": "2026-12-04T01:16:00.000Z",
+  "game_day": "2026-12-03",
+  "logged_at": "2026-11-30T02:33:55",
+  "outcome": null,
+  "actual": null
+ },
+ "travis kelce|Receptions|4.5|36359276": {
+  "player": "Travis Kelce",
+  "stat": "Receptions",
+  "line": 4.5,
+  "side": "under",
+  "american_odds": -154,
+  "fair_prob": 0.592,
+  "med5": 4.0,
+  "last5": [
+   5.0,
+   4.0,
+   2.0,
+   6.0,
+   4.0
+  ],
+  "game": "KC @ LA",
+  "start_time": "2026-12-04T01:16:00.000Z",
+  "game_day": "2026-12-03",
+  "logged_at": "2026-11-30T02:33:55",
+  "outcome": null,
+  "actual": null
+ },
+ "kyren williams|Receptions|3.5|36359276": {
+  "player": "Kyren Williams",
+  "stat": "Receptions",
+  "line": 3.5,
+  "side": "under",
+  "american_odds": -140,
+  "fair_prob": 0.5708,
+  "med5": 2.0,
+  "last5": [
+   2.0,
+   1.0,
+   3.0,
+   2.0,
+   4.0
+  ],
+  "game": "KC @ LA",
+  "start_time": "2026-12-04T01:16:00.000Z",
+  "game_day": "2026-12-03",
+  "logged_at": "2026-11-30T02:33:55",
+  "outcome": null,
+  "actual": null
+ },
+ "blake corum|Receiving Yards|15.5|36359276": {
+  "player": "Blake Corum",
+  "stat": "Receiving Yards",
+  "line": 15.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 8.0,
+  "last5": [
+   8.0,
+   0.0,
+   0.0,
+   19.0,
+   21.0
+  ],
+  "game": "KC @ LA",
+  "start_time": "2026-12-04T01:16:00.000Z",
+  "game_day": "2026-12-03",
+  "logged_at": "2026-11-30T02:33:55",
+  "outcome": null,
+  "actual": null
+ },
+ "konata mumpfield|Receptions|4.5|36359276": {
+  "player": "Konata Mumpfield",
+  "stat": "Receptions",
+  "line": 4.5,
+  "side": "under",
+  "american_odds": -140,
+  "fair_prob": 0.5708,
+  "med5": 2.0,
+  "last5": [
+   1.0,
+   0.0,
+   2.0,
+   3.0,
+   4.0
+  ],
+  "game": "KC @ LA",
+  "start_time": "2026-12-04T01:16:00.000Z",
+  "game_day": "2026-12-03",
+  "logged_at": "2026-11-30T02:33:55",
+  "outcome": null,
+  "actual": null
+ },
+ "tutu atwell|Receptions|1.5|36359276": {
+  "player": "Tutu Atwell",
+  "stat": "Receptions",
+  "line": 1.5,
+  "side": "under",
+  "american_odds": -166,
+  "fair_prob": 0.608,
+  "med5": 1.0,
+  "last5": [
+   1.0,
+   1.0,
+   2.0,
+   2.0,
+   1.0
+  ],
+  "game": "KC @ LA",
+  "start_time": "2026-12-04T01:16:00.000Z",
+  "game_day": "2026-12-03",
+  "logged_at": "2026-11-30T02:33:55",
+  "outcome": null,
+  "actual": null
+ },
+ "kyren williams|Receiving Yards|18.5|36359276": {
+  "player": "Kyren Williams",
+  "stat": "Receiving Yards",
+  "line": 18.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 16.0,
+  "last5": [
+   22.0,
+   3.0,
+   16.0,
+   9.0,
+   19.0
+  ],
+  "game": "KC @ LA",
+  "start_time": "2026-12-04T01:16:00.000Z",
+  "game_day": "2026-12-03",
+  "logged_at": "2026-11-30T02:33:55",
+  "outcome": null,
+  "actual": null
+ },
+ "xavier worthy|Receptions|2.5|36359276": {
+  "player": "Xavier Worthy",
+  "stat": "Receptions",
+  "line": 2.5,
+  "side": "under",
+  "american_odds": -154,
+  "fair_prob": 0.592,
+  "med5": 2.0,
+  "last5": [
+   3.0,
+   6.0,
+   0.0,
+   2.0,
+   0.0
+  ],
+  "game": "KC @ LA",
+  "start_time": "2026-12-04T01:16:00.000Z",
+  "game_day": "2026-12-03",
+  "logged_at": "2026-11-30T02:33:55",
+  "outcome": null,
+  "actual": null
+ },
+ "konata mumpfield|Receiving Yards|50.5|36359276": {
+  "player": "Konata Mumpfield",
+  "stat": "Receiving Yards",
+  "line": 50.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 20.0,
+  "last5": [
+   15.0,
+   0.0,
+   20.0,
+   81.0,
+   69.0
+  ],
+  "game": "KC @ LA",
+  "start_time": "2026-12-04T01:16:00.000Z",
+  "game_day": "2026-12-03",
+  "logged_at": "2026-11-30T02:33:55",
+  "outcome": null,
+  "actual": null
+ },
+ "josh downs|Receiving Yards|35.5|36359276": {
+  "player": "Josh Downs",
+  "stat": "Receiving Yards",
+  "line": 35.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 24.0,
+  "last5": [
+   23.0,
+   24.0,
+   53.0,
+   59.0,
+   13.0
+  ],
+  "game": "KC @ LA",
+  "start_time": "2026-12-04T01:16:00.000Z",
+  "game_day": "2026-12-03",
+  "logged_at": "2026-11-30T02:33:55",
+  "outcome": null,
+  "actual": null
+ },
+ "patrick mahomes|Rushing Yards|10.5|36359276": {
+  "player": "Patrick Mahomes",
+  "stat": "Rushing Yards",
+  "line": 10.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 6.0,
+  "last5": [
+   6.0,
+   8.0,
+   15.0,
+   0.0,
+   2.0
+  ],
+  "game": "KC @ LA",
+  "start_time": "2026-12-04T01:16:00.000Z",
+  "game_day": "2026-12-03",
+  "logged_at": "2026-11-30T02:33:55",
+  "outcome": null,
+  "actual": null
+ },
+ "matthew stafford|Rushing Yards|0.5|36359276": {
+  "player": "Matthew Stafford",
+  "stat": "Rushing Yards",
+  "line": 0.5,
+  "side": "under",
+  "american_odds": -178,
+  "fair_prob": 0.6268,
+  "med5": 0.0,
+  "last5": [
+   -3.0,
+   0.0,
+   1.0,
+   -2.0,
+   0.0
+  ],
+  "game": "KC @ LA",
+  "start_time": "2026-12-04T01:16:00.000Z",
+  "game_day": "2026-12-03",
+  "logged_at": "2026-11-30T02:33:55",
   "outcome": null,
   "actual": null
  }
