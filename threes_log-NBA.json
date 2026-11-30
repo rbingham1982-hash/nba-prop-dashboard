@@ -4252,7 +4252,7 @@
    "away_odds": -196,
    "home_prob": 0.3639
   },
-  "last_seen": "2026-11-29T18:37:04"
+  "last_seen": "2026-11-29T19:25:39"
  },
  "BOS @ OKC|2026-11-28T07:59": {
   "label": "BOS @ OKC",
@@ -4708,10 +4708,79 @@
   "outcome": null,
   "winner": null,
   "last": {
-   "home_odds": -120,
-   "away_odds": -120,
-   "home_prob": 0.5
+   "home_odds": 105,
+   "away_odds": -150,
+   "home_prob": 0.4484
   },
-  "last_seen": "2026-11-29T18:37:04"
+  "last_seen": "2026-11-29T19:25:39"
+ },
+ "ORL @ DEN|2026-11-30T02:03": {
+  "label": "ORL @ DEN",
+  "home_name": "Denver Nuggets",
+  "away_name": "Orlando Magic",
+  "start_time": "2026-11-30T02:03:00.000Z",
+  "luck_home": -0.46,
+  "luck_away": 2.81,
+  "bet": "home",
+  "first_seen": "2026-11-29T19:25:39",
+  "first": {
+   "home_odds": 145,
+   "away_odds": -215,
+   "home_prob": 0.3742
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": 145,
+   "away_odds": -215,
+   "home_prob": 0.3742
+  },
+  "last_seen": "2026-11-29T19:25:39"
+ },
+ "NYK @ LAL|2026-11-30T01:59": {
+  "label": "NYK @ LAL",
+  "home_name": "Los Angeles Lakers",
+  "away_name": "New York Knicks",
+  "start_time": "2026-11-30T01:59:00.000Z",
+  "luck_home": -2.41,
+  "luck_away": 0.75,
+  "bet": "home",
+  "first_seen": "2026-11-29T19:25:39",
+  "first": {
+   "home_odds": -145,
+   "away_odds": 105,
+   "home_prob": 0.5482
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -145,
+   "away_odds": 105,
+   "home_prob": 0.5482
+  },
+  "last_seen": "2026-11-29T19:25:39"
+ },
+ "CHA @ ORL|2026-11-30T02:23": {
+  "label": "CHA @ ORL",
+  "home_name": "Orlando Magic",
+  "away_name": "Charlotte Hornets",
+  "start_time": "2026-11-30T02:23:00.000Z",
+  "luck_home": 2.81,
+  "luck_away": -1.53,
+  "bet": "away",
+  "first_seen": "2026-11-29T19:25:39",
+  "first": {
+   "home_odds": -370,
+   "away_odds": 230,
+   "home_prob": 0.7221
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -370,
+   "away_odds": 230,
+   "home_prob": 0.7221
+  },
+  "last_seen": "2026-11-29T19:25:39"
  }
 }

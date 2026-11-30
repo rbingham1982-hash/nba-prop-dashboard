@@ -759,7 +759,7 @@
   "outcome": null,
   "last_line": 3.0,
   "last_odds": -104,
-  "last_seen": "2026-11-29T18:37:01"
+  "last_seen": "2026-11-29T19:25:37"
  },
  "Pittsburgh Steelers @ Philadelphia Eagles|2026-11-22T18:01": {
   "dog": "Philadelphia Eagles",
@@ -785,10 +785,13 @@
   "start_time": "2026-11-29T21:06:00.000Z",
   "first_seen": "2026-11-22T00:58:52",
   "first_line": 3.5,
-  "outcome": null,
+  "outcome": "graded",
   "last_line": 3.0,
   "last_odds": -105,
-  "last_seen": "2026-11-29T01:37:05"
+  "last_seen": "2026-11-29T01:37:05",
+  "margin": -25.0,
+  "last_result": "loss",
+  "first_result": "loss"
  },
  "Kansas City Chiefs @ Los Angeles Rams|2026-12-04T01:16": {
   "dog": "Los Angeles Rams",
@@ -801,7 +804,7 @@
   "outcome": null,
   "last_line": 1.5,
   "last_odds": -115,
-  "last_seen": "2026-11-29T18:37:01"
+  "last_seen": "2026-11-29T19:25:37"
  },
  "Jacksonville Jaguars @ Chicago Bears|2026-12-06T18:01": {
   "dog": "Jacksonville Jaguars",
@@ -814,7 +817,7 @@
   "outcome": null,
   "last_line": 3.5,
   "last_odds": -105,
-  "last_seen": "2026-11-29T18:37:01"
+  "last_seen": "2026-11-29T19:25:37"
  },
  "Detroit Lions @ Atlanta Falcons|2026-12-06T18:01": {
   "dog": "Atlanta Falcons",
@@ -827,7 +830,7 @@
   "outcome": null,
   "last_line": 4.5,
   "last_odds": -115,
-  "last_seen": "2026-11-29T18:37:01"
+  "last_seen": "2026-11-29T19:25:37"
  },
  "Philadelphia Eagles @ Arizona Cardinals|2026-12-06T21:06": {
   "dog": "Arizona Cardinals",
@@ -840,7 +843,7 @@
   "outcome": null,
   "last_line": 3.5,
   "last_odds": -115,
-  "last_seen": "2026-11-29T18:37:01"
+  "last_seen": "2026-11-29T19:25:37"
  },
  "Houston Texans @ Pittsburgh Steelers|2026-12-07T01:21": {
   "dog": "Pittsburgh Steelers",
@@ -853,6 +856,6 @@
   "outcome": null,
   "last_line": 3.0,
   "last_odds": -110,
-  "last_seen": "2026-11-29T18:37:01"
+  "last_seen": "2026-11-29T19:25:37"
  }
 }
