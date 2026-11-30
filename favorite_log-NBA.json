@@ -9405,7 +9405,7 @@
    "home_odds": -240,
    "away_odds": 198
   },
-  "last_seen": "2026-11-29T16:48:47"
+  "last_seen": "2026-11-29T18:37:01"
  },
  "SAS @ DAL|2026-12-05T02:40": {
   "label": "SAS @ DAL",
@@ -9429,7 +9429,7 @@
    "home_odds": 260,
    "away_odds": -320
   },
-  "last_seen": "2026-11-29T16:48:47"
+  "last_seen": "2026-11-29T18:37:01"
  },
  "LAL @ BOS|2026-11-28T23:27": {
   "label": "LAL @ BOS",
@@ -9621,7 +9621,7 @@
    "home_odds": 300,
    "away_odds": -375
   },
-  "last_seen": "2026-11-29T16:48:47"
+  "last_seen": "2026-11-29T18:37:01"
  },
  "TOR @ BKN|2026-11-29T07:39": {
   "label": "TOR @ BKN",
@@ -9814,5 +9814,29 @@
    "away_odds": -300
   },
   "last_seen": "2026-11-29T16:48:47"
+ },
+ "DAL @ ORL|2026-11-30T01:19": {
+  "label": "DAL @ ORL",
+  "home_name": "Orlando Magic",
+  "away_name": "Dallas Mavericks",
+  "start_time": "2026-11-30T01:19:00.000Z",
+  "first_seen": "2026-11-29T18:37:01",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.6794,
+   "odds": -290,
+   "home_odds": -290,
+   "away_odds": 185
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.6794,
+   "odds": -290,
+   "home_odds": -290,
+   "away_odds": 185
+  },
+  "last_seen": "2026-11-29T18:37:01"
  }
 }

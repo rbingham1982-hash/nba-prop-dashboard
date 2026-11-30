@@ -3718,7 +3718,7 @@
       "model_first_seen": "2026-08-20T15:55:26",
       "model_opening_prob": 0.5576,
       "model_home_prob": 0.5219,
-      "model_seen_at": "2026-11-29T15:38:34",
+      "model_seen_at": "2026-11-29T18:35:36",
       "source_game_id": "824589"
     },
     {
@@ -3826,7 +3826,7 @@
       "model_first_seen": "2026-08-20T15:55:26",
       "model_opening_prob": 0.5324,
       "model_home_prob": 0.5012,
-      "model_seen_at": "2026-11-29T15:38:34",
+      "model_seen_at": "2026-11-29T18:35:36",
       "source_game_id": "824802"
     },
     {
@@ -3939,7 +3939,7 @@
       "model_first_seen": "2026-08-20T15:55:26",
       "model_opening_prob": 0.4378,
       "model_home_prob": 0.4642,
-      "model_seen_at": "2026-11-29T15:38:34"
+      "model_seen_at": "2026-11-29T18:35:36"
     },
     {
       "id": "c8914686d36ca1f5",
@@ -10225,7 +10225,7 @@
       "model_first_seen": "2026-09-01T00:16:27",
       "model_opening_prob": 0.4826,
       "model_home_prob": 0.4639,
-      "model_seen_at": "2026-11-29T15:38:34"
+      "model_seen_at": "2026-11-29T18:35:36"
     },
     {
       "id": "bced17127edad9f7",
@@ -10572,7 +10572,7 @@
       "model_first_seen": "2026-09-01T00:16:27",
       "model_opening_prob": 0.514,
       "model_home_prob": 0.5514,
-      "model_seen_at": "2026-11-29T15:38:34"
+      "model_seen_at": "2026-11-29T18:35:36"
     },
     {
       "id": "b48cd80ad017e10c",
@@ -13447,7 +13447,7 @@
       "model_first_seen": "2026-09-06T08:23:19",
       "model_opening_prob": 0.5419,
       "model_home_prob": 0.5441,
-      "model_seen_at": "2026-11-29T15:38:34",
+      "model_seen_at": "2026-11-29T18:35:36",
       "source_game_id": "824385"
     },
     {
@@ -14023,7 +14023,7 @@
       "model_first_seen": "2026-09-06T08:23:19",
       "model_opening_prob": 0.4735,
       "model_home_prob": 0.5708,
-      "model_seen_at": "2026-11-29T15:38:34",
+      "model_seen_at": "2026-11-29T18:35:36",
       "source_game_id": "824794"
     },
     {
@@ -15933,7 +15933,7 @@
       "model_first_seen": "2026-09-20T07:11:13",
       "model_opening_prob": 0.6076,
       "model_home_prob": 0.5707,
-      "model_seen_at": "2026-11-29T15:38:34",
+      "model_seen_at": "2026-11-29T18:35:36",
       "source_game_id": "823896"
     },
     {
@@ -16468,7 +16468,7 @@
       "model_first_seen": "2026-09-25T14:02:43",
       "model_opening_prob": 0.5465,
       "model_home_prob": 0.5195,
-      "model_seen_at": "2026-11-29T15:38:34",
+      "model_seen_at": "2026-11-29T18:35:36",
       "source_game_id": "823491"
     },
     {
@@ -16764,7 +16764,7 @@
       "model_first_seen": "2026-09-28T20:02:12",
       "model_opening_prob": 0.574,
       "model_home_prob": 0.5995,
-      "model_seen_at": "2026-11-29T15:38:34",
+      "model_seen_at": "2026-11-29T18:35:36",
       "source_game_id": "849851"
     },
     {
@@ -25046,7 +25046,7 @@
       "model_first_seen": "2026-10-18T02:36:18",
       "model_opening_prob": 0.4978,
       "model_home_prob": 0.5016,
-      "model_seen_at": "2026-11-29T15:38:34",
+      "model_seen_at": "2026-11-29T18:35:36",
       "source_game_id": "849817"
     },
     {
@@ -51845,6 +51845,14 @@
           "away_odds": -196,
           "home_prob": 0.3639,
           "overround": 1.041
+        },
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": 164,
+          "away_odds": -196,
+          "home_prob": 0.3639,
+          "overround": 1.041
         }
       ],
       "home_score": null,
@@ -51875,6 +51883,14 @@
         },
         {
           "seen_at": "2026-11-29T15:38:12",
+          "sportsbook": "FanDuel",
+          "home_odds": -106,
+          "away_odds": -110,
+          "home_prob": 0.4955,
+          "overround": 1.0384
+        },
+        {
+          "seen_at": "2026-11-29T18:35:03",
           "sportsbook": "FanDuel",
           "home_odds": -106,
           "away_odds": -110,
@@ -52239,6 +52255,14 @@
           "away_odds": 198,
           "home_prob": 0.6778,
           "overround": 1.0415
+        },
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": -240,
+          "away_odds": 198,
+          "home_prob": 0.6778,
+          "overround": 1.0415
         }
       ],
       "home_score": null,
@@ -52269,6 +52293,14 @@
         },
         {
           "seen_at": "2026-11-29T15:38:12",
+          "sportsbook": "FanDuel",
+          "home_odds": 260,
+          "away_odds": -320,
+          "home_prob": 0.2672,
+          "overround": 1.0397
+        },
+        {
+          "seen_at": "2026-11-29T18:35:03",
           "sportsbook": "FanDuel",
           "home_odds": 260,
           "away_odds": -320,
@@ -52544,6 +52576,14 @@
           "away_odds": -375,
           "home_prob": 0.2405,
           "overround": 1.0395
+        },
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": 300,
+          "away_odds": -375,
+          "home_prob": 0.2405,
+          "overround": 1.0395
         }
       ],
       "home_score": null,
@@ -52593,6 +52633,14 @@
       "market": [
         {
           "seen_at": "2026-11-29T15:38:12",
+          "sportsbook": "FanDuel",
+          "home_odds": -152,
+          "away_odds": 128,
+          "home_prob": 0.579,
+          "overround": 1.0418
+        },
+        {
+          "seen_at": "2026-11-29T18:35:03",
           "sportsbook": "FanDuel",
           "home_odds": -152,
           "away_odds": 128,
@@ -52841,6 +52889,465 @@
           "away_odds": -240,
           "home_prob": 0.3527,
           "overround": 1.0905
+        }
+      ],
+      "home_score": null,
+      "away_score": null,
+      "home_won": null,
+      "resolved_at": null
+    },
+    {
+      "id": "72b23f75a4e6ca9e",
+      "sport": "NBA",
+      "game_label": "ATL @ NYK",
+      "home_team": "NYK",
+      "away_team": "ATL",
+      "home_name": "New York Knicks",
+      "away_name": "Atlanta Hawks",
+      "start_time": "2026-11-29T23:13:00.000Z",
+      "first_seen": "2026-11-29T18:35:03",
+      "opening_home_prob": 0.1625,
+      "closing_home_prob": 0.1625,
+      "market": [
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": 480,
+          "away_odds": -800,
+          "home_prob": 0.1625,
+          "overround": 1.0613
+        }
+      ],
+      "home_score": null,
+      "away_score": null,
+      "home_won": null,
+      "resolved_at": null
+    },
+    {
+      "id": "e3f94d7508abc25d",
+      "sport": "NBA",
+      "game_label": "NOP @ POR",
+      "home_team": "POR",
+      "away_team": "NOP",
+      "home_name": "Portland Trail Blazers",
+      "away_name": "New Orleans Pelicans",
+      "start_time": "2026-11-29T23:12:00.000Z",
+      "first_seen": "2026-11-29T18:35:03",
+      "opening_home_prob": 0.6342,
+      "closing_home_prob": 0.6342,
+      "market": [
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": -205,
+          "away_odds": 158,
+          "home_prob": 0.6342,
+          "overround": 1.0597
+        }
+      ],
+      "home_score": null,
+      "away_score": null,
+      "home_won": null,
+      "resolved_at": null
+    },
+    {
+      "id": "d36578963f262687",
+      "sport": "NBA",
+      "game_label": "DEN @ TOR",
+      "home_team": "TOR",
+      "away_team": "DEN",
+      "home_name": "Toronto Raptors",
+      "away_name": "Denver Nuggets",
+      "start_time": "2026-11-29T23:13:00.000Z",
+      "first_seen": "2026-11-29T18:35:03",
+      "opening_home_prob": 0.2451,
+      "closing_home_prob": 0.2451,
+      "market": [
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": 285,
+          "away_odds": -400,
+          "home_prob": 0.2451,
+          "overround": 1.0597
+        }
+      ],
+      "home_score": null,
+      "away_score": null,
+      "home_won": null,
+      "resolved_at": null
+    },
+    {
+      "id": "b09c683b2b15a934",
+      "sport": "NBA",
+      "game_label": "ORL @ DET",
+      "home_team": "DET",
+      "away_team": "ORL",
+      "home_name": "Detroit Pistons",
+      "away_name": "Orlando Magic",
+      "start_time": "2026-11-29T23:11:00.000Z",
+      "first_seen": "2026-11-29T18:35:03",
+      "opening_home_prob": 0.5667,
+      "closing_home_prob": 0.5667,
+      "market": [
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": -150,
+          "away_odds": 118,
+          "home_prob": 0.5667,
+          "overround": 1.0587
+        }
+      ],
+      "home_score": null,
+      "away_score": null,
+      "home_won": null,
+      "resolved_at": null
+    },
+    {
+      "id": "8f028d22454bb025",
+      "sport": "NBA",
+      "game_label": "TOR @ BKN",
+      "home_team": "BKN",
+      "away_team": "TOR",
+      "home_name": "Brooklyn Nets",
+      "away_name": "Toronto Raptors",
+      "start_time": "2026-11-30T00:19:00.000Z",
+      "first_seen": "2026-11-29T18:35:03",
+      "opening_home_prob": 0.8982,
+      "closing_home_prob": 0.8982,
+      "market": [
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": -5000,
+          "away_odds": 800,
+          "home_prob": 0.8982,
+          "overround": 1.0915
+        }
+      ],
+      "home_score": null,
+      "away_score": null,
+      "home_won": null,
+      "resolved_at": null
+    },
+    {
+      "id": "740f4053ad82dab4",
+      "sport": "NBA",
+      "game_label": "CHI @ MIA",
+      "home_team": "MIA",
+      "away_team": "CHI",
+      "home_name": "Miami Heat",
+      "away_name": "Chicago Bulls",
+      "start_time": "2026-11-30T00:23:00.000Z",
+      "first_seen": "2026-11-29T18:35:03",
+      "opening_home_prob": 0.4362,
+      "closing_home_prob": 0.4362,
+      "market": [
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": 110,
+          "away_odds": -160,
+          "home_prob": 0.4362,
+          "overround": 1.0916
+        }
+      ],
+      "home_score": null,
+      "away_score": null,
+      "home_won": null,
+      "resolved_at": null
+    },
+    {
+      "id": "249432509cb8c85c",
+      "sport": "NBA",
+      "game_label": "OKC @ BOS",
+      "home_team": "BOS",
+      "away_team": "OKC",
+      "home_name": "Boston Celtics",
+      "away_name": "Oklahoma City Thunder",
+      "start_time": "2026-11-30T00:31:00.000Z",
+      "first_seen": "2026-11-29T18:35:03",
+      "opening_home_prob": 0.5,
+      "closing_home_prob": 0.5,
+      "market": [
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": -120,
+          "away_odds": -120,
+          "home_prob": 0.5,
+          "overround": 1.0909
+        }
+      ],
+      "home_score": null,
+      "away_score": null,
+      "home_won": null,
+      "resolved_at": null
+    },
+    {
+      "id": "cecd1a2bba6cd0c8",
+      "sport": "NBA",
+      "game_label": "LAL @ NYK",
+      "home_team": "NYK",
+      "away_team": "LAL",
+      "home_name": "New York Knicks",
+      "away_name": "Los Angeles Lakers",
+      "start_time": "2026-11-30T00:35:00.000Z",
+      "first_seen": "2026-11-29T18:35:03",
+      "opening_home_prob": 0.6832,
+      "closing_home_prob": 0.6832,
+      "market": [
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": -290,
+          "away_odds": 190,
+          "home_prob": 0.6832,
+          "overround": 1.0884
+        }
+      ],
+      "home_score": null,
+      "away_score": null,
+      "home_won": null,
+      "resolved_at": null
+    },
+    {
+      "id": "e5f251972cc913ee",
+      "sport": "NBA",
+      "game_label": "CHA @ DEN",
+      "home_team": "DEN",
+      "away_team": "CHA",
+      "home_name": "Denver Nuggets",
+      "away_name": "Charlotte Hornets",
+      "start_time": "2026-11-30T00:47:00.000Z",
+      "first_seen": "2026-11-29T18:35:03",
+      "opening_home_prob": 0.6173,
+      "closing_home_prob": 0.6173,
+      "market": [
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": -205,
+          "away_odds": 140,
+          "home_prob": 0.6173,
+          "overround": 1.0888
+        }
+      ],
+      "home_score": null,
+      "away_score": null,
+      "home_won": null,
+      "resolved_at": null
+    },
+    {
+      "id": "3bad7e5959747183",
+      "sport": "NBA",
+      "game_label": "MIA @ BKN",
+      "home_team": "BKN",
+      "away_team": "MIA",
+      "home_name": "Brooklyn Nets",
+      "away_name": "Miami Heat",
+      "start_time": "2026-11-30T00:55:00.000Z",
+      "first_seen": "2026-11-29T18:35:03",
+      "opening_home_prob": 0.4064,
+      "closing_home_prob": 0.4064,
+      "market": [
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": 125,
+          "away_odds": -185,
+          "home_prob": 0.4064,
+          "overround": 1.0936
+        }
+      ],
+      "home_score": null,
+      "away_score": null,
+      "home_won": null,
+      "resolved_at": null
+    },
+    {
+      "id": "3b9dae6c84f75f41",
+      "sport": "NBA",
+      "game_label": "NYK @ OKC",
+      "home_team": "OKC",
+      "away_team": "NYK",
+      "home_name": "Oklahoma City Thunder",
+      "away_name": "New York Knicks",
+      "start_time": "2026-11-30T01:07:00.000Z",
+      "first_seen": "2026-11-29T18:35:03",
+      "opening_home_prob": 0.5385,
+      "closing_home_prob": 0.5385,
+      "market": [
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": -140,
+          "away_odds": 100,
+          "home_prob": 0.5385,
+          "overround": 1.0833
+        }
+      ],
+      "home_score": null,
+      "away_score": null,
+      "home_won": null,
+      "resolved_at": null
+    },
+    {
+      "id": "d6a34436b008c5fe",
+      "sport": "NBA",
+      "game_label": "DAL @ ORL",
+      "home_team": "ORL",
+      "away_team": "DAL",
+      "home_name": "Orlando Magic",
+      "away_name": "Dallas Mavericks",
+      "start_time": "2026-11-30T01:19:00.000Z",
+      "first_seen": "2026-11-29T18:35:03",
+      "opening_home_prob": 0.6794,
+      "closing_home_prob": 0.6794,
+      "market": [
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": -290,
+          "away_odds": 185,
+          "home_prob": 0.6794,
+          "overround": 1.0945
+        }
+      ],
+      "home_score": null,
+      "away_score": null,
+      "home_won": null,
+      "resolved_at": null
+    },
+    {
+      "id": "b0d0e15f5363bfb4",
+      "sport": "NBA",
+      "game_label": "DAL @ ORL",
+      "home_team": "ORL",
+      "away_team": "DAL",
+      "home_name": "Orlando Magic",
+      "away_name": "Dallas Mavericks",
+      "start_time": "2026-11-30T01:23:00.000Z",
+      "first_seen": "2026-11-29T18:35:03",
+      "opening_home_prob": 0.5638,
+      "closing_home_prob": 0.5638,
+      "market": [
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": -160,
+          "away_odds": 110,
+          "home_prob": 0.5638,
+          "overround": 1.0916
+        }
+      ],
+      "home_score": null,
+      "away_score": null,
+      "home_won": null,
+      "resolved_at": null
+    },
+    {
+      "id": "98ac4be3b5ed19a2",
+      "sport": "NBA",
+      "game_label": "CHA @ DAL",
+      "home_team": "DAL",
+      "away_team": "CHA",
+      "home_name": "Dallas Mavericks",
+      "away_name": "Charlotte Hornets",
+      "start_time": "2026-11-30T01:31:00.000Z",
+      "first_seen": "2026-11-29T18:35:03",
+      "opening_home_prob": 0.6192,
+      "closing_home_prob": 0.6192,
+      "market": [
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": -210,
+          "away_odds": 140,
+          "home_prob": 0.6192,
+          "overround": 1.0941
+        }
+      ],
+      "home_score": null,
+      "away_score": null,
+      "home_won": null,
+      "resolved_at": null
+    },
+    {
+      "id": "4f1361c20168a222",
+      "sport": "NBA",
+      "game_label": "DEN @ CHA",
+      "home_team": "CHA",
+      "away_team": "DEN",
+      "home_name": "Charlotte Hornets",
+      "away_name": "Denver Nuggets",
+      "start_time": "2026-11-30T00:51:00.000Z",
+      "first_seen": "2026-11-29T18:35:03",
+      "opening_home_prob": 0.4713,
+      "closing_home_prob": 0.4713,
+      "market": [
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": -105,
+          "away_odds": -135,
+          "home_prob": 0.4713,
+          "overround": 1.0867
+        }
+      ],
+      "home_score": null,
+      "away_score": null,
+      "home_won": null,
+      "resolved_at": null
+    },
+    {
+      "id": "bf94c5ba6c1c3841",
+      "sport": "NBA",
+      "game_label": "LAL @ OKC",
+      "home_team": "OKC",
+      "away_team": "LAL",
+      "home_name": "Oklahoma City Thunder",
+      "away_name": "Los Angeles Lakers",
+      "start_time": "2026-11-30T01:03:00.000Z",
+      "first_seen": "2026-11-29T18:35:03",
+      "opening_home_prob": 0.6173,
+      "closing_home_prob": 0.6173,
+      "market": [
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": -205,
+          "away_odds": 140,
+          "home_prob": 0.6173,
+          "overround": 1.0888
+        }
+      ],
+      "home_score": null,
+      "away_score": null,
+      "home_won": null,
+      "resolved_at": null
+    },
+    {
+      "id": "3e9d325c992e53dc",
+      "sport": "NBA",
+      "game_label": "OKC @ BOS",
+      "home_team": "BOS",
+      "away_team": "OKC",
+      "home_name": "Boston Celtics",
+      "away_name": "Oklahoma City Thunder",
+      "start_time": "2026-11-30T01:27:00.000Z",
+      "first_seen": "2026-11-29T18:35:03",
+      "opening_home_prob": 0.5,
+      "closing_home_prob": 0.5,
+      "market": [
+        {
+          "seen_at": "2026-11-29T18:35:03",
+          "sportsbook": "FanDuel",
+          "home_odds": -120,
+          "away_odds": -120,
+          "home_prob": 0.5,
+          "overround": 1.0909
         }
       ],
       "home_score": null,
