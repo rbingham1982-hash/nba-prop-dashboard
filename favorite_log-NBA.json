@@ -9405,7 +9405,7 @@
    "home_odds": -215,
    "away_odds": 180
   },
-  "last_seen": "2026-12-01T03:00:58"
+  "last_seen": "2026-12-01T10:12:33"
  },
  "SAS @ DAL|2026-12-05T02:40": {
   "label": "SAS @ DAL",
@@ -9429,7 +9429,7 @@
    "home_odds": 260,
    "away_odds": -320
   },
-  "last_seen": "2026-12-01T03:00:58"
+  "last_seen": "2026-12-01T10:12:33"
  },
  "LAL @ BOS|2026-11-28T23:27": {
   "label": "LAL @ BOS",
@@ -10024,12 +10024,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.6901,
-   "odds": -255,
-   "home_odds": -255,
-   "away_odds": 210
+   "fav_prob": 0.6854,
+   "odds": -250,
+   "home_odds": -250,
+   "away_odds": 205
   },
-  "last_seen": "2026-12-01T03:00:58"
+  "last_seen": "2026-12-01T10:12:33"
  },
  "NYK @ CHI|2026-12-02T01:10": {
   "label": "NYK @ CHI",
@@ -10048,12 +10048,12 @@
   "winner": null,
   "last": {
    "fav": "away",
-   "fav_prob": 0.7258,
-   "odds": -310,
-   "home_odds": 250,
-   "away_odds": -310
+   "fav_prob": 0.7328,
+   "odds": -320,
+   "home_odds": 260,
+   "away_odds": -320
   },
-  "last_seen": "2026-12-01T03:00:58"
+  "last_seen": "2026-12-01T10:12:33"
  },
  "TOR @ HOU|2026-12-02T01:40": {
   "label": "TOR @ HOU",
@@ -10077,7 +10077,7 @@
    "home_odds": -220,
    "away_odds": 184
   },
-  "last_seen": "2026-12-01T03:00:58"
+  "last_seen": "2026-12-01T10:12:33"
  },
  "ORL @ DEN|2026-12-01T09:39": {
   "label": "ORL @ DEN",
@@ -10126,5 +10126,29 @@
    "away_odds": 190
   },
   "last_seen": "2026-12-01T03:00:58"
+ },
+ "DEN @ ORL|2026-12-01T17:15": {
+  "label": "DEN @ ORL",
+  "home_name": "Orlando Magic",
+  "away_name": "Denver Nuggets",
+  "start_time": "2026-12-01T17:15:00.000Z",
+  "first_seen": "2026-12-01T10:12:33",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.7178,
+   "odds": -360,
+   "home_odds": 225,
+   "away_odds": -360
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.7178,
+   "odds": -360,
+   "home_odds": 225,
+   "away_odds": -360
+  },
+  "last_seen": "2026-12-01T10:12:33"
  }
 }
