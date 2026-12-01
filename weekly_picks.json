@@ -4434,8 +4434,8 @@
     "fair_prob": 0.5294,
     "blended_prob": 0.6205,
     "edge": 0.0911,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Derrick Henry",
@@ -4445,8 +4445,8 @@
     "fair_prob": 0.5713,
     "blended_prob": 0.5448,
     "edge": -0.0264,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Christian McCaffrey",
@@ -4456,8 +4456,8 @@
     "fair_prob": 0.5554,
     "blended_prob": 0.5324,
     "edge": -0.023,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Jonathan Taylor",
@@ -4467,8 +4467,8 @@
     "fair_prob": 0.4754,
     "blended_prob": 0.5236,
     "edge": 0.0483,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 2.0
    },
    {
     "player": "Chuba Hubbard",
@@ -4478,8 +4478,8 @@
     "fair_prob": 0.4647,
     "blended_prob": 0.4779,
     "edge": 0.0132,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 3.0
    },
    {
     "player": "Cam Skattebo",
@@ -4489,8 +4489,8 @@
     "fair_prob": 0.5554,
     "blended_prob": 0.4666,
     "edge": -0.0888,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Zach Charbonnet",
@@ -4500,8 +4500,8 @@
     "fair_prob": 0.4157,
     "blended_prob": 0.4523,
     "edge": 0.0365,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Bijan Robinson",
@@ -4511,8 +4511,8 @@
     "fair_prob": 0.5131,
     "blended_prob": 0.4507,
     "edge": -0.0624,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "George Kittle",
@@ -4522,8 +4522,8 @@
     "fair_prob": 0.3189,
     "blended_prob": 0.4397,
     "edge": 0.1208,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Brock Bowers",
@@ -4533,7 +4533,7 @@
     "fair_prob": 0.2839,
     "blended_prob": 0.4317,
     "edge": 0.1478,
-    "outcome": null,
+    "outcome": "dnp",
     "actual": null
    }
   ],
@@ -4548,8 +4548,8 @@
     "fair_prob": 0.4855,
     "blended_prob": 0.2018,
     "edge": -0.2837,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Pat Freiermuth",
@@ -4560,8 +4560,8 @@
     "fair_prob": 0.1482,
     "blended_prob": 0.4055,
     "edge": 0.2573,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "David Njoku",
@@ -4572,8 +4572,8 @@
     "fair_prob": 0.0739,
     "blended_prob": 0.2775,
     "edge": 0.2036,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Ja'Marr Chase",
@@ -4584,8 +4584,8 @@
     "fair_prob": 0.5214,
     "blended_prob": 0.3368,
     "edge": -0.1846,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Jakobi Meyers",
@@ -4596,8 +4596,8 @@
     "fair_prob": 0.3703,
     "blended_prob": 0.1901,
     "edge": -0.1802,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    }
   ],
   "wind": [
@@ -4647,8 +4647,8 @@
      "games": 10,
      "tilt": 0.256
     },
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Travis Hunter",
@@ -4661,8 +4661,8 @@
     "implied_prob": 0.6763,
     "team": "",
     "matchup": null,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 2.0
    },
    {
     "player": "Joe Burrow",
@@ -4682,8 +4682,8 @@
      "games": 10,
      "tilt": 0.071
     },
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 35.0
    },
    {
     "player": "Theo Johnson",
@@ -4703,7 +4703,7 @@
      "games": 10,
      "tilt": 0.278
     },
-    "outcome": null,
+    "outcome": "dnp",
     "actual": null
    },
    {
@@ -4717,8 +4717,8 @@
     "implied_prob": 0.525,
     "team": "",
     "matchup": null,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 142.0
    }
   ],
   "parlay_withheld_price": {
@@ -4788,6 +4788,6 @@
    "breakeven": 0.3091,
    "frozen_at": "2026-11-27T02:45:00"
   },
-  "graded": false
+  "graded": true
  }
 }
