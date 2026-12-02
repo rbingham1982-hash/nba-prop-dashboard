@@ -810,7 +810,7 @@
   "outcome": null,
   "last_line": 2.5,
   "last_odds": -115,
-  "last_seen": "2026-12-01T10:12:33"
+  "last_seen": "2026-12-02T09:41:39"
  },
  "Jacksonville Jaguars @ Chicago Bears|2026-12-06T18:01": {
   "dog": "Jacksonville Jaguars",
@@ -823,7 +823,7 @@
   "outcome": null,
   "last_line": 3.5,
   "last_odds": -110,
-  "last_seen": "2026-12-01T10:12:33"
+  "last_seen": "2026-12-02T09:41:39"
  },
  "Detroit Lions @ Atlanta Falcons|2026-12-06T18:01": {
   "dog": "Atlanta Falcons",
@@ -835,8 +835,8 @@
   "first_line": 3.5,
   "outcome": null,
   "last_line": 5.5,
-  "last_odds": -114,
-  "last_seen": "2026-12-01T10:12:33"
+  "last_odds": -110,
+  "last_seen": "2026-12-02T09:41:39"
  },
  "Philadelphia Eagles @ Arizona Cardinals|2026-12-06T21:06": {
   "dog": "Arizona Cardinals",
@@ -849,7 +849,7 @@
   "outcome": null,
   "last_line": 4.5,
   "last_odds": -110,
-  "last_seen": "2026-12-01T10:12:33"
+  "last_seen": "2026-12-02T09:41:39"
  },
  "Houston Texans @ Pittsburgh Steelers|2026-12-07T01:21": {
   "dog": "Pittsburgh Steelers",
@@ -860,8 +860,125 @@
   "first_seen": "2026-11-24T21:07:21",
   "first_line": 3.0,
   "outcome": null,
+  "last_line": 2.5,
+  "last_odds": -108,
+  "last_seen": "2026-12-02T09:41:39"
+ },
+ "Los Angeles Chargers @ Las Vegas Raiders|2026-12-13T21:06": {
+  "dog": "Los Angeles Chargers",
+  "dog_home": false,
+  "home_name": "Las Vegas Raiders",
+  "away_name": "Los Angeles Chargers",
+  "start_time": "2026-12-13T21:06:00.000Z",
+  "first_seen": "2026-12-02T09:41:39",
+  "first_line": 3.5,
+  "outcome": null,
+  "last_line": 3.5,
+  "last_odds": -120,
+  "last_seen": "2026-12-02T09:41:39"
+ },
+ "Houston Texans @ Washington Commanders|2026-12-13T18:01": {
+  "dog": "Washington Commanders",
+  "dog_home": true,
+  "home_name": "Washington Commanders",
+  "away_name": "Houston Texans",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "first_seen": "2026-12-02T09:41:39",
+  "first_line": 2.5,
+  "outcome": null,
+  "last_line": 2.5,
+  "last_odds": -115,
+  "last_seen": "2026-12-02T09:41:39"
+ },
+ "Los Angeles Rams @ San Francisco 49ers|2026-12-13T21:26": {
+  "dog": "Los Angeles Rams",
+  "dog_home": false,
+  "home_name": "San Francisco 49ers",
+  "away_name": "Los Angeles Rams",
+  "start_time": "2026-12-13T21:26:00.000Z",
+  "first_seen": "2026-12-02T09:41:39",
+  "first_line": 3.5,
+  "outcome": null,
+  "last_line": 3.5,
+  "last_odds": -110,
+  "last_seen": "2026-12-02T09:41:39"
+ },
+ "Buffalo Bills @ Green Bay Packers|2026-12-14T01:21": {
+  "dog": "Green Bay Packers",
+  "dog_home": true,
+  "home_name": "Green Bay Packers",
+  "away_name": "Buffalo Bills",
+  "start_time": "2026-12-14T01:21:00.000Z",
+  "first_seen": "2026-12-02T09:41:39",
+  "first_line": 3.0,
+  "outcome": null,
   "last_line": 3.0,
   "last_odds": -115,
-  "last_seen": "2026-12-01T10:12:33"
+  "last_seen": "2026-12-02T09:41:39"
+ },
+ "Tampa Bay Buccaneers @ Baltimore Ravens|2026-12-13T18:01": {
+  "dog": "Tampa Bay Buccaneers",
+  "dog_home": false,
+  "home_name": "Baltimore Ravens",
+  "away_name": "Tampa Bay Buccaneers",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "first_seen": "2026-12-02T09:41:39",
+  "first_line": 1.5,
+  "outcome": null,
+  "last_line": 1.5,
+  "last_odds": 100,
+  "last_seen": "2026-12-02T09:41:39"
+ },
+ "Atlanta Falcons @ Cleveland Browns|2026-12-13T18:01": {
+  "dog": "Atlanta Falcons",
+  "dog_home": false,
+  "home_name": "Cleveland Browns",
+  "away_name": "Atlanta Falcons",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "first_seen": "2026-12-02T09:41:39",
+  "first_line": 1.5,
+  "outcome": null,
+  "last_line": 1.5,
+  "last_odds": -110,
+  "last_seen": "2026-12-02T09:41:39"
+ },
+ "Denver Broncos @ New York Jets|2026-12-13T18:01": {
+  "dog": "New York Jets",
+  "dog_home": true,
+  "home_name": "New York Jets",
+  "away_name": "Denver Broncos",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "first_seen": "2026-12-02T09:41:39",
+  "first_line": 3.0,
+  "outcome": null,
+  "last_line": 3.0,
+  "last_odds": -105,
+  "last_seen": "2026-12-02T09:41:39"
+ },
+ "Indianapolis Colts @ Philadelphia Eagles|2026-12-13T18:01": {
+  "dog": "Indianapolis Colts",
+  "dog_home": false,
+  "home_name": "Philadelphia Eagles",
+  "away_name": "Indianapolis Colts",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "first_seen": "2026-12-02T09:41:39",
+  "first_line": 3.5,
+  "outcome": null,
+  "last_line": 3.5,
+  "last_odds": -110,
+  "last_seen": "2026-12-02T09:41:39"
+ },
+ "Kansas City Chiefs @ Cincinnati Bengals|2026-12-13T18:01": {
+  "dog": "Kansas City Chiefs",
+  "dog_home": false,
+  "home_name": "Cincinnati Bengals",
+  "away_name": "Kansas City Chiefs",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "first_seen": "2026-12-02T09:41:39",
+  "first_line": 1.5,
+  "outcome": null,
+  "last_line": 1.5,
+  "last_odds": -115,
+  "last_seen": "2026-12-02T09:41:39"
  }
 }

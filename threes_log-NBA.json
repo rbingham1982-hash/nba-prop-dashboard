@@ -4248,11 +4248,11 @@
   "outcome": null,
   "winner": null,
   "last": {
-   "home_odds": 130,
-   "away_odds": -154,
-   "home_prob": 0.4176
+   "home_odds": 112,
+   "away_odds": -132,
+   "home_prob": 0.4533
   },
-  "last_seen": "2026-12-01T10:12:35"
+  "last_seen": "2026-12-02T09:41:42"
  },
  "BOS @ OKC|2026-11-28T07:59": {
   "label": "BOS @ OKC",
@@ -4291,7 +4291,7 @@
    "away_odds": 100,
    "home_prob": 0.5385
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "home_odds": -140,
@@ -4314,7 +4314,7 @@
    "away_odds": 145,
    "home_prob": 0.6258
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "home_odds": -215,
@@ -4337,7 +4337,7 @@
    "away_odds": -105,
    "home_prob": 0.5287
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "home_odds": -135,
@@ -4360,7 +4360,7 @@
    "away_odds": -330,
    "home_prob": 0.2959
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "home_odds": 210,
@@ -4383,7 +4383,7 @@
    "away_odds": -135,
    "home_prob": 0.4713
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "home_odds": -105,
@@ -4406,7 +4406,7 @@
    "away_odds": -105,
    "home_prob": 0.5287
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "home_odds": -135,
@@ -4429,7 +4429,7 @@
    "away_odds": -105,
    "home_prob": 0.5287
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "home_odds": -135,
@@ -4452,7 +4452,7 @@
    "away_odds": -140,
    "home_prob": 0.4615
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "home_odds": 100,
@@ -4475,7 +4475,7 @@
    "away_odds": 125,
    "home_prob": 0.5912
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "home_odds": -180,
@@ -4498,7 +4498,7 @@
    "away_odds": -155,
    "home_prob": 0.4452
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "home_odds": 105,
@@ -4666,7 +4666,7 @@
    "away_odds": 180,
    "home_prob": 0.6565
   },
-  "last_seen": "2026-12-01T10:12:35"
+  "last_seen": "2026-12-02T09:41:42"
  },
  "LAL @ OKC|2026-11-30T01:03": {
   "label": "LAL @ OKC",
@@ -4920,5 +4920,51 @@
    "home_prob": 0.2822
   },
   "last_seen": "2026-12-01T10:12:35"
+ },
+ "MIN @ LAC|2026-12-03T03:40": {
+  "label": "MIN @ LAC",
+  "home_name": "Los Angeles Clippers",
+  "away_name": "Minnesota Timberwolves",
+  "start_time": "2026-12-03T03:40:00.000Z",
+  "luck_home": -1.53,
+  "luck_away": 1.86,
+  "bet": "home",
+  "first_seen": "2026-12-02T09:41:42",
+  "first": {
+   "home_odds": 162,
+   "away_odds": -194,
+   "home_prob": 0.3665
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": 162,
+   "away_odds": -194,
+   "home_prob": 0.3665
+  },
+  "last_seen": "2026-12-02T09:41:42"
+ },
+ "CHA @ ORL|2026-12-02T16:31": {
+  "label": "CHA @ ORL",
+  "home_name": "Orlando Magic",
+  "away_name": "Charlotte Hornets",
+  "start_time": "2026-12-02T16:31:00.000Z",
+  "luck_home": 1.88,
+  "luck_away": -1.03,
+  "bet": "away",
+  "first_seen": "2026-12-02T09:41:42",
+  "first": {
+   "home_odds": 125,
+   "away_odds": -180,
+   "home_prob": 0.4088
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": 125,
+   "away_odds": -180,
+   "home_prob": 0.4088
+  },
+  "last_seen": "2026-12-02T09:41:42"
  }
 }
