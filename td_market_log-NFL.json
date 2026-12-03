@@ -99,9 +99,9 @@
   "game": "Carolina Panthers @ Minnesota Vikings",
   "game_id": "36359286",
   "last": {
-   "american_odds": 130,
-   "implied_prob": 0.4348,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 125,
+   "implied_prob": 0.4444,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Aaron Jones",
@@ -261,9 +261,9 @@
   "game": "Miami Dolphins @ Denver Broncos",
   "game_id": "36359283",
   "last": {
-   "american_odds": 2200,
-   "implied_prob": 0.0435,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2000,
+   "implied_prob": 0.0476,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Adam Prentice",
@@ -387,9 +387,9 @@
   "game": "Miami Dolphins @ Denver Broncos",
   "game_id": "36359283",
   "last": {
-   "american_odds": 850,
-   "implied_prob": 0.1053,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 800,
+   "implied_prob": 0.1111,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Adam Trautman",
@@ -567,9 +567,9 @@
   "game": "Dallas Cowboys @ Seattle Seahawks",
   "game_id": "36359289",
   "last": {
-   "american_odds": 170,
-   "implied_prob": 0.3704,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 180,
+   "implied_prob": 0.3571,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "AJ Barner",
@@ -783,9 +783,9 @@
   "game": "Green Bay Packers @ New Orleans Saints",
   "game_id": "36359284",
   "last": {
-   "american_odds": 470,
-   "implied_prob": 0.1754,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 460,
+   "implied_prob": 0.1786,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Alvin Kamara",
@@ -891,9 +891,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 480,
-   "implied_prob": 0.1724,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 490,
+   "implied_prob": 0.1695,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Ameer Abdullah",
@@ -1001,7 +1001,7 @@
   "last": {
    "american_odds": -145,
    "implied_prob": 0.5918,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Amon-Ra St. Brown",
@@ -1035,9 +1035,9 @@
   "game": "Cincinnati Bengals @ Cleveland Browns",
   "game_id": "36359282",
   "last": {
-   "american_odds": 360,
-   "implied_prob": 0.2174,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 340,
+   "implied_prob": 0.2273,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Andrei Iosivas",
@@ -1145,7 +1145,7 @@
   "last": {
    "american_odds": 1900,
    "implied_prob": 0.05,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Andrew Armstrong",
@@ -1431,9 +1431,9 @@
   "game": "Carolina Panthers @ Minnesota Vikings",
   "game_id": "36359286",
   "last": {
-   "american_odds": 1900,
-   "implied_prob": 0.05,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1600,
+   "implied_prob": 0.0588,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Anthony Tyus III",
@@ -1618,6 +1618,24 @@
   "outcome": "void",
   "player": "Arizona Defense",
   "start_time": "2026-11-29T21:26:00.000Z"
+ },
+ "arizonadefense|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 700,
+   "implied_prob": 0.125,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 700,
+   "implied_prob": 0.125,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Arizona Defense",
+  "start_time": "2026-12-06T21:06:00.000Z"
  },
  "ashtondulin|36215317": {
   "actual": 0,
@@ -1883,7 +1901,7 @@
   "last": {
    "american_odds": 550,
    "implied_prob": 0.1538,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Atlanta Defense",
@@ -1991,7 +2009,7 @@
   "last": {
    "american_odds": 500,
    "implied_prob": 0.1667,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Audric Estime",
@@ -2097,9 +2115,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 320,
-   "implied_prob": 0.2381,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 350,
+   "implied_prob": 0.2222,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Austin Ekeler",
@@ -2189,7 +2207,7 @@
   "last": {
    "american_odds": 1000,
    "implied_prob": 0.0909,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Austin Hooper",
@@ -2295,9 +2313,9 @@
   "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
   "game_id": "36359279",
   "last": {
-   "american_odds": 500,
-   "implied_prob": 0.1667,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 550,
+   "implied_prob": 0.1538,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Baker Mayfield",
@@ -2549,7 +2567,7 @@
   "last": {
    "american_odds": 2000,
    "implied_prob": 0.0476,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Barion Brown",
@@ -2639,7 +2657,7 @@
   "last": {
    "american_odds": 1400,
    "implied_prob": 0.0667,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Bauer Sharp",
@@ -2709,9 +2727,9 @@
   "game": "Detroit Lions @ Atlanta Falcons",
   "game_id": "36359280",
   "last": {
-   "american_odds": 850,
-   "implied_prob": 0.1053,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 950,
+   "implied_prob": 0.0952,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Beaux Collins",
@@ -2819,7 +2837,7 @@
   "last": {
    "american_odds": 1000,
    "implied_prob": 0.0909,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Ben Sinnott",
@@ -3071,7 +3089,7 @@
   "last": {
    "american_odds": 1100,
    "implied_prob": 0.0833,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Ben Yurosek",
@@ -3161,7 +3179,7 @@
   "last": {
    "american_odds": 115,
    "implied_prob": 0.4651,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Bhayshul Tuten",
@@ -3249,9 +3267,9 @@
   "game": "Detroit Lions @ Atlanta Falcons",
   "game_id": "36359280",
   "last": {
-   "american_odds": -240,
-   "implied_prob": 0.7059,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": -250,
+   "implied_prob": 0.7143,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Bijan Robinson",
@@ -3339,9 +3357,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": -110,
-   "implied_prob": 0.5238,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": -120,
+   "implied_prob": 0.5455,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Blake Corum",
@@ -3431,7 +3449,7 @@
   "last": {
    "american_odds": 650,
    "implied_prob": 0.1333,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Blake Whiteheart",
@@ -3503,7 +3521,7 @@
   "last": {
    "american_odds": 1100,
    "implied_prob": 0.0833,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Bo Melton",
@@ -3593,7 +3611,7 @@
   "last": {
    "american_odds": 600,
    "implied_prob": 0.1429,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Bo Nix",
@@ -3971,7 +3989,7 @@
   "last": {
    "american_odds": 3500,
    "implied_prob": 0.0278,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Brayden Willis",
@@ -4131,9 +4149,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 3000,
-   "implied_prob": 0.0323,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2700,
+   "implied_prob": 0.0357,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Brennan Presley",
@@ -4239,9 +4257,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 310,
-   "implied_prob": 0.2439,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 350,
+   "implied_prob": 0.2222,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Brenton Strange",
@@ -4313,7 +4331,7 @@
   "last": {
    "american_odds": 2000,
    "implied_prob": 0.0476,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Brevin Jordan",
@@ -4421,7 +4439,7 @@
   "last": {
    "american_odds": 500,
    "implied_prob": 0.1667,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Brevyn Spann-Ford",
@@ -4545,9 +4563,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 320,
-   "implied_prob": 0.2381,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 370,
+   "implied_prob": 0.2128,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Brian Thomas Jr.",
@@ -4588,6 +4606,24 @@
   "outcome": "loss",
   "player": "Britain Covey",
   "start_time": "2026-11-22T18:01:00.000Z"
+ },
+ "britaincovey|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 1300,
+   "implied_prob": 0.0714,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 1300,
+   "implied_prob": 0.0714,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Britain Covey",
+  "start_time": "2026-12-06T21:06:00.000Z"
  },
  "brockbowers|36215320": {
   "actual": 2,
@@ -4751,6 +4787,24 @@
   "player": "Brock Purdy",
   "start_time": "2026-11-29T21:26:00.000Z"
  },
+ "brockpurdy|36359285": {
+  "actual": null,
+  "first": {
+   "american_odds": 460,
+   "implied_prob": 0.1786,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "San Francisco 49ers @ New York Giants",
+  "game_id": "36359285",
+  "last": {
+   "american_odds": 460,
+   "implied_prob": 0.1786,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Brock Purdy",
+  "start_time": "2026-12-06T18:01:00.000Z"
+ },
  "brockwright|35605986": {
   "actual": 0,
   "first": {
@@ -4851,9 +4905,9 @@
   "game": "Detroit Lions @ Atlanta Falcons",
   "game_id": "36359280",
   "last": {
-   "american_odds": 850,
-   "implied_prob": 0.1053,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 800,
+   "implied_prob": 0.1111,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Brock Wright",
@@ -4941,9 +4995,9 @@
   "game": "Green Bay Packers @ New Orleans Saints",
   "game_id": "36359284",
   "last": {
-   "american_odds": 1700,
-   "implied_prob": 0.0556,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1600,
+   "implied_prob": 0.0588,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Bryce Lance",
@@ -5033,7 +5087,7 @@
   "last": {
    "american_odds": 2200,
    "implied_prob": 0.0435,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Brycen Tremayne",
@@ -5121,9 +5175,9 @@
   "game": "Carolina Panthers @ Minnesota Vikings",
   "game_id": "36359286",
   "last": {
-   "american_odds": 750,
-   "implied_prob": 0.1176,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 700,
+   "implied_prob": 0.125,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Bryce Young",
@@ -5211,9 +5265,9 @@
   "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
   "game_id": "36359279",
   "last": {
-   "american_odds": -185,
-   "implied_prob": 0.6491,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": -200,
+   "implied_prob": 0.6667,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Bucky Irving",
@@ -5321,7 +5375,7 @@
   "last": {
    "american_odds": 650,
    "implied_prob": 0.1333,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Buffalo Defense",
@@ -5409,9 +5463,9 @@
   "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
   "game_id": "36359279",
   "last": {
-   "american_odds": 350,
-   "implied_prob": 0.2222,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 360,
+   "implied_prob": 0.2174,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Cade Otton",
@@ -5501,7 +5555,7 @@
   "last": {
    "american_odds": 2000,
    "implied_prob": 0.0476,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Cade Stover",
@@ -5609,7 +5663,7 @@
   "last": {
    "american_odds": 550,
    "implied_prob": 0.1538,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Caleb Douglas",
@@ -5697,9 +5751,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 390,
-   "implied_prob": 0.2041,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 420,
+   "implied_prob": 0.1923,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Caleb Williams",
@@ -5787,9 +5841,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 850,
-   "implied_prob": 0.1053,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 900,
+   "implied_prob": 0.1,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Calvin Ridley",
@@ -5895,9 +5949,9 @@
   "game": "Dallas Cowboys @ Seattle Seahawks",
   "game_id": "36359289",
   "last": {
-   "american_odds": 2700,
-   "implied_prob": 0.0357,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 3000,
+   "implied_prob": 0.0323,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Camden Brown",
@@ -5987,7 +6041,7 @@
   "last": {
    "american_odds": 4500,
    "implied_prob": 0.0217,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Cameron Latu",
@@ -6093,9 +6147,9 @@
   "game": "Cincinnati Bengals @ Cleveland Browns",
   "game_id": "36359282",
   "last": {
-   "american_odds": 2700,
-   "implied_prob": 0.0357,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2500,
+   "implied_prob": 0.0385,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Cam Grandy",
@@ -6273,9 +6327,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 500,
-   "implied_prob": 0.1667,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 550,
+   "implied_prob": 0.1538,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Cam Ward",
@@ -6363,9 +6417,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 230,
-   "implied_prob": 0.303,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 240,
+   "implied_prob": 0.2941,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Carnell Tate",
@@ -6455,7 +6509,7 @@
   "last": {
    "american_odds": 900,
    "implied_prob": 0.1,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Carolina Defense",
@@ -6543,9 +6597,9 @@
   "game": "Cincinnati Bengals @ Cleveland Browns",
   "game_id": "36359282",
   "last": {
-   "american_odds": 1600,
-   "implied_prob": 0.0588,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1500,
+   "implied_prob": 0.0625,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Carsen Ryan",
@@ -6777,9 +6831,9 @@
   "game": "Dallas Cowboys @ Seattle Seahawks",
   "game_id": "36359289",
   "last": {
-   "american_odds": 115,
-   "implied_prob": 0.4651,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 110,
+   "implied_prob": 0.4762,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "CeeDee Lamb",
@@ -6921,9 +6975,9 @@
   "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
   "game_id": "36359279",
   "last": {
-   "american_odds": 700,
-   "implied_prob": 0.125,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 750,
+   "implied_prob": 0.1176,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Charlie Kolar",
@@ -7013,7 +7067,7 @@
   "last": {
    "american_odds": 600,
    "implied_prob": 0.1429,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Charlie Woerner",
@@ -7119,9 +7173,9 @@
   "game": "Cincinnati Bengals @ Cleveland Browns",
   "game_id": "36359282",
   "last": {
-   "american_odds": 120,
-   "implied_prob": 0.4545,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 135,
+   "implied_prob": 0.4255,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Chase Brown",
@@ -7211,7 +7265,7 @@
   "last": {
    "american_odds": 1000,
    "implied_prob": 0.0909,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Chicago Defense",
@@ -7317,9 +7371,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 240,
-   "implied_prob": 0.2941,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 260,
+   "implied_prob": 0.2778,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Chigoziem Okonkwo",
@@ -7407,9 +7461,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 430,
-   "implied_prob": 0.1887,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 440,
+   "implied_prob": 0.1852,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Chimere Dike",
@@ -7517,7 +7571,7 @@
   "last": {
    "american_odds": 1000,
    "implied_prob": 0.0909,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Chris Bell",
@@ -7595,6 +7649,24 @@
   "player": "Chris Blair",
   "start_time": "2026-11-29T18:01:00.000Z"
  },
+ "chrisblair|36359280": {
+  "actual": null,
+  "first": {
+   "american_odds": 750,
+   "implied_prob": 0.1176,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Detroit Lions @ Atlanta Falcons",
+  "game_id": "36359280",
+  "last": {
+   "american_odds": 750,
+   "implied_prob": 0.1176,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Chris Blair",
+  "start_time": "2026-12-06T18:01:00.000Z"
+ },
  "chrisbrooks|35607031": {
   "actual": 0,
   "first": {
@@ -7643,7 +7715,7 @@
   "last": {
    "american_odds": 700,
    "implied_prob": 0.125,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Chris Brooks",
@@ -7731,9 +7803,9 @@
   "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
   "game_id": "36359279",
   "last": {
-   "american_odds": 360,
-   "implied_prob": 0.2174,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 370,
+   "implied_prob": 0.2128,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Chris Godwin",
@@ -7821,9 +7893,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 1500,
-   "implied_prob": 0.0625,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2000,
+   "implied_prob": 0.0476,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Chris Manhertz",
@@ -7931,7 +8003,7 @@
   "last": {
    "american_odds": 230,
    "implied_prob": 0.303,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Chris Olave",
@@ -8039,7 +8111,7 @@
   "last": {
    "american_odds": 115,
    "implied_prob": 0.4651,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Chris Rodriguez Jr.",
@@ -8145,9 +8217,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": -230,
-   "implied_prob": 0.697,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": -220,
+   "implied_prob": 0.6875,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Christian McCaffrey",
@@ -8219,7 +8291,7 @@
   "last": {
    "american_odds": 120,
    "implied_prob": 0.4545,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Christian Watson",
@@ -8309,7 +8381,7 @@
   "last": {
    "american_odds": -130,
    "implied_prob": 0.5652,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Chuba Hubbard",
@@ -8415,9 +8487,9 @@
   "game": "Cincinnati Bengals @ Cleveland Browns",
   "game_id": "36359282",
   "last": {
-   "american_odds": 1000,
-   "implied_prob": 0.0909,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 950,
+   "implied_prob": 0.0952,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Cincinnati Defense",
@@ -8505,9 +8577,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 650,
-   "implied_prob": 0.1333,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 700,
+   "implied_prob": 0.125,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "CJ Daniels",
@@ -8649,9 +8721,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 800,
-   "implied_prob": 0.1111,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 750,
+   "implied_prob": 0.1176,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "C.J. Stroud",
@@ -8739,9 +8811,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 2200,
-   "implied_prob": 0.0435,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2500,
+   "implied_prob": 0.0385,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "C.J. Williams",
@@ -8829,9 +8901,9 @@
   "game": "Cincinnati Bengals @ Cleveland Browns",
   "game_id": "36359282",
   "last": {
-   "american_odds": 750,
-   "implied_prob": 0.1176,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 700,
+   "implied_prob": 0.125,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Cleveland Defense",
@@ -9011,7 +9083,7 @@
   "last": {
    "american_odds": 1400,
    "implied_prob": 0.0667,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Cody White",
@@ -9117,9 +9189,9 @@
   "game": "Cincinnati Bengals @ Cleveland Browns",
   "game_id": "36359282",
   "last": {
-   "american_odds": 500,
-   "implied_prob": 0.1667,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 900,
+   "implied_prob": 0.1,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Colbie Young",
@@ -9207,9 +9279,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 430,
-   "implied_prob": 0.1887,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 420,
+   "implied_prob": 0.1923,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Colby Parkinson",
@@ -9351,9 +9423,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 1200,
-   "implied_prob": 0.0769,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1300,
+   "implied_prob": 0.0714,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Colson Yankoff",
@@ -9603,9 +9675,9 @@
   "game": "Dallas Cowboys @ Seattle Seahawks",
   "game_id": "36359289",
   "last": {
-   "american_odds": 270,
-   "implied_prob": 0.2703,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 280,
+   "implied_prob": 0.2632,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Cooper Kupp",
@@ -9693,9 +9765,9 @@
   "game": "Buffalo Bills @ New England Patriots",
   "game_id": "36359287",
   "last": {
-   "american_odds": 500,
-   "implied_prob": 0.1667,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 490,
+   "implied_prob": 0.1695,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Corey Kiner",
@@ -9783,9 +9855,9 @@
   "game": "Miami Dolphins @ Denver Broncos",
   "game_id": "36359283",
   "last": {
-   "american_odds": 290,
-   "implied_prob": 0.2564,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 280,
+   "implied_prob": 0.2632,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Courtland Sutton",
@@ -9891,9 +9963,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 850,
-   "implied_prob": 0.1053,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1000,
+   "implied_prob": 0.0909,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Cyrus Allen",
@@ -10001,7 +10073,7 @@
   "last": {
    "american_odds": 600,
    "implied_prob": 0.1429,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Dak Prescott",
@@ -10109,7 +10181,7 @@
   "last": {
    "american_odds": 650,
    "implied_prob": 0.1333,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Dallas Defense",
@@ -10323,9 +10395,9 @@
   "game": "Buffalo Bills @ New England Patriots",
   "game_id": "36359287",
   "last": {
-   "american_odds": 300,
-   "implied_prob": 0.25,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 290,
+   "implied_prob": 0.2564,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Dalton Kincaid",
@@ -10413,9 +10485,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 480,
-   "implied_prob": 0.1724,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 500,
+   "implied_prob": 0.1667,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Dalton Schultz",
@@ -10503,9 +10575,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": -120,
-   "implied_prob": 0.5455,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": -105,
+   "implied_prob": 0.5122,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "D'Andre Swift",
@@ -10593,9 +10665,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 650,
-   "implied_prob": 0.1333,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 700,
+   "implied_prob": 0.125,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Daniel Bellinger",
@@ -10871,6 +10943,24 @@
   "player": "Darius Cooper",
   "start_time": "2026-11-22T18:01:00.000Z"
  },
+ "dariuscooper|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 250,
+   "implied_prob": 0.2857,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 250,
+   "implied_prob": 0.2857,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Darius Cooper",
+  "start_time": "2026-12-06T21:06:00.000Z"
+ },
  "darnellmooney|36244873": {
   "actual": 0,
   "first": {
@@ -10953,9 +11043,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 700,
-   "implied_prob": 0.125,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 750,
+   "implied_prob": 0.1176,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Darnell Mooney",
@@ -11045,7 +11135,7 @@
   "last": {
    "american_odds": 550,
    "implied_prob": 0.1538,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Darnell Washington",
@@ -11135,7 +11225,7 @@
   "last": {
    "american_odds": 550,
    "implied_prob": 0.1538,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Darren Waller",
@@ -11225,7 +11315,7 @@
   "last": {
    "american_odds": 3000,
    "implied_prob": 0.0323,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "David Martin-Robinson",
@@ -11295,9 +11385,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 155,
-   "implied_prob": 0.3922,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 150,
+   "implied_prob": 0.4,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "David Montgomery",
@@ -11387,7 +11477,7 @@
   "last": {
    "american_odds": 650,
    "implied_prob": 0.1333,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "David Njoku",
@@ -11621,7 +11711,7 @@
   "last": {
    "american_odds": 550,
    "implied_prob": 0.1538,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Dawson Knox",
@@ -11735,6 +11825,24 @@
   "player": "DeAndre Carter",
   "start_time": "2026-11-22T18:01:00.000Z"
  },
+ "deandrecarter|36359280": {
+  "actual": null,
+  "first": {
+   "american_odds": 1800,
+   "implied_prob": 0.0526,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Detroit Lions @ Atlanta Falcons",
+  "game_id": "36359280",
+  "last": {
+   "american_odds": 1800,
+   "implied_prob": 0.0526,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "DeAndre Carter",
+  "start_time": "2026-12-06T18:01:00.000Z"
+ },
  "deebosamuel|35605987": {
   "actual": 0,
   "first": {
@@ -11819,7 +11927,7 @@
   "last": {
    "american_odds": 260,
    "implied_prob": 0.2778,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Deebo Samuel",
@@ -11927,7 +12035,7 @@
   "last": {
    "american_odds": 1800,
    "implied_prob": 0.0526,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "DeeJay Dallas",
@@ -12105,9 +12213,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 600,
-   "implied_prob": 0.1429,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 550,
+   "implied_prob": 0.1538,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "DeMarcus Robinson",
@@ -12195,9 +12303,9 @@
   "game": "Buffalo Bills @ New England Patriots",
   "game_id": "36359287",
   "last": {
-   "american_odds": 490,
-   "implied_prob": 0.1695,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 460,
+   "implied_prob": 0.1786,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Demario Douglas",
@@ -12321,9 +12429,9 @@
   "game": "Miami Dolphins @ Denver Broncos",
   "game_id": "36359283",
   "last": {
-   "american_odds": 460,
-   "implied_prob": 0.1786,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 470,
+   "implied_prob": 0.1754,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Denver Defense",
@@ -12503,7 +12611,7 @@
   "last": {
    "american_odds": 1600,
    "implied_prob": 0.0588,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Derius Davis",
@@ -12755,7 +12863,7 @@
   "last": {
    "american_odds": 600,
    "implied_prob": 0.1429,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Detroit Defense",
@@ -12845,7 +12953,7 @@
   "last": {
    "american_odds": 350,
    "implied_prob": 0.2222,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Devaughn Vele",
@@ -13041,9 +13149,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 320,
-   "implied_prob": 0.2381,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 280,
+   "implied_prob": 0.2632,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Devin Singletary",
@@ -13084,6 +13192,24 @@
   "outcome": "loss",
   "player": "DeVonta Smith",
   "start_time": "2026-11-22T18:01:00.000Z"
+ },
+ "devontasmith|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 155,
+   "implied_prob": 0.3922,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 155,
+   "implied_prob": 0.3922,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "DeVonta Smith",
+  "start_time": "2026-12-06T21:06:00.000Z"
  },
  "devontezwalker|36215313": {
   "actual": null,
@@ -13365,9 +13491,9 @@
   "game": "Miami Dolphins @ Denver Broncos",
   "game_id": "36359283",
   "last": {
-   "american_odds": 3300,
-   "implied_prob": 0.0294,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 3500,
+   "implied_prob": 0.0278,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "DJ Herman",
@@ -13475,7 +13601,7 @@
   "last": {
    "american_odds": 240,
    "implied_prob": 0.2941,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "D.J. Moore",
@@ -13581,9 +13707,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 380,
-   "implied_prob": 0.2083,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 390,
+   "implied_prob": 0.2041,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "DK Metcalf",
@@ -13689,9 +13815,9 @@
   "game": "Cincinnati Bengals @ Cleveland Browns",
   "game_id": "36359282",
   "last": {
-   "american_odds": 480,
-   "implied_prob": 0.1724,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 340,
+   "implied_prob": 0.2273,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Dohnte Meyers",
@@ -13925,7 +14051,7 @@
   "last": {
    "american_odds": 120,
    "implied_prob": 0.4545,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Drake London",
@@ -14213,7 +14339,7 @@
   "last": {
    "american_odds": 1000,
    "implied_prob": 0.0909,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Drew Sample",
@@ -14429,7 +14555,7 @@
   "last": {
    "american_odds": 550,
    "implied_prob": 0.1538,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Dylan Sampson",
@@ -14517,9 +14643,9 @@
   "game": "Buffalo Bills @ New England Patriots",
   "game_id": "36359287",
   "last": {
-   "american_odds": 950,
-   "implied_prob": 0.0952,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 900,
+   "implied_prob": 0.1,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Efton Chism III",
@@ -14607,9 +14733,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 410,
-   "implied_prob": 0.1961,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 420,
+   "implied_prob": 0.1923,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Elic Ayomanor",
@@ -14697,9 +14823,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 2000,
-   "implied_prob": 0.0476,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2200,
+   "implied_prob": 0.0435,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Eli Heidenreich",
@@ -14794,6 +14920,24 @@
   "outcome": "loss",
   "player": "Elijah Higgins",
   "start_time": "2026-11-29T21:26:00.000Z"
+ },
+ "elijahhiggins|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 950,
+   "implied_prob": 0.0952,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 950,
+   "implied_prob": 0.0952,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Elijah Higgins",
+  "start_time": "2026-12-06T21:06:00.000Z"
  },
  "elijahmitchell|36215324": {
   "actual": 0,
@@ -14902,6 +15046,24 @@
   "outcome": "void",
   "player": "Elijah Moore",
   "start_time": "2026-11-22T18:01:00.000Z"
+ },
+ "elijahmoore|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 1100,
+   "implied_prob": 0.0833,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 1100,
+   "implied_prob": 0.0833,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Elijah Moore",
+  "start_time": "2026-12-06T21:06:00.000Z"
  },
  "elijahsarratt|36215313": {
   "actual": null,
@@ -15077,7 +15239,7 @@
   "last": {
    "american_odds": 500,
    "implied_prob": 0.1667,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Eli Raridon",
@@ -15155,6 +15317,24 @@
   "player": "Eli Stowers",
   "start_time": "2026-11-22T18:01:00.000Z"
  },
+ "elistowers|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 700,
+   "implied_prob": 0.125,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 700,
+   "implied_prob": 0.125,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Eli Stowers",
+  "start_time": "2026-12-06T21:06:00.000Z"
+ },
  "emanuelwilson|36215323": {
   "actual": null,
   "first": {
@@ -15226,6 +15406,24 @@
   "outcome": "void",
   "player": "Emanuel Wilson",
   "start_time": "2026-11-29T21:26:00.000Z"
+ },
+ "emanuelwilson|36359289": {
+  "actual": null,
+  "first": {
+   "american_odds": 1400,
+   "implied_prob": 0.0667,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "game_id": "36359289",
+  "last": {
+   "american_odds": 1400,
+   "implied_prob": 0.0667,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Emanuel Wilson",
+  "start_time": "2026-12-08T01:16:00.000Z"
  },
  "emaridemercado|36244874": {
   "actual": 0,
@@ -15311,7 +15509,7 @@
   "last": {
    "american_odds": 2000,
    "implied_prob": 0.0476,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Emari Demercado",
@@ -15383,7 +15581,7 @@
   "last": {
    "american_odds": 210,
    "implied_prob": 0.3226,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Emeka Egbuka",
@@ -15489,9 +15687,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 290,
-   "implied_prob": 0.2564,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 330,
+   "implied_prob": 0.2326,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Emmett Johnson",
@@ -15581,7 +15779,7 @@
   "last": {
    "american_odds": 1000,
    "implied_prob": 0.0909,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Eric Saubert",
@@ -15669,9 +15867,9 @@
   "game": "Miami Dolphins @ Denver Broncos",
   "game_id": "36359283",
   "last": {
-   "american_odds": 430,
-   "implied_prob": 0.1887,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 450,
+   "implied_prob": 0.1818,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Evan Engram",
@@ -15767,6 +15965,24 @@
   "player": "Evan Hull",
   "start_time": "2026-11-29T21:26:00.000Z"
  },
+ "evanhull|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 1200,
+   "implied_prob": 0.0769,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 1200,
+   "implied_prob": 0.0769,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Evan Hull",
+  "start_time": "2026-12-06T21:06:00.000Z"
+ },
  "feleipefranks|36244867": {
   "actual": null,
   "first": {
@@ -15851,7 +16067,7 @@
   "last": {
    "american_odds": 10000,
    "implied_prob": 0.0099,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Feleipe Franks",
@@ -15993,9 +16209,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 1300,
-   "implied_prob": 0.0714,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1400,
+   "implied_prob": 0.0667,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Foster Moreau",
@@ -16227,9 +16443,9 @@
   "game": "Carolina Panthers @ Minnesota Vikings",
   "game_id": "36359286",
   "last": {
-   "american_odds": 1000,
-   "implied_prob": 0.0909,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 950,
+   "implied_prob": 0.0952,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Gavin Bartholomew",
@@ -16461,9 +16677,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 160,
-   "implied_prob": 0.3846,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 145,
+   "implied_prob": 0.4082,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "George Kittle",
@@ -16571,7 +16787,7 @@
   "last": {
    "american_odds": 165,
    "implied_prob": 0.3774,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "George Pickens",
@@ -16661,7 +16877,7 @@
   "last": {
    "american_odds": 500,
    "implied_prob": 0.1667,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Germie Bernard",
@@ -16739,6 +16955,24 @@
   "player": "Grant Calcaterra",
   "start_time": "2026-11-22T18:01:00.000Z"
  },
+ "grantcalcaterra|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 2000,
+   "implied_prob": 0.0476,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 2000,
+   "implied_prob": 0.0476,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Grant Calcaterra",
+  "start_time": "2026-12-06T21:06:00.000Z"
+ },
  "greenbaydefense|35607031": {
   "actual": null,
   "first": {
@@ -16805,7 +17039,7 @@
   "last": {
    "american_odds": 800,
    "implied_prob": 0.1111,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Green Bay Defense",
@@ -16911,9 +17145,9 @@
   "game": "Buffalo Bills @ New England Patriots",
   "game_id": "36359287",
   "last": {
-   "american_odds": 2500,
-   "implied_prob": 0.0385,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2700,
+   "implied_prob": 0.0357,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Greg Dortch",
@@ -17019,9 +17253,9 @@
   "game": "Miami Dolphins @ Denver Broncos",
   "game_id": "36359283",
   "last": {
-   "american_odds": 800,
-   "implied_prob": 0.1111,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 850,
+   "implied_prob": 0.1053,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Greg Dulcich",
@@ -17181,9 +17415,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 420,
-   "implied_prob": 0.1923,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 430,
+   "implied_prob": 0.1887,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Gunnar Helm",
@@ -17307,9 +17541,9 @@
   "game": "Cincinnati Bengals @ Cleveland Browns",
   "game_id": "36359282",
   "last": {
-   "american_odds": 320,
-   "implied_prob": 0.2381,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 310,
+   "implied_prob": 0.2439,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Harold Fannin Jr.",
@@ -17386,6 +17620,24 @@
   "outcome": "loss",
   "player": "Harrison Wallace III",
   "start_time": "2026-11-29T21:26:00.000Z"
+ },
+ "harrisonwallace|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 550,
+   "implied_prob": 0.1538,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 550,
+   "implied_prob": 0.1538,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Harrison Wallace III",
+  "start_time": "2026-12-06T21:06:00.000Z"
  },
  "haydenrucci|36215316": {
   "actual": null,
@@ -17523,9 +17775,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 800,
-   "implied_prob": 0.1111,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 850,
+   "implied_prob": 0.1053,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Houston Defense",
@@ -17613,9 +17865,9 @@
   "game": "Buffalo Bills @ New England Patriots",
   "game_id": "36359287",
   "last": {
-   "american_odds": 450,
-   "implied_prob": 0.1818,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 430,
+   "implied_prob": 0.1887,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Hunter Henry",
@@ -17674,6 +17926,24 @@
   "outcome": "loss",
   "player": "Hunter Long",
   "start_time": "2026-11-29T21:26:00.000Z"
+ },
+ "hunterlong|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 1900,
+   "implied_prob": 0.05,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 1900,
+   "implied_prob": 0.05,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Hunter Long",
+  "start_time": "2026-12-06T21:06:00.000Z"
  },
  "hunterluepke|35599534": {
   "actual": 0,
@@ -17775,9 +18045,9 @@
   "game": "Dallas Cowboys @ Seattle Seahawks",
   "game_id": "36359289",
   "last": {
-   "american_odds": 1700,
-   "implied_prob": 0.0556,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1600,
+   "implied_prob": 0.0588,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Hunter Luepke",
@@ -18047,7 +18317,7 @@
   "last": {
    "american_odds": 3000,
    "implied_prob": 0.0323,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Irv Charles",
@@ -18153,9 +18423,9 @@
   "game": "Detroit Lions @ Atlanta Falcons",
   "game_id": "36359280",
   "last": {
-   "american_odds": 360,
-   "implied_prob": 0.2174,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 370,
+   "implied_prob": 0.2128,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Isaac TeSlaa",
@@ -18245,7 +18515,7 @@
   "last": {
    "american_odds": 1100,
    "implied_prob": 0.0833,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Isaiah Bond",
@@ -18423,9 +18693,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 230,
-   "implied_prob": 0.303,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 240,
+   "implied_prob": 0.2941,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Isaiah Likely",
@@ -18747,9 +19017,9 @@
   "game": "Cincinnati Bengals @ Cleveland Browns",
   "game_id": "36359282",
   "last": {
-   "american_odds": 600,
-   "implied_prob": 0.1429,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 700,
+   "implied_prob": 0.125,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jack Endries",
@@ -18855,9 +19125,9 @@
   "game": "Buffalo Bills @ New England Patriots",
   "game_id": "36359287",
   "last": {
-   "american_odds": 2200,
-   "implied_prob": 0.0435,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2000,
+   "implied_prob": 0.0476,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jackson Hawes",
@@ -19017,9 +19287,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 950,
-   "implied_prob": 0.0952,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1000,
+   "implied_prob": 0.0909,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jacksonville Defense",
@@ -19035,9 +19305,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 3500,
-   "implied_prob": 0.0278,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 3000,
+   "implied_prob": 0.0323,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jack Stoll",
@@ -19125,9 +19395,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 600,
-   "implied_prob": 0.1429,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 550,
+   "implied_prob": 0.1538,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jacob Cowing",
@@ -19359,9 +19629,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": -120,
-   "implied_prob": 0.5455,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": -110,
+   "implied_prob": 0.5238,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jacory Croskey-Merritt",
@@ -19449,9 +19719,9 @@
   "game": "Dallas Cowboys @ Seattle Seahawks",
   "game_id": "36359289",
   "last": {
-   "american_odds": 185,
-   "implied_prob": 0.3509,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 200,
+   "implied_prob": 0.3333,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jadarian Price",
@@ -19649,7 +19919,7 @@
   "last": {
    "american_odds": 2200,
    "implied_prob": 0.0435,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jahdae Walker",
@@ -19757,7 +20027,7 @@
   "last": {
    "american_odds": -425,
    "implied_prob": 0.8095,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jahmyr Gibbs",
@@ -19863,9 +20133,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 2700,
-   "implied_prob": 0.0357,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2500,
+   "implied_prob": 0.0385,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jake Briningstool",
@@ -20079,9 +20349,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 185,
-   "implied_prob": 0.3509,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 210,
+   "implied_prob": 0.3226,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jakobi Meyers",
@@ -20243,7 +20513,7 @@
   "last": {
    "american_odds": 340,
    "implied_prob": 0.2273,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jalen Coker",
@@ -20565,9 +20835,9 @@
   "game": "Miami Dolphins @ Denver Broncos",
   "game_id": "36359283",
   "last": {
-   "american_odds": 2700,
-   "implied_prob": 0.0357,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 3000,
+   "implied_prob": 0.0323,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jalen Tolbert",
@@ -20655,9 +20925,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 1900,
-   "implied_prob": 0.05,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2000,
+   "implied_prob": 0.0476,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jalin Hyatt",
@@ -20799,9 +21069,9 @@
   "game": "Cincinnati Bengals @ Cleveland Browns",
   "game_id": "36359282",
   "last": {
-   "american_odds": 100,
-   "implied_prob": 0.5,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 105,
+   "implied_prob": 0.4878,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Ja'Marr Chase",
@@ -20824,6 +21094,24 @@
   "outcome": "win",
   "player": "Jameis Winston",
   "start_time": "2026-11-29T18:01:00.000Z"
+ },
+ "jameiswinston|36359285": {
+  "actual": null,
+  "first": {
+   "american_odds": 410,
+   "implied_prob": 0.1961,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "San Francisco 49ers @ New York Giants",
+  "game_id": "36359285",
+  "last": {
+   "american_odds": 410,
+   "implied_prob": 0.1961,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Jameis Winston",
+  "start_time": "2026-12-06T18:01:00.000Z"
  },
  "jamescook|35607552": {
   "actual": 1,
@@ -20927,7 +21215,7 @@
   "last": {
    "american_odds": -170,
    "implied_prob": 0.6296,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "James Cook",
@@ -21035,7 +21323,7 @@
   "last": {
    "american_odds": 2200,
    "implied_prob": 0.0435,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "James Mitchell",
@@ -21141,9 +21429,9 @@
   "game": "Detroit Lions @ Atlanta Falcons",
   "game_id": "36359280",
   "last": {
-   "american_odds": 130,
-   "implied_prob": 0.4348,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 135,
+   "implied_prob": 0.4255,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jameson Williams",
@@ -21249,9 +21537,9 @@
   "game": "Detroit Lions @ Atlanta Falcons",
   "game_id": "36359280",
   "last": {
-   "american_odds": 1000,
-   "implied_prob": 0.0909,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1100,
+   "implied_prob": 0.0833,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jared Goff",
@@ -21323,7 +21611,7 @@
   "last": {
    "american_odds": 4000,
    "implied_prob": 0.0244,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jared Wayne",
@@ -21429,9 +21717,9 @@
   "game": "Dallas Cowboys @ Seattle Seahawks",
   "game_id": "36359289",
   "last": {
-   "american_odds": 950,
-   "implied_prob": 0.0952,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 900,
+   "implied_prob": 0.1,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jashaun Corbin",
@@ -21503,7 +21791,7 @@
   "last": {
    "american_odds": 2200,
    "implied_prob": 0.0435,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Ja'Tavion Sanders",
@@ -21699,9 +21987,9 @@
   "game": "Dallas Cowboys @ Seattle Seahawks",
   "game_id": "36359289",
   "last": {
-   "american_odds": -145,
-   "implied_prob": 0.5918,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": -150,
+   "implied_prob": 0.6,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Javonte Williams",
@@ -21789,9 +22077,9 @@
   "game": "Dallas Cowboys @ Seattle Seahawks",
   "game_id": "36359289",
   "last": {
-   "american_odds": -200,
-   "implied_prob": 0.6667,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": -195,
+   "implied_prob": 0.661,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jaxon Smith-Njigba",
@@ -21897,9 +22185,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 240,
-   "implied_prob": 0.2941,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 260,
+   "implied_prob": 0.2778,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jayden Daniels",
@@ -22005,9 +22293,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 3000,
-   "implied_prob": 0.0323,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 4500,
+   "implied_prob": 0.0217,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jaydn Ott",
@@ -22167,9 +22455,9 @@
   "game": "Miami Dolphins @ Denver Broncos",
   "game_id": "36359283",
   "last": {
-   "american_odds": 240,
-   "implied_prob": 0.2941,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 250,
+   "implied_prob": 0.2857,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jaylen Waddle",
@@ -22257,9 +22545,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 110,
-   "implied_prob": 0.4762,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 120,
+   "implied_prob": 0.4545,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jaylen Warren",
@@ -22365,9 +22653,9 @@
   "game": "Miami Dolphins @ Denver Broncos",
   "game_id": "36359283",
   "last": {
-   "american_odds": 1600,
-   "implied_prob": 0.0588,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1300,
+   "implied_prob": 0.0714,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jaylen Wright",
@@ -22689,9 +22977,9 @@
   "game": "Cincinnati Bengals @ Cleveland Browns",
   "game_id": "36359282",
   "last": {
-   "american_odds": 370,
-   "implied_prob": 0.2128,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 350,
+   "implied_prob": 0.2222,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jerry Jeudy",
@@ -22763,7 +23051,7 @@
   "last": {
    "american_odds": 1700,
    "implied_prob": 0.0556,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jeshaun Jones",
@@ -22851,9 +23139,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 550,
-   "implied_prob": 0.1538,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 600,
+   "implied_prob": 0.1429,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "J.J McCarthy",
@@ -23015,7 +23303,7 @@
   "last": {
    "american_odds": 1300,
    "implied_prob": 0.0714,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "J. Michael Sturdivant",
@@ -23121,9 +23409,9 @@
   "game": "Cincinnati Bengals @ Cleveland Browns",
   "game_id": "36359282",
   "last": {
-   "american_odds": 500,
-   "implied_prob": 0.1667,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 490,
+   "implied_prob": 0.1695,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Joe Burrow",
@@ -23200,6 +23488,24 @@
   "outcome": "loss",
   "player": "Joe Milton III",
   "start_time": "2026-11-22T18:01:00.000Z"
+ },
+ "joemilton|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 260,
+   "implied_prob": 0.2778,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 260,
+   "implied_prob": 0.2778,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Joe Milton III",
+  "start_time": "2026-12-06T21:06:00.000Z"
  },
  "johnbates|36215324": {
   "actual": 0,
@@ -23301,13 +23607,31 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 1200,
-   "implied_prob": 0.0769,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1300,
+   "implied_prob": 0.0714,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "John Bates",
   "start_time": "2026-12-06T18:01:00.000Z"
+ },
+ "johnfitzpatrick|36359276": {
+  "actual": null,
+  "first": {
+   "american_odds": 2500,
+   "implied_prob": 0.0385,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Kansas City Chiefs @ Los Angeles Rams",
+  "game_id": "36359276",
+  "last": {
+   "american_odds": 2500,
+   "implied_prob": 0.0385,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "John FitzPatrick",
+  "start_time": "2026-12-04T01:16:00.000Z"
  },
  "johnmetchie|36244867": {
   "actual": 0,
@@ -23393,7 +23717,7 @@
   "last": {
    "american_odds": 1100,
    "implied_prob": 0.0833,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "John Metchie III",
@@ -23470,6 +23794,24 @@
   "outcome": "void",
   "player": "Johnny Mundt",
   "start_time": "2026-11-22T18:01:00.000Z"
+ },
+ "johnnymundt|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 2000,
+   "implied_prob": 0.0476,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 2000,
+   "implied_prob": 0.0476,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Johnny Mundt",
+  "start_time": "2026-12-06T21:06:00.000Z"
  },
  "jonahcoleman|35610249": {
   "actual": 0,
@@ -23553,9 +23895,9 @@
   "game": "Miami Dolphins @ Denver Broncos",
   "game_id": "36359283",
   "last": {
-   "american_odds": -240,
-   "implied_prob": 0.7059,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": -230,
+   "implied_prob": 0.697,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jonah Coleman",
@@ -23753,7 +24095,7 @@
   "last": {
    "american_odds": 650,
    "implied_prob": 0.1333,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jonathon Brooks",
@@ -23825,7 +24167,7 @@
   "last": {
    "american_odds": 1600,
    "implied_prob": 0.0588,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jonnu Smith",
@@ -23897,7 +24239,7 @@
   "last": {
    "american_odds": 175,
    "implied_prob": 0.3636,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jordan Addison",
@@ -24005,7 +24347,7 @@
   "last": {
    "american_odds": 3000,
    "implied_prob": 0.0323,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jordan James",
@@ -24075,9 +24417,9 @@
   "game": "Green Bay Packers @ New Orleans Saints",
   "game_id": "36359284",
   "last": {
-   "american_odds": 950,
-   "implied_prob": 0.0952,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 900,
+   "implied_prob": 0.1,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jordan Love",
@@ -24185,7 +24527,7 @@
   "last": {
    "american_odds": 155,
    "implied_prob": 0.3922,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jordan Mason",
@@ -24381,9 +24723,9 @@
   "game": "Green Bay Packers @ New Orleans Saints",
   "game_id": "36359284",
   "last": {
-   "american_odds": 330,
-   "implied_prob": 0.2326,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 320,
+   "implied_prob": 0.2381,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Jordyn Tyson",
@@ -24491,7 +24833,7 @@
   "last": {
    "american_odds": -155,
    "implied_prob": 0.6078,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Josh Allen",
@@ -24597,9 +24939,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 260,
-   "implied_prob": 0.2778,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 300,
+   "implied_prob": 0.25,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Josh Cameron",
@@ -24795,9 +25137,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 290,
-   "implied_prob": 0.2564,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 310,
+   "implied_prob": 0.2439,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Josh Downs",
@@ -24833,7 +25175,7 @@
   "last": {
    "american_odds": -125,
    "implied_prob": 0.5556,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Josh Jacobs",
@@ -25011,9 +25353,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 2200,
-   "implied_prob": 0.0435,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2500,
+   "implied_prob": 0.0385,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Julius Chestnut",
@@ -25193,7 +25535,7 @@
   "last": {
    "american_odds": 500,
    "implied_prob": 0.1667,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Justin Herbert",
@@ -25301,7 +25643,7 @@
   "last": {
    "american_odds": -115,
    "implied_prob": 0.5349,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Justin Jefferson",
@@ -25409,7 +25751,7 @@
   "last": {
    "american_odds": 8000,
    "implied_prob": 0.0123,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Justin Joly",
@@ -25515,9 +25857,9 @@
   "game": "Green Bay Packers @ New Orleans Saints",
   "game_id": "36359284",
   "last": {
-   "american_odds": 490,
-   "implied_prob": 0.1695,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 480,
+   "implied_prob": 0.1724,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Juwan Johnson",
@@ -25605,9 +25947,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 2700,
-   "implied_prob": 0.0357,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 3300,
+   "implied_prob": 0.0294,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Kaden Wetjen",
@@ -25695,9 +26037,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 460,
-   "implied_prob": 0.1786,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 490,
+   "implied_prob": 0.1695,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Kaelon Black",
@@ -25749,9 +26091,9 @@
   "game": "Green Bay Packers @ New Orleans Saints",
   "game_id": "36359284",
   "last": {
-   "american_odds": 440,
-   "implied_prob": 0.1852,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 500,
+   "implied_prob": 0.1667,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Kaleb Johnson",
@@ -25857,9 +26199,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 430,
-   "implied_prob": 0.1887,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 450,
+   "implied_prob": 0.1818,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Kalif Raymond",
@@ -26037,9 +26379,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 950,
-   "implied_prob": 0.0952,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 850,
+   "implied_prob": 0.1053,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Kansas City Defense",
@@ -26127,9 +26469,9 @@
   "game": "Dallas Cowboys @ Seattle Seahawks",
   "game_id": "36359289",
   "last": {
-   "american_odds": 800,
-   "implied_prob": 0.1111,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 750,
+   "implied_prob": 0.1176,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "KaVontae Turpin",
@@ -26307,9 +26649,9 @@
   "game": "Miami Dolphins @ Denver Broncos",
   "game_id": "36359283",
   "last": {
-   "american_odds": 6000,
-   "implied_prob": 0.0164,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 5000,
+   "implied_prob": 0.0196,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Kaytron Allen",
@@ -26399,7 +26741,7 @@
   "last": {
    "american_odds": 270,
    "implied_prob": 0.2703,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "KC Concepcion",
@@ -26507,7 +26849,7 @@
   "last": {
    "american_odds": 1900,
    "implied_prob": 0.05,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "KeAndre Lambert-Smith",
@@ -26602,6 +26944,24 @@
   "outcome": "void",
   "player": "Keaton Mitchell",
   "start_time": "2026-11-29T21:06:00.000Z"
+ },
+ "kedonslovis|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 1000,
+   "implied_prob": 0.0909,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 1000,
+   "implied_prob": 0.0909,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Kedon Slovis",
+  "start_time": "2026-12-06T21:06:00.000Z"
  },
  "keenanallen|35605987": {
   "actual": 0,
@@ -26703,9 +27063,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 290,
-   "implied_prob": 0.2564,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 270,
+   "implied_prob": 0.2703,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Keenan Allen",
@@ -26811,9 +27171,9 @@
   "game": "Buffalo Bills @ New England Patriots",
   "game_id": "36359287",
   "last": {
-   "american_odds": 3300,
-   "implied_prob": 0.0294,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 3000,
+   "implied_prob": 0.0323,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Keleki Latu",
@@ -27099,9 +27459,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": -115,
-   "implied_prob": 0.5349,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": -125,
+   "implied_prob": 0.5556,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Kenneth Walker III",
@@ -27317,11 +27677,29 @@
   "last": {
    "american_odds": 550,
    "implied_prob": 0.1538,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Keon Coleman",
   "start_time": "2026-12-06T21:26:00.000Z"
+ },
+ "keshawnwilliams|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 2200,
+   "implied_prob": 0.0435,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 2200,
+   "implied_prob": 0.0435,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Ke'Shawn Williams",
+  "start_time": "2026-12-06T21:06:00.000Z"
  },
  "kevincoleman|36215322": {
   "actual": 1,
@@ -27425,7 +27803,7 @@
   "last": {
    "american_odds": 1200,
    "implied_prob": 0.0769,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Kevin Coleman Jr.",
@@ -27531,9 +27909,9 @@
   "game": "Detroit Lions @ Atlanta Falcons",
   "game_id": "36359280",
   "last": {
-   "american_odds": 800,
-   "implied_prob": 0.1111,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 850,
+   "implied_prob": 0.1053,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Khalil Herbert",
@@ -27641,7 +28019,7 @@
   "last": {
    "american_odds": 300,
    "implied_prob": 0.25,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Khalil Shakir",
@@ -27749,7 +28127,7 @@
   "last": {
    "american_odds": 600,
    "implied_prob": 0.1429,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Kimani Vidal",
@@ -27857,7 +28235,7 @@
   "last": {
    "american_odds": 1100,
    "implied_prob": 0.0833,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Kirk Cousins",
@@ -27945,9 +28323,9 @@
   "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
   "game_id": "36359279",
   "last": {
-   "american_odds": 2500,
-   "implied_prob": 0.0385,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2700,
+   "implied_prob": 0.0357,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Ko Kieft",
@@ -28035,9 +28413,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 310,
-   "implied_prob": 0.2439,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 340,
+   "implied_prob": 0.2273,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Konata Mumpfield",
@@ -28125,9 +28503,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 1200,
-   "implied_prob": 0.0769,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1100,
+   "implied_prob": 0.0833,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Kyle Juszczyk",
@@ -28197,9 +28575,9 @@
   "game": "Miami Dolphins @ Denver Broncos",
   "game_id": "36359283",
   "last": {
-   "american_odds": 1700,
-   "implied_prob": 0.0556,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1400,
+   "implied_prob": 0.0667,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Kyle McCord",
@@ -28251,9 +28629,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 165,
-   "implied_prob": 0.3774,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 180,
+   "implied_prob": 0.3571,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Kyle Monangai",
@@ -28343,7 +28721,7 @@
   "last": {
    "american_odds": 3000,
    "implied_prob": 0.0323,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Kylen Granson",
@@ -28433,7 +28811,7 @@
   "last": {
    "american_odds": 200,
    "implied_prob": 0.3333,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Kyle Pitts",
@@ -28559,7 +28937,7 @@
   "last": {
    "american_odds": 1000,
    "implied_prob": 0.0909,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Kyle Williams",
@@ -28647,9 +29025,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 150,
-   "implied_prob": 0.4,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 140,
+   "implied_prob": 0.4167,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Kyren Williams",
@@ -28755,9 +29133,9 @@
   "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
   "game_id": "36359279",
   "last": {
-   "american_odds": 700,
-   "implied_prob": 0.125,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 650,
+   "implied_prob": 0.1333,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "LA Chargers Defense",
@@ -28863,9 +29241,9 @@
   "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
   "game_id": "36359279",
   "last": {
-   "american_odds": 320,
-   "implied_prob": 0.2381,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 310,
+   "implied_prob": 0.2439,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Ladd McConkey",
@@ -29043,9 +29421,9 @@
   "game": "Buffalo Bills @ New England Patriots",
   "game_id": "36359287",
   "last": {
-   "american_odds": 2500,
-   "implied_prob": 0.0385,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2200,
+   "implied_prob": 0.0435,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Lan Larison",
@@ -29405,7 +29783,7 @@
   "last": {
    "american_odds": 4000,
    "implied_prob": 0.0244,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Lew Nichols III",
@@ -29493,9 +29871,9 @@
   "game": "Miami Dolphins @ Denver Broncos",
   "game_id": "36359283",
   "last": {
-   "american_odds": 1200,
-   "implied_prob": 0.0769,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1300,
+   "implied_prob": 0.0714,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Lil'Jordan Humphrey",
@@ -29583,9 +29961,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 900,
-   "implied_prob": 0.1,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 700,
+   "implied_prob": 0.125,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Los Angeles Rams Defense",
@@ -29673,9 +30051,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 1200,
-   "implied_prob": 0.0769,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1100,
+   "implied_prob": 0.0833,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Luke Farrell",
@@ -29873,7 +30251,7 @@
   "last": {
    "american_odds": 1100,
    "implied_prob": 0.0833,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Luke Schoonmaker",
@@ -29961,9 +30339,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 190,
-   "implied_prob": 0.3448,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 200,
+   "implied_prob": 0.3333,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Luther Burden III",
@@ -30051,9 +30429,9 @@
   "game": "Buffalo Bills @ New England Patriots",
   "game_id": "36359287",
   "last": {
-   "american_odds": 650,
-   "implied_prob": 0.1333,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 600,
+   "implied_prob": 0.1429,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Mack Hollins",
@@ -30130,6 +30508,24 @@
   "outcome": "loss",
   "player": "Makai Lemon",
   "start_time": "2026-11-22T18:01:00.000Z"
+ },
+ "makailemon|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 250,
+   "implied_prob": 0.2857,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 250,
+   "implied_prob": 0.2857,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Makai Lemon",
+  "start_time": "2026-12-06T21:06:00.000Z"
  },
  "malachicorley|36215315": {
   "actual": 0,
@@ -30215,7 +30611,7 @@
   "last": {
    "american_odds": 1100,
    "implied_prob": 0.0833,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Malachi Corley",
@@ -30305,7 +30701,7 @@
   "last": {
    "american_odds": 410,
    "implied_prob": 0.1961,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Malachi Fields",
@@ -30573,9 +30969,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 200,
-   "implied_prob": 0.3333,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 195,
+   "implied_prob": 0.339,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Malik Nabers",
@@ -30863,7 +31259,7 @@
   "last": {
    "american_odds": 1600,
    "implied_prob": 0.0588,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Mark Redman",
@@ -30951,9 +31347,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 800,
-   "implied_prob": 0.1111,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 900,
+   "implied_prob": 0.1,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Marlin Klein",
@@ -31061,7 +31457,7 @@
   "last": {
    "american_odds": 700,
    "implied_prob": 0.125,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "MarShawn Lloyd",
@@ -31149,9 +31545,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 480,
-   "implied_prob": 0.1724,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 500,
+   "implied_prob": 0.1667,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Marvin Harrison Jr.",
@@ -31239,9 +31635,9 @@
   "game": "Miami Dolphins @ Denver Broncos",
   "game_id": "36359283",
   "last": {
-   "american_odds": 700,
-   "implied_prob": 0.125,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 750,
+   "implied_prob": 0.1176,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Marvin Mims Jr.",
@@ -31277,7 +31673,7 @@
   "last": {
    "american_odds": 1000,
    "implied_prob": 0.0909,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Mason Rudolph",
@@ -31439,7 +31835,7 @@
   "last": {
    "american_odds": 125,
    "implied_prob": 0.4444,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Matthew Golden",
@@ -31617,9 +32013,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 1900,
-   "implied_prob": 0.05,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2000,
+   "implied_prob": 0.0476,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Matthew Stafford",
@@ -31725,9 +32121,9 @@
   "game": "Carolina Panthers @ Minnesota Vikings",
   "game_id": "36359286",
   "last": {
-   "american_odds": 2500,
-   "implied_prob": 0.0385,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2700,
+   "implied_prob": 0.0357,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Max Bredeson",
@@ -31779,9 +32175,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 2000,
-   "implied_prob": 0.0476,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2200,
+   "implied_prob": 0.0435,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Max Hurleman",
@@ -31869,9 +32265,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 1600,
-   "implied_prob": 0.0588,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1300,
+   "implied_prob": 0.0714,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Max Klare",
@@ -31979,7 +32375,7 @@
   "last": {
    "american_odds": 1100,
    "implied_prob": 0.0833,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Miami Defense",
@@ -32265,9 +32661,9 @@
   "game": "Detroit Lions @ Atlanta Falcons",
   "game_id": "36359280",
   "last": {
-   "american_odds": 800,
-   "implied_prob": 0.1111,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 850,
+   "implied_prob": 0.1053,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Michael Penix Jr.",
@@ -32337,9 +32733,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 900,
-   "implied_prob": 0.1,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1000,
+   "implied_prob": 0.0909,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Michael Pittman Jr.",
@@ -32445,9 +32841,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 165,
-   "implied_prob": 0.3774,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 150,
+   "implied_prob": 0.4,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Mike Evans",
@@ -32553,9 +32949,9 @@
   "game": "Cincinnati Bengals @ Cleveland Browns",
   "game_id": "36359282",
   "last": {
-   "american_odds": 250,
-   "implied_prob": 0.2857,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 290,
+   "implied_prob": 0.2564,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Mike Gesicki",
@@ -32753,7 +33149,7 @@
   "last": {
    "american_odds": 550,
    "implied_prob": 0.1538,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Minnesota Defense",
@@ -32841,9 +33237,9 @@
   "game": "Carolina Panthers @ Minnesota Vikings",
   "game_id": "36359286",
   "last": {
-   "american_odds": 850,
-   "implied_prob": 0.1053,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 800,
+   "implied_prob": 0.1111,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Mitchell Evans",
@@ -32951,7 +33347,7 @@
   "last": {
    "american_odds": 2500,
    "implied_prob": 0.0385,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Mitchell Tinsley",
@@ -33147,9 +33543,9 @@
   "game": "Carolina Panthers @ Minnesota Vikings",
   "game_id": "36359286",
   "last": {
-   "american_odds": 390,
-   "implied_prob": 0.2041,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 410,
+   "implied_prob": 0.1961,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Myles Price",
@@ -33239,7 +33635,7 @@
   "last": {
    "american_odds": 750,
    "implied_prob": 0.1176,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Nate Adkins",
@@ -33345,9 +33741,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 310,
-   "implied_prob": 0.2439,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 350,
+   "implied_prob": 0.2222,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Nate Boerkircher",
@@ -33471,9 +33867,9 @@
   "game": "Buffalo Bills @ New England Patriots",
   "game_id": "36359287",
   "last": {
-   "american_odds": 950,
-   "implied_prob": 0.0952,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 850,
+   "implied_prob": 0.1053,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "New England Defense",
@@ -33563,7 +33959,7 @@
   "last": {
    "american_odds": 800,
    "implied_prob": 0.1111,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "New Orleans Defense",
@@ -33743,7 +34139,7 @@
   "last": {
    "american_odds": 1200,
    "implied_prob": 0.0769,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Nicholas Singleton",
@@ -33831,9 +34227,9 @@
   "game": "Dallas Cowboys @ Seattle Seahawks",
   "game_id": "36359289",
   "last": {
-   "american_odds": 1800,
-   "implied_prob": 0.0526,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2200,
+   "implied_prob": 0.0435,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Nick Kallerup",
@@ -33921,9 +34317,9 @@
   "game": "Detroit Lions @ Atlanta Falcons",
   "game_id": "36359280",
   "last": {
-   "american_odds": 1500,
-   "implied_prob": 0.0625,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1800,
+   "implied_prob": 0.0526,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Nick Muse",
@@ -34137,9 +34533,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 195,
-   "implied_prob": 0.339,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 210,
+   "implied_prob": 0.3226,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Nico Collins",
@@ -34265,7 +34661,7 @@
   "last": {
    "american_odds": 2500,
    "implied_prob": 0.0385,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Nikko Remigio",
@@ -34353,9 +34749,9 @@
   "game": "Green Bay Packers @ New Orleans Saints",
   "game_id": "36359284",
   "last": {
-   "american_odds": 490,
-   "implied_prob": 0.1695,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 480,
+   "implied_prob": 0.1724,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Noah Fant",
@@ -34461,9 +34857,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 800,
-   "implied_prob": 0.1111,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 850,
+   "implied_prob": 0.1053,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Noah Gray",
@@ -34551,9 +34947,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 700,
-   "implied_prob": 0.125,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 750,
+   "implied_prob": 0.1176,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "NY Giants Defense",
@@ -34661,7 +35057,7 @@
   "last": {
    "american_odds": 500,
    "implied_prob": 0.1667,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Olamide Zaccheaus",
@@ -34767,9 +35163,9 @@
   "game": "Miami Dolphins @ Denver Broncos",
   "game_id": "36359283",
   "last": {
-   "american_odds": 220,
-   "implied_prob": 0.3125,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 210,
+   "implied_prob": 0.3226,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Ollie Gordon II",
@@ -34929,9 +35325,9 @@
   "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
   "game_id": "36359279",
   "last": {
-   "american_odds": 140,
-   "implied_prob": 0.4167,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 130,
+   "implied_prob": 0.4348,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Omarion Hampton",
@@ -35039,7 +35435,7 @@
   "last": {
    "american_odds": 850,
    "implied_prob": 0.1053,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Oronde Gadsden",
@@ -35129,7 +35525,7 @@
   "last": {
    "american_odds": 900,
    "implied_prob": 0.1,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Oscar Delp",
@@ -35291,7 +35687,7 @@
   "last": {
    "american_odds": 340,
    "implied_prob": 0.2273,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Pat Bryant",
@@ -35379,9 +35775,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 490,
-   "implied_prob": 0.1695,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 500,
+   "implied_prob": 0.1667,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Pat Freiermuth",
@@ -35487,9 +35883,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 700,
-   "implied_prob": 0.125,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 750,
+   "implied_prob": 0.1176,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Patrick Mahomes",
@@ -35577,9 +35973,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 3000,
-   "implied_prob": 0.0323,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 3300,
+   "implied_prob": 0.0294,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Patrick Ricard",
@@ -35667,9 +36063,9 @@
   "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
   "game_id": "36359279",
   "last": {
-   "american_odds": 2500,
-   "implied_prob": 0.0385,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2700,
+   "implied_prob": 0.0357,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Payne Durham",
@@ -35837,6 +36233,24 @@
   "player": "Philadelphia Defense",
   "start_time": "2026-11-22T18:01:00.000Z"
  },
+ "philadelphiadefense|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 600,
+   "implied_prob": 0.1429,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 600,
+   "implied_prob": 0.1429,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Philadelphia Defense",
+  "start_time": "2026-12-06T21:06:00.000Z"
+ },
  "philmafah|36244873": {
   "actual": null,
   "first": {
@@ -35993,7 +36407,7 @@
   "last": {
    "american_odds": 650,
    "implied_prob": 0.1333,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Pittsburgh Defense",
@@ -36135,9 +36549,9 @@
   "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
   "game_id": "36359279",
   "last": {
-   "american_odds": 700,
-   "implied_prob": 0.125,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 750,
+   "implied_prob": 0.1176,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Quentin Johnston",
@@ -36279,9 +36693,9 @@
   "game": "Cincinnati Bengals @ Cleveland Browns",
   "game_id": "36359282",
   "last": {
-   "american_odds": 160,
-   "implied_prob": 0.3846,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 155,
+   "implied_prob": 0.3922,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Quinshon Judkins",
@@ -36387,9 +36801,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 1200,
-   "implied_prob": 0.0769,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1300,
+   "implied_prob": 0.0714,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Quintin Morris",
@@ -36495,9 +36909,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 420,
-   "implied_prob": 0.1923,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 460,
+   "implied_prob": 0.1786,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Rachaad White",
@@ -36711,9 +37125,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 240,
-   "implied_prob": 0.2941,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 250,
+   "implied_prob": 0.2857,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Rashee Rice",
@@ -36785,7 +37199,7 @@
   "last": {
    "american_odds": 270,
    "implied_prob": 0.2703,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Rashid Shaheed",
@@ -36983,7 +37397,7 @@
   "last": {
    "american_odds": 950,
    "implied_prob": 0.0952,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Ray Davis",
@@ -37115,6 +37529,24 @@
   "player": "Reggie Virgil",
   "start_time": "2026-11-29T21:26:00.000Z"
  },
+ "reggievirgil|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 1800,
+   "implied_prob": 0.0526,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 1800,
+   "implied_prob": 0.0526,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Reggie Virgil",
+  "start_time": "2026-12-06T21:06:00.000Z"
+ },
  "rhamondrestevenson|35605986": {
   "actual": 0,
   "first": {
@@ -37197,9 +37629,9 @@
   "game": "Buffalo Bills @ New England Patriots",
   "game_id": "36359287",
   "last": {
-   "american_odds": -105,
-   "implied_prob": 0.5122,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": -110,
+   "implied_prob": 0.5238,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Rhamondre Stevenson",
@@ -37289,7 +37721,7 @@
   "last": {
    "american_odds": 230,
    "implied_prob": 0.303,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Rico Dowdle",
@@ -37377,13 +37809,31 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 4000,
-   "implied_prob": 0.0244,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 3300,
+   "implied_prob": 0.0294,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Riley Nowakowski",
   "start_time": "2026-12-07T01:21:00.000Z"
+ },
+ "rjharvey|36359283": {
+  "actual": null,
+  "first": {
+   "american_odds": 410,
+   "implied_prob": 0.1961,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Miami Dolphins @ Denver Broncos",
+  "game_id": "36359283",
+  "last": {
+   "american_odds": 410,
+   "implied_prob": 0.1961,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "RJ Harvey",
+  "start_time": "2026-12-06T21:06:00.000Z"
  },
  "roberthenry|36215323": {
   "actual": null,
@@ -37485,9 +37935,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 1900,
-   "implied_prob": 0.05,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2000,
+   "implied_prob": 0.0476,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Robert Henry",
@@ -37575,9 +38025,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 3500,
-   "implied_prob": 0.0278,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 3300,
+   "implied_prob": 0.0294,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Robert Tonyan",
@@ -37629,9 +38079,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 1500,
-   "implied_prob": 0.0625,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1600,
+   "implied_prob": 0.0588,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Roman Wilson",
@@ -37647,9 +38097,9 @@
   "game": "Buffalo Bills @ New England Patriots",
   "game_id": "36359287",
   "last": {
-   "american_odds": 650,
-   "implied_prob": 0.1333,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 600,
+   "implied_prob": 0.1429,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Romeo Doubs",
@@ -37737,9 +38187,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 230,
-   "implied_prob": 0.303,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 250,
+   "implied_prob": 0.2857,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Rome Odunze",
@@ -37827,9 +38277,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 3000,
-   "implied_prob": 0.0323,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2700,
+   "implied_prob": 0.0357,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Ronnie Rivers",
@@ -37899,9 +38349,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 1300,
-   "implied_prob": 0.0714,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1500,
+   "implied_prob": 0.0625,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Roschon Johnson",
@@ -38009,7 +38459,7 @@
   "last": {
    "american_odds": 450,
    "implied_prob": 0.1818,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Ryan Flournoy",
@@ -38104,6 +38554,24 @@
   "outcome": "loss",
   "player": "Salvon Ahmed",
   "start_time": "2026-11-22T18:01:00.000Z"
+ },
+ "salvonahmed|36359277": {
+  "actual": null,
+  "first": {
+   "american_odds": 1500,
+   "implied_prob": 0.0625,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Jacksonville Jaguars @ Chicago Bears",
+  "game_id": "36359277",
+  "last": {
+   "american_odds": 1500,
+   "implied_prob": 0.0625,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Salvon Ahmed",
+  "start_time": "2026-12-06T18:01:00.000Z"
  },
  "samajeperine|35603243": {
   "actual": 0,
@@ -38205,9 +38673,9 @@
   "game": "Cincinnati Bengals @ Cleveland Browns",
   "game_id": "36359282",
   "last": {
-   "american_odds": 200,
-   "implied_prob": 0.3333,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 210,
+   "implied_prob": 0.3226,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Samaje Perine",
@@ -38277,9 +38745,9 @@
   "game": "Dallas Cowboys @ Seattle Seahawks",
   "game_id": "36359289",
   "last": {
-   "american_odds": 1000,
-   "implied_prob": 0.0909,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1200,
+   "implied_prob": 0.0769,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Sam Darnold",
@@ -38385,9 +38853,9 @@
   "game": "Detroit Lions @ Atlanta Falcons",
   "game_id": "36359280",
   "last": {
-   "american_odds": 185,
-   "implied_prob": 0.3509,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 180,
+   "implied_prob": 0.3571,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Sam LaPorta",
@@ -38475,9 +38943,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 260,
-   "implied_prob": 0.2778,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 290,
+   "implied_prob": 0.2564,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Sam Roush",
@@ -38567,7 +39035,7 @@
   "last": {
    "american_odds": 700,
    "implied_prob": 0.125,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "San Francisco Defense",
@@ -38645,6 +39113,24 @@
   "player": "Saquon Barkley",
   "start_time": "2026-11-22T18:01:00.000Z"
  },
+ "saquonbarkley|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 105,
+   "implied_prob": 0.4878,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 105,
+   "implied_prob": 0.4878,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Saquon Barkley",
+  "start_time": "2026-12-06T21:06:00.000Z"
+ },
  "savionwilliams|35607031": {
   "actual": 0,
   "first": {
@@ -38711,7 +39197,7 @@
   "last": {
    "american_odds": 460,
    "implied_prob": 0.1786,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Savion Williams",
@@ -38819,7 +39305,7 @@
   "last": {
    "american_odds": 4000,
    "implied_prob": 0.0244,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Scott Matlock",
@@ -38907,9 +39393,9 @@
   "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
   "game_id": "36359279",
   "last": {
-   "american_odds": 270,
-   "implied_prob": 0.2703,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 310,
+   "implied_prob": 0.2439,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Sean Tucker",
@@ -38999,7 +39485,7 @@
   "last": {
    "american_odds": 650,
    "implied_prob": 0.1333,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Seattle Defense",
@@ -39179,7 +39665,7 @@
   "last": {
    "american_odds": 8000,
    "implied_prob": 0.0123,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Seydou Traore",
@@ -39233,7 +39719,7 @@
   "last": {
    "american_odds": 600,
    "implied_prob": 0.1429,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Shedeur Sanders",
@@ -39328,6 +39814,24 @@
   "outcome": "loss",
   "player": "Simi Fehoko",
   "start_time": "2026-11-29T21:26:00.000Z"
+ },
+ "simifehoko|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 460,
+   "implied_prob": 0.1786,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 460,
+   "implied_prob": 0.1786,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Simi Fehoko",
+  "start_time": "2026-12-06T21:06:00.000Z"
  },
  "sionevaki|35605986": {
   "actual": 0,
@@ -39429,9 +39933,9 @@
   "game": "Detroit Lions @ Atlanta Falcons",
   "game_id": "36359280",
   "last": {
-   "american_odds": 490,
-   "implied_prob": 0.1695,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 460,
+   "implied_prob": 0.1786,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Sione Vaki",
@@ -39575,7 +40079,7 @@
   "last": {
    "american_odds": 2000,
    "implied_prob": 0.0476,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Skyy Moore",
@@ -39591,9 +40095,9 @@
   "game": "Green Bay Packers @ New Orleans Saints",
   "game_id": "36359284",
   "last": {
-   "american_odds": 850,
-   "implied_prob": 0.1053,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 800,
+   "implied_prob": 0.1111,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Spencer Rattler",
@@ -39699,9 +40203,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 150,
-   "implied_prob": 0.4,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 165,
+   "implied_prob": 0.3774,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Stefon Diggs",
@@ -39771,9 +40275,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 550,
-   "implied_prob": 0.1538,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 600,
+   "implied_prob": 0.1429,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Stephen Carlson",
@@ -39915,9 +40419,9 @@
   "game": "Cincinnati Bengals @ Cleveland Browns",
   "game_id": "36359282",
   "last": {
-   "american_odds": 3300,
-   "implied_prob": 0.0294,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 3000,
+   "implied_prob": 0.0323,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tahj Brooks",
@@ -40023,9 +40527,9 @@
   "game": "Carolina Panthers @ Minnesota Vikings",
   "game_id": "36359286",
   "last": {
-   "american_odds": 380,
-   "implied_prob": 0.2083,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 370,
+   "implied_prob": 0.2128,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tai Felton",
@@ -40115,11 +40619,29 @@
   "last": {
    "american_odds": 600,
    "implied_prob": 0.1429,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tampa Bay Defense",
   "start_time": "2026-12-06T18:01:00.000Z"
+ },
+ "tankbigsby|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 380,
+   "implied_prob": 0.2083,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 380,
+   "implied_prob": 0.2083,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Tank Bigsby",
+  "start_time": "2026-12-06T21:06:00.000Z"
  },
  "tankdell|36244874": {
   "actual": 1,
@@ -40203,9 +40725,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 410,
-   "implied_prob": 0.1961,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 450,
+   "implied_prob": 0.1818,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tank Dell",
@@ -40347,9 +40869,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 950,
-   "implied_prob": 0.0952,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1000,
+   "implied_prob": 0.0909,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tanner Koziol",
@@ -40473,9 +40995,9 @@
   "game": "Detroit Lions @ Atlanta Falcons",
   "game_id": "36359280",
   "last": {
-   "american_odds": 2000,
-   "implied_prob": 0.0476,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2200,
+   "implied_prob": 0.0435,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tay Martin",
@@ -40571,6 +41093,24 @@
   "player": "Teagan Quitoriano",
   "start_time": "2026-11-29T21:26:00.000Z"
  },
+ "teaganquitoriano|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 4500,
+   "implied_prob": 0.0217,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 4500,
+   "implied_prob": 0.0217,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Teagan Quitoriano",
+  "start_time": "2026-12-06T21:06:00.000Z"
+ },
  "tedhurst|36215319": {
   "actual": 0,
   "first": {
@@ -40653,9 +41193,9 @@
   "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
   "game_id": "36359279",
   "last": {
-   "american_odds": 380,
-   "implied_prob": 0.2083,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 400,
+   "implied_prob": 0.2,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Ted Hurst III",
@@ -40751,6 +41291,24 @@
   "player": "Tee Higgins",
   "start_time": "2026-11-29T18:01:00.000Z"
  },
+ "teehiggins|36359282": {
+  "actual": null,
+  "first": {
+   "american_odds": 180,
+   "implied_prob": 0.3571,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Cincinnati Bengals @ Cleveland Browns",
+  "game_id": "36359282",
+  "last": {
+   "american_odds": 180,
+   "implied_prob": 0.3571,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Tee Higgins",
+  "start_time": "2026-12-06T18:01:00.000Z"
+ },
  "tennesseedefense|36215312": {
   "actual": null,
   "first": {
@@ -40833,9 +41391,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 650,
-   "implied_prob": 0.1333,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 700,
+   "implied_prob": 0.125,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tennessee Defense",
@@ -40925,7 +41483,7 @@
   "last": {
    "american_odds": 270,
    "implied_prob": 0.2703,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tetairoa McMillan",
@@ -41013,9 +41571,9 @@
   "game": "Los Angeles Chargers @ Tampa Bay Buccaneers",
   "game_id": "36359279",
   "last": {
-   "american_odds": 600,
-   "implied_prob": 0.1429,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 650,
+   "implied_prob": 0.1333,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tez Johnson",
@@ -41103,9 +41661,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 700,
-   "implied_prob": 0.125,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 750,
+   "implied_prob": 0.1176,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Theo Johnson",
@@ -41283,9 +41841,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 1500,
-   "implied_prob": 0.0625,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1200,
+   "implied_prob": 0.0769,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Thomas Fidone II",
@@ -41483,7 +42041,7 @@
   "last": {
    "american_odds": 175,
    "implied_prob": 0.3636,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "T.J. Hockenson",
@@ -41517,9 +42075,9 @@
   "game": "Buffalo Bills @ New England Patriots",
   "game_id": "36359287",
   "last": {
-   "american_odds": 850,
-   "implied_prob": 0.1053,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 800,
+   "implied_prob": 0.1111,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tommy DeVito",
@@ -41609,7 +42167,7 @@
   "last": {
    "american_odds": 650,
    "implied_prob": 0.1333,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tommy Tremble",
@@ -41697,9 +42255,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": -130,
-   "implied_prob": 0.5652,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": -125,
+   "implied_prob": 0.5556,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tony Pollard",
@@ -41789,7 +42347,7 @@
   "last": {
    "american_odds": 550,
    "implied_prob": 0.1538,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tory Horton",
@@ -41859,9 +42417,9 @@
   "game": "Green Bay Packers @ New Orleans Saints",
   "game_id": "36359284",
   "last": {
-   "american_odds": 180,
-   "implied_prob": 0.3571,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 175,
+   "implied_prob": 0.3636,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Travis Etienne",
@@ -41951,7 +42509,7 @@
   "last": {
    "american_odds": 4000,
    "implied_prob": 0.0244,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Travis Homer",
@@ -42057,9 +42615,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 550,
-   "implied_prob": 0.1538,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 650,
+   "implied_prob": 0.1333,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Travis Hunter",
@@ -42165,9 +42723,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 220,
-   "implied_prob": 0.3125,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 230,
+   "implied_prob": 0.303,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Travis Kelce",
@@ -42275,7 +42833,7 @@
   "last": {
    "american_odds": 440,
    "implied_prob": 0.1852,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tre Harris",
@@ -42471,9 +43029,9 @@
   "game": "Carolina Panthers @ Minnesota Vikings",
   "game_id": "36359286",
   "last": {
-   "american_odds": 1900,
-   "implied_prob": 0.05,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1600,
+   "implied_prob": 0.0588,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Trevor Etienne",
@@ -42581,7 +43139,7 @@
   "last": {
    "american_odds": 550,
    "implied_prob": 0.1538,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Trevor Lawrence",
@@ -42687,9 +43245,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 300,
-   "implied_prob": 0.25,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 340,
+   "implied_prob": 0.2273,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Treylon Burks",
@@ -42784,6 +43342,24 @@
   "outcome": "win",
   "player": "Trey McBride",
   "start_time": "2026-11-29T21:26:00.000Z"
+ },
+ "treymcbride|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 185,
+   "implied_prob": 0.3509,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 185,
+   "implied_prob": 0.3509,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Trey McBride",
+  "start_time": "2026-12-06T21:06:00.000Z"
  },
  "treytonwelch|36244869": {
   "actual": null,
@@ -42903,9 +43479,9 @@
   "game": "Miami Dolphins @ Denver Broncos",
   "game_id": "36359283",
   "last": {
-   "american_odds": 1200,
-   "implied_prob": 0.0769,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1300,
+   "implied_prob": 0.0714,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Troy Franklin",
@@ -42975,9 +43551,9 @@
   "game": "Green Bay Packers @ New Orleans Saints",
   "game_id": "36359284",
   "last": {
-   "american_odds": 195,
-   "implied_prob": 0.339,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 200,
+   "implied_prob": 0.3333,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tucker Kraft",
@@ -43065,9 +43641,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 900,
-   "implied_prob": 0.1,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1100,
+   "implied_prob": 0.0833,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tutu Atwell",
@@ -43211,7 +43787,7 @@
   "last": {
    "american_odds": 550,
    "implied_prob": 0.1538,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Ty Johnson",
@@ -43301,7 +43877,7 @@
   "last": {
    "american_odds": 650,
    "implied_prob": 0.1333,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tylan Wallace",
@@ -43397,6 +43973,24 @@
   "player": "Tyler Allgeier",
   "start_time": "2026-11-29T21:26:00.000Z"
  },
+ "tylerallgeier|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 110,
+   "implied_prob": 0.4762,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 110,
+   "implied_prob": 0.4762,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Tyler Allgeier",
+  "start_time": "2026-12-06T21:06:00.000Z"
+ },
  "tylerbadie|35610249": {
   "actual": 0,
   "first": {
@@ -43425,9 +44019,9 @@
   "game": "Miami Dolphins @ Denver Broncos",
   "game_id": "36359283",
   "last": {
-   "american_odds": 1000,
-   "implied_prob": 0.0909,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1500,
+   "implied_prob": 0.0625,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tyler Badie",
@@ -43533,9 +44127,9 @@
   "game": "Detroit Lions @ Atlanta Falcons",
   "game_id": "36359280",
   "last": {
-   "american_odds": 1200,
-   "implied_prob": 0.0769,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1300,
+   "implied_prob": 0.0714,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tyler Conklin",
@@ -43661,7 +44255,7 @@
   "last": {
    "american_odds": 360,
    "implied_prob": 0.2174,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tyler Higbee",
@@ -43877,7 +44471,7 @@
   "last": {
    "american_odds": 1500,
    "implied_prob": 0.0625,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tyrell Shavers",
@@ -43893,9 +44487,9 @@
   "game": "San Francisco 49ers @ New York Giants",
   "game_id": "36359285",
   "last": {
-   "american_odds": 320,
-   "implied_prob": 0.2381,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 175,
+   "implied_prob": 0.3636,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Tyrone Tracy Jr",
@@ -44001,9 +44595,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 500,
-   "implied_prob": 0.1667,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 550,
+   "implied_prob": 0.1538,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Van Jefferson",
@@ -44026,6 +44620,24 @@
   "outcome": "void",
   "player": "Velus Jones Jr.",
   "start_time": "2026-11-29T21:26:00.000Z"
+ },
+ "velusjones|36359289": {
+  "actual": null,
+  "first": {
+   "american_odds": 1400,
+   "implied_prob": 0.0667,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Dallas Cowboys @ Seattle Seahawks",
+  "game_id": "36359289",
+  "last": {
+   "american_odds": 1400,
+   "implied_prob": 0.0667,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Velus Jones Jr.",
+  "start_time": "2026-12-08T01:16:00.000Z"
  },
  "wandalerobinson|36215312": {
   "actual": 1,
@@ -44163,9 +44775,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 950,
-   "implied_prob": 0.0952,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1000,
+   "implied_prob": 0.0909,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Washington Defense",
@@ -44271,9 +44883,9 @@
   "game": "Miami Dolphins @ Denver Broncos",
   "game_id": "36359283",
   "last": {
-   "american_odds": 2500,
-   "implied_prob": 0.0385,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 2700,
+   "implied_prob": 0.0357,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Will Kacmarek",
@@ -44369,6 +44981,24 @@
   "player": "Will Shipley",
   "start_time": "2026-11-22T18:01:00.000Z"
  },
+ "willshipley|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 380,
+   "implied_prob": 0.2083,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 380,
+   "implied_prob": 0.2083,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Will Shipley",
+  "start_time": "2026-12-06T21:06:00.000Z"
+ },
  "woodymarks|36244874": {
   "actual": 0,
   "first": {
@@ -44433,9 +45063,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 340,
-   "implied_prob": 0.2273,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 330,
+   "implied_prob": 0.2326,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Woody Marks",
@@ -44489,7 +45119,7 @@
   "last": {
    "american_odds": 1700,
    "implied_prob": 0.0556,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Xavier Gipson",
@@ -44577,9 +45207,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 400,
-   "implied_prob": 0.2,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 430,
+   "implied_prob": 0.1887,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Xavier Hutchinson",
@@ -44739,9 +45369,9 @@
   "game": "Washington Commanders @ Tennessee Titans",
   "game_id": "36359278",
   "last": {
-   "american_odds": 430,
-   "implied_prob": 0.1887,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 440,
+   "implied_prob": 0.1852,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Xavier Restrepo",
@@ -44793,9 +45423,9 @@
   "game": "Kansas City Chiefs @ Los Angeles Rams",
   "game_id": "36359276",
   "last": {
-   "american_odds": 700,
-   "implied_prob": 0.125,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 750,
+   "implied_prob": 0.1176,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Xavier Smith",
@@ -44903,7 +45533,7 @@
   "last": {
    "american_odds": 500,
    "implied_prob": 0.1667,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Xavier Worthy",
@@ -44944,6 +45574,24 @@
   "outcome": "void",
   "player": "Zachariah Branch",
   "start_time": "2026-11-29T18:01:00.000Z"
+ },
+ "zachariahbranch|36359280": {
+  "actual": null,
+  "first": {
+   "american_odds": 700,
+   "implied_prob": 0.125,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Detroit Lions @ Atlanta Falcons",
+  "game_id": "36359280",
+  "last": {
+   "american_odds": 700,
+   "implied_prob": 0.125,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Zachariah Branch",
+  "start_time": "2026-12-06T18:01:00.000Z"
  },
  "zachcharbonnet|36215323": {
   "actual": 0,
@@ -45027,9 +45675,9 @@
   "game": "Dallas Cowboys @ Seattle Seahawks",
   "game_id": "36359289",
   "last": {
-   "american_odds": -185,
-   "implied_prob": 0.6491,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": -175,
+   "implied_prob": 0.6364,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Zach Charbonnet",
@@ -45070,6 +45718,24 @@
   "outcome": "void",
   "player": "Zach Ertz",
   "start_time": "2026-11-22T18:01:00.000Z"
+ },
+ "zachertz|36359281": {
+  "actual": null,
+  "first": {
+   "american_odds": 500,
+   "implied_prob": 0.1667,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "game": "Philadelphia Eagles @ Arizona Cardinals",
+  "game_id": "36359281",
+  "last": {
+   "american_odds": 500,
+   "implied_prob": 0.1667,
+   "seen_at": "2026-12-03T14:16:09"
+  },
+  "outcome": null,
+  "player": "Zach Ertz",
+  "start_time": "2026-12-06T21:06:00.000Z"
  },
  "zairemitchellpaden|36275760": {
   "actual": 0,
@@ -45119,7 +45785,7 @@
   "last": {
    "american_odds": 1700,
    "implied_prob": 0.0556,
-   "seen_at": "2026-12-02T15:44:03"
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Zaire Mitchell-Paden",
@@ -45261,9 +45927,9 @@
   "game": "Jacksonville Jaguars @ Chicago Bears",
   "game_id": "36359277",
   "last": {
-   "american_odds": 1000,
-   "implied_prob": 0.0909,
-   "seen_at": "2026-12-02T15:44:03"
+   "american_odds": 1100,
+   "implied_prob": 0.0833,
+   "seen_at": "2026-12-03T14:16:09"
   },
   "outcome": null,
   "player": "Zavion Thomas",
