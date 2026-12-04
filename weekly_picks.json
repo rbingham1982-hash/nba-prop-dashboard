@@ -4789,5 +4789,479 @@
    "frozen_at": "2026-11-27T02:45:00"
   },
   "graded": true
+ },
+ "2026-13": {
+  "season": 2026,
+  "week": 13,
+  "generated": "2026-12-04T04:19:26",
+  "ats": [
+   {
+    "game": "MIA @ DEN",
+    "away_team": "MIA",
+    "home_team": "DEN",
+    "spread_line": 16.5,
+    "pred_margin": 8.56,
+    "edge": -7.94,
+    "pick": "away",
+    "pick_label": "MIA +16.5",
+    "outcome": null,
+    "result": null
+   },
+   {
+    "game": "BUF @ NE",
+    "away_team": "BUF",
+    "home_team": "NE",
+    "spread_line": -8.5,
+    "pred_margin": -0.62,
+    "edge": 7.88,
+    "pick": "home",
+    "pick_label": "NE +8.5",
+    "outcome": null,
+    "result": null
+   },
+   {
+    "game": "JAX @ CHI",
+    "away_team": "JAX",
+    "home_team": "CHI",
+    "spread_line": 3.0,
+    "pred_margin": -3.16,
+    "edge": -6.16,
+    "pick": "away",
+    "pick_label": "JAX +3.0",
+    "outcome": null,
+    "result": null
+   },
+   {
+    "game": "CIN @ CLE",
+    "away_team": "CIN",
+    "home_team": "CLE",
+    "spread_line": -7.0,
+    "pred_margin": -1.28,
+    "edge": 5.72,
+    "pick": "home",
+    "pick_label": "CLE +7.0",
+    "outcome": null,
+    "result": null
+   },
+   {
+    "game": "CAR @ MIN",
+    "away_team": "CAR",
+    "home_team": "MIN",
+    "spread_line": 7.0,
+    "pred_margin": 2.8,
+    "edge": -4.2,
+    "pick": "away",
+    "pick_label": "CAR +7.0",
+    "outcome": null,
+    "result": null
+   }
+  ],
+  "parlay": [],
+  "td": [
+   {
+    "player": "Jahmyr Gibbs",
+    "game": "Detroit Lions @ Atlanta Falcons",
+    "american_odds": -425,
+    "model_prob": 0.6362,
+    "fair_prob": 0.7668,
+    "blended_prob": 0.6362,
+    "edge": -0.1306,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Jonah Coleman",
+    "game": "Miami Dolphins @ Denver Broncos",
+    "american_odds": -250,
+    "model_prob": 0.5674,
+    "fair_prob": 0.6753,
+    "blended_prob": 0.5674,
+    "edge": -0.1079,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Javonte Williams",
+    "game": "Dallas Cowboys @ Seattle Seahawks",
+    "american_odds": -135,
+    "model_prob": 0.5505,
+    "fair_prob": 0.5294,
+    "blended_prob": 0.5505,
+    "edge": 0.0211,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Christian McCaffrey",
+    "game": "San Francisco 49ers @ New York Giants",
+    "american_odds": -220,
+    "model_prob": 0.5322,
+    "fair_prob": 0.6467,
+    "blended_prob": 0.5322,
+    "edge": -0.1145,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "James Cook",
+    "game": "Buffalo Bills @ New England Patriots",
+    "american_odds": -170,
+    "model_prob": 0.5295,
+    "fair_prob": 0.586,
+    "blended_prob": 0.5295,
+    "edge": -0.0565,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Chuba Hubbard",
+    "game": "Carolina Panthers @ Minnesota Vikings",
+    "american_odds": -135,
+    "model_prob": 0.5158,
+    "fair_prob": 0.5294,
+    "blended_prob": 0.5158,
+    "edge": -0.0136,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Bhayshul Tuten",
+    "game": "Jacksonville Jaguars @ Chicago Bears",
+    "american_odds": 120,
+    "model_prob": 0.5035,
+    "fair_prob": 0.4247,
+    "blended_prob": 0.5035,
+    "edge": 0.0788,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Josh Jacobs",
+    "game": "Green Bay Packers @ New Orleans Saints",
+    "american_odds": -130,
+    "model_prob": 0.5004,
+    "fair_prob": 0.5214,
+    "blended_prob": 0.5004,
+    "edge": -0.021,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "D'Andre Swift",
+    "game": "Jacksonville Jaguars @ Chicago Bears",
+    "american_odds": -105,
+    "model_prob": 0.4968,
+    "fair_prob": 0.4754,
+    "blended_prob": 0.4968,
+    "edge": 0.0214,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Rhamondre Stevenson",
+    "game": "Buffalo Bills @ New England Patriots",
+    "american_odds": -115,
+    "model_prob": 0.472,
+    "fair_prob": 0.4951,
+    "blended_prob": 0.472,
+    "edge": -0.0232,
+    "outcome": null,
+    "actual": null
+   }
+  ],
+  "receivers_rule": "edge",
+  "receivers": [
+   {
+    "player": "Justin Jefferson",
+    "game": "Carolina Panthers @ Minnesota Vikings",
+    "position": "WR",
+    "american_odds": -115,
+    "model_prob": 0.1901,
+    "fair_prob": 0.4951,
+    "blended_prob": 0.1901,
+    "edge": -0.3051,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Pat Freiermuth",
+    "game": "Houston Texans @ Pittsburgh Steelers",
+    "position": "TE",
+    "american_odds": 500,
+    "model_prob": 0.3807,
+    "fair_prob": 0.1606,
+    "blended_prob": 0.3807,
+    "edge": 0.2201,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Darren Waller",
+    "game": "Carolina Panthers @ Minnesota Vikings",
+    "position": "TE",
+    "american_odds": 550,
+    "model_prob": 0.3633,
+    "fair_prob": 0.1482,
+    "blended_prob": 0.3633,
+    "edge": 0.2151,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Jaxon Smith-Njigba",
+    "game": "Dallas Cowboys @ Seattle Seahawks",
+    "position": "WR",
+    "american_odds": -195,
+    "model_prob": 0.4142,
+    "fair_prob": 0.6188,
+    "blended_prob": 0.4142,
+    "edge": -0.2045,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Matthew Golden",
+    "game": "Green Bay Packers @ New Orleans Saints",
+    "position": "WR",
+    "american_odds": 120,
+    "model_prob": 0.2441,
+    "fair_prob": 0.4247,
+    "blended_prob": 0.2441,
+    "edge": -0.1805,
+    "outcome": null,
+    "actual": null
+   }
+  ],
+  "wind": [
+   {
+    "game": "WAS @ TEN",
+    "home_team": "TEN",
+    "away_team": "WAS",
+    "total_line": 43.5,
+    "wind_mph": 14.7,
+    "expected_adj": -5.72,
+    "gameday": "2026-12-06",
+    "outcome": null,
+    "actual_total": null,
+    "residual": null
+   },
+   {
+    "game": "JAX @ CHI",
+    "home_team": "CHI",
+    "away_team": "JAX",
+    "total_line": 44.5,
+    "wind_mph": 13.2,
+    "expected_adj": -5.13,
+    "gameday": "2026-12-06",
+    "outcome": null,
+    "actual_total": null,
+    "residual": null
+   },
+   {
+    "game": "CIN @ CLE",
+    "home_team": "CLE",
+    "away_team": "CIN",
+    "total_line": 42.5,
+    "wind_mph": 12.5,
+    "expected_adj": -4.86,
+    "gameday": "2026-12-06",
+    "outcome": null,
+    "actual_total": null,
+    "residual": null
+   },
+   {
+    "game": "DET @ ATL",
+    "home_team": "ATL",
+    "away_team": "DET",
+    "total_line": 54.5,
+    "wind_mph": 11.1,
+    "expected_adj": -4.32,
+    "gameday": "2026-12-06",
+    "outcome": null,
+    "actual_total": null,
+    "residual": null
+   },
+   {
+    "game": "HOU @ PIT",
+    "home_team": "PIT",
+    "away_team": "HOU",
+    "total_line": 37.5,
+    "wind_mph": 10.8,
+    "expected_adj": -4.2,
+    "gameday": "2026-12-06",
+    "outcome": null,
+    "actual_total": null,
+    "residual": null
+   }
+  ],
+  "parlay_gate": true,
+  "parlay_rule": "market",
+  "parlay_withheld": [
+   {
+    "player": "J.J McCarthy",
+    "stat_type": "Passing TDs",
+    "line": 1.5,
+    "side": "under",
+    "american_odds": -260,
+    "model_prob": 0.7755,
+    "blended_prob": 0.7003,
+    "implied_prob": 0.7003,
+    "team": "",
+    "matchup": {
+     "role": "QB1",
+     "opp": "SF",
+     "allowed": 1.64,
+     "avg": 1.44,
+     "games": 11,
+     "tilt": -0.137
+    },
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Saquon Barkley",
+    "stat_type": "Receptions",
+    "line": 1.5,
+    "side": "under",
+    "american_odds": -235,
+    "model_prob": 0.6698,
+    "blended_prob": 0.6811,
+    "implied_prob": 0.6811,
+    "team": "",
+    "matchup": null,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Jared Goff",
+    "stat_type": "Rushing Yards",
+    "line": 1.5,
+    "side": "under",
+    "american_odds": -128,
+    "model_prob": 0.6317,
+    "blended_prob": 0.5515,
+    "implied_prob": 0.5515,
+    "team": "",
+    "matchup": {
+     "role": "QB1",
+     "opp": "ATL",
+     "allowed": 6.36,
+     "avg": 14.94,
+     "games": 11,
+     "tilt": 0.574
+    },
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Caleb Williams",
+    "stat_type": "Passing Yards",
+    "line": 221.5,
+    "side": "under",
+    "american_odds": -114,
+    "model_prob": 0.3787,
+    "blended_prob": 0.525,
+    "implied_prob": 0.525,
+    "team": "",
+    "matchup": {
+     "role": "QB1",
+     "opp": "JAX",
+     "allowed": 228.45,
+     "avg": 224.96,
+     "games": 11,
+     "tilt": -0.016
+    },
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "D'Andre Swift",
+    "stat_type": "Receiving Yards",
+    "line": 16.5,
+    "side": "under",
+    "american_odds": -114,
+    "model_prob": 0.5971,
+    "blended_prob": 0.525,
+    "implied_prob": 0.525,
+    "team": "",
+    "matchup": {
+     "role": "RB1",
+     "opp": "JAX",
+     "allowed": 23.36,
+     "avg": 19.61,
+     "games": 11,
+     "tilt": -0.191
+    },
+    "outcome": null,
+    "actual": null
+   }
+  ],
+  "parlay_withheld_price": {
+   "decimal": 12.389,
+   "american": 1139,
+   "model_prob": 0.0742,
+   "blended_prob": 0.0725,
+   "fair_prob": 0.0725,
+   "breakeven_prob": 0.08071
+  },
+  "td_parlay": [
+   "Jahmyr Gibbs",
+   "Jonah Coleman",
+   "Javonte Williams"
+  ],
+  "td_parlay_price": {
+   "decimal": 3.01,
+   "american": 201,
+   "model_prob": 0.19872,
+   "blended_prob": 0.19872,
+   "fair_prob": 0.27413,
+   "breakeven_prob": 0.33218
+  },
+  "td_rule": "model",
+  "form_parlay": {
+   "day": "2026-12-06",
+   "keys": [
+    "shedeur sanders|Passing TDs|1.5|36359282",
+    "jj mccarthy|Passing TDs|1.5|36359285",
+    "spencer rattler|Passing TDs|1.5|36359284"
+   ],
+   "legs": [
+    {
+     "player": "Shedeur Sanders",
+     "stat": "Passing TDs",
+     "line": 1.5,
+     "american_odds": -290,
+     "fair_prob": 0.719,
+     "med5": 0.0,
+     "game": "CIN @ CLE",
+     "start_time": "2026-12-06T18:01:00.000Z"
+    },
+    {
+     "player": "J.J McCarthy",
+     "stat": "Passing TDs",
+     "line": 1.5,
+     "american_odds": -270,
+     "fair_prob": 0.7071,
+     "med5": 1.0,
+     "game": "SF @ NYG",
+     "start_time": "2026-12-06T18:01:00.000Z"
+    },
+    {
+     "player": "Spencer Rattler",
+     "stat": "Passing TDs",
+     "line": 1.5,
+     "american_odds": -250,
+     "fair_prob": 0.6979,
+     "med5": 0.0,
+     "game": "GB @ NO",
+     "start_time": "2026-12-06T18:01:00.000Z"
+    }
+   ],
+   "decimal": 2.58,
+   "american": 158,
+   "fair_prob": 0.3548,
+   "breakeven": 0.3876,
+   "frozen_at": "2026-12-04T04:19:26"
+  }
  }
 }
