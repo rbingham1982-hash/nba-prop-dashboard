@@ -7131,5 +7131,116 @@
    "fair_prob": 0.09462,
    "breakeven_prob": 0.10817
   }
+ },
+ "2026-12-04": {
+  "date": "2026-12-04",
+  "generated": "2026-12-04T19:56:27",
+  "ats": [
+   {
+    "event": "401909451",
+    "game": "SAS @ DAL",
+    "home": "DAL",
+    "away": "SAS",
+    "start_time": "2026-12-05T02:30Z",
+    "home_spread": 8.5,
+    "book": "DraftKings",
+    "pred_margin": -7.59,
+    "edge": 0.91,
+    "pick": "home",
+    "pick_label": "DAL +8.5",
+    "outcome": null,
+    "home_pts": null,
+    "away_pts": null,
+    "published": false
+   }
+  ],
+  "ats_rule": "published when the model and the line differ by 2-6 points",
+  "parlay": [],
+  "parlay_rule": "market",
+  "parlay_withheld": [
+   {
+    "player": "Zaccharie Risacher",
+    "stat_type": "3-PT Made",
+    "line": 1.5,
+    "side": "under",
+    "american_odds": -260,
+    "game": "SAS @ DAL",
+    "start_time": "2026-12-05T02:40:00.000Z",
+    "model_prob": 0.8343,
+    "implied_prob": 0.7063,
+    "blended_prob": 0.7063,
+    "edge": 0.128,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Victor Wembanyama",
+    "stat_type": "Assists",
+    "line": 3.5,
+    "side": "under",
+    "american_odds": -188,
+    "game": "SAS @ DAL",
+    "start_time": "2026-12-05T02:40:00.000Z",
+    "model_prob": 0.5757,
+    "implied_prob": 0.6412,
+    "blended_prob": 0.6412,
+    "edge": -0.0655,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Daniel Gafford",
+    "stat_type": "Rebounds",
+    "line": 6.5,
+    "side": "under",
+    "american_odds": -142,
+    "game": "SAS @ DAL",
+    "start_time": "2026-12-05T02:40:00.000Z",
+    "model_prob": 0.7129,
+    "implied_prob": 0.5794,
+    "blended_prob": 0.5794,
+    "edge": 0.1335,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Keldon Johnson",
+    "stat_type": "Points",
+    "line": 7.5,
+    "side": "under",
+    "american_odds": -132,
+    "game": "SAS @ DAL",
+    "start_time": "2026-12-05T02:40:00.000Z",
+    "model_prob": 0.4229,
+    "implied_prob": 0.5622,
+    "blended_prob": 0.5622,
+    "edge": -0.1393,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Naji Marshall",
+    "stat_type": "Pts+Rebs+Asts",
+    "line": 16.5,
+    "side": "under",
+    "american_odds": -128,
+    "game": "SAS @ DAL",
+    "start_time": "2026-12-05T02:40:00.000Z",
+    "model_prob": 0.5171,
+    "implied_prob": 0.5539,
+    "blended_prob": 0.5539,
+    "edge": -0.0368,
+    "outcome": null,
+    "actual": null
+   }
+  ],
+  "parlay_withheld_price": {
+   "decimal": 11.317,
+   "american": 1032,
+   "model_prob": 0.07488,
+   "blended_prob": 0.08171,
+   "fair_prob": 0.08171,
+   "breakeven_prob": 0.08836
+  }
  }
 }

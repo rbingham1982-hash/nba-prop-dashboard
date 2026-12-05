@@ -9400,12 +9400,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.6411,
-   "odds": -200,
-   "home_odds": -200,
-   "away_odds": 168
+   "fav_prob": 0.6301,
+   "odds": -190,
+   "home_odds": -190,
+   "away_odds": 160
   },
-  "last_seen": "2026-12-04T07:35:20"
+  "last_seen": "2026-12-04T19:56:12"
  },
  "SAS @ DAL|2026-12-05T02:40": {
   "label": "SAS @ DAL",
@@ -9424,12 +9424,12 @@
   "winner": null,
   "last": {
    "fav": "away",
-   "fav_prob": 0.7502,
-   "odds": -355,
-   "home_odds": 285,
-   "away_odds": -355
+   "fav_prob": 0.7434,
+   "odds": -340,
+   "home_odds": 275,
+   "away_odds": -340
   },
-  "last_seen": "2026-12-04T07:35:20"
+  "last_seen": "2026-12-04T19:56:12"
  },
  "LAL @ BOS|2026-11-28T23:27": {
   "label": "LAL @ BOS",
@@ -10140,7 +10140,7 @@
    "home_odds": 225,
    "away_odds": -360
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "away",
@@ -10582,5 +10582,125 @@
    "away_odds": -400
   },
   "last_seen": "2026-12-04T07:35:20"
+ },
+ "PHX @ HOU|2026-12-06T20:40": {
+  "label": "PHX @ HOU",
+  "home_name": "Houston Rockets",
+  "away_name": "Phoenix Suns",
+  "start_time": "2026-12-06T20:40:00.000Z",
+  "first_seen": "2026-12-04T19:56:12",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.7685,
+   "odds": -400,
+   "home_odds": -400,
+   "away_odds": 315
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.7685,
+   "odds": -400,
+   "home_odds": -400,
+   "away_odds": 315
+  },
+  "last_seen": "2026-12-04T19:56:12"
+ },
+ "DEN @ ORL|2026-12-05T02:07": {
+  "label": "DEN @ ORL",
+  "home_name": "Orlando Magic",
+  "away_name": "Denver Nuggets",
+  "start_time": "2026-12-05T02:07:00.000Z",
+  "first_seen": "2026-12-04T19:56:12",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.7041,
+   "odds": -330,
+   "home_odds": -330,
+   "away_odds": 210
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.7041,
+   "odds": -330,
+   "home_odds": -330,
+   "away_odds": 210
+  },
+  "last_seen": "2026-12-04T19:56:12"
+ },
+ "ORL @ CHA|2026-12-05T02:23": {
+  "label": "ORL @ CHA",
+  "home_name": "Charlotte Hornets",
+  "away_name": "Orlando Magic",
+  "start_time": "2026-12-05T02:23:00.000Z",
+  "first_seen": "2026-12-04T19:56:12",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.7647,
+   "odds": -500,
+   "home_odds": -500,
+   "away_odds": 290
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.7647,
+   "odds": -500,
+   "home_odds": -500,
+   "away_odds": 290
+  },
+  "last_seen": "2026-12-04T19:56:12"
+ },
+ "ORL @ DAL|2026-12-05T02:35": {
+  "label": "ORL @ DAL",
+  "home_name": "Dallas Mavericks",
+  "away_name": "Orlando Magic",
+  "start_time": "2026-12-05T02:35:00.000Z",
+  "first_seen": "2026-12-04T19:56:12",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.6598,
+   "odds": -255,
+   "home_odds": 170,
+   "away_odds": -255
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.6598,
+   "odds": -255,
+   "home_odds": 170,
+   "away_odds": -255
+  },
+  "last_seen": "2026-12-04T19:56:12"
+ },
+ "ORL @ DEN|2026-12-05T02:03": {
+  "label": "ORL @ DEN",
+  "home_name": "Denver Nuggets",
+  "away_name": "Orlando Magic",
+  "start_time": "2026-12-05T02:03:00.000Z",
+  "first_seen": "2026-12-04T19:56:12",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.6991,
+   "odds": -320,
+   "home_odds": -320,
+   "away_odds": 205
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.6991,
+   "odds": -320,
+   "home_odds": -320,
+   "away_odds": 205
+  },
+  "last_seen": "2026-12-04T19:56:12"
  }
 }
