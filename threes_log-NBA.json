@@ -4248,11 +4248,11 @@
   "outcome": null,
   "winner": null,
   "last": {
-   "home_odds": 154,
-   "away_odds": -184,
-   "home_prob": 0.378
+   "home_odds": 158,
+   "away_odds": -188,
+   "home_prob": 0.3726
   },
-  "last_seen": "2026-12-04T19:56:14"
+  "last_seen": "2026-12-05T01:57:46"
  },
  "BOS @ OKC|2026-11-28T07:59": {
   "label": "BOS @ OKC",
@@ -4662,11 +4662,11 @@
   "outcome": null,
   "winner": null,
   "last": {
-   "home_odds": -190,
-   "away_odds": 160,
-   "home_prob": 0.6301
+   "home_odds": -164,
+   "away_odds": 138,
+   "home_prob": 0.5965
   },
-  "last_seen": "2026-12-04T19:56:14"
+  "last_seen": "2026-12-05T01:57:46"
  },
  "LAL @ OKC|2026-11-30T01:03": {
   "label": "LAL @ OKC",
@@ -5149,7 +5149,7 @@
    "away_odds": 315,
    "home_prob": 0.7685
   },
-  "last_seen": "2026-12-04T19:56:14"
+  "last_seen": "2026-12-05T01:57:46"
  },
  "DEN @ ORL|2026-12-05T02:07": {
   "label": "DEN @ ORL",
@@ -5242,5 +5242,51 @@
    "home_prob": 0.6991
   },
   "last_seen": "2026-12-04T19:56:14"
+ },
+ "WAS @ NYK|2026-12-06T23:10": {
+  "label": "WAS @ NYK",
+  "home_name": "New York Knicks",
+  "away_name": "Washington Wizards",
+  "start_time": "2026-12-06T23:10:00.000Z",
+  "luck_home": -0.64,
+  "luck_away": 2.17,
+  "bet": "home",
+  "first_seen": "2026-12-05T01:57:46",
+  "first": {
+   "home_odds": -520,
+   "away_odds": 400,
+   "home_prob": 0.8075
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -520,
+   "away_odds": 400,
+   "home_prob": 0.8075
+  },
+  "last_seen": "2026-12-05T01:57:46"
+ },
+ "ORL @ CLE|2026-12-06T23:10": {
+  "label": "ORL @ CLE",
+  "home_name": "Cleveland Cavaliers",
+  "away_name": "Orlando Magic",
+  "start_time": "2026-12-06T23:10:00.000Z",
+  "luck_home": -1.36,
+  "luck_away": 1.38,
+  "bet": "home",
+  "first_seen": "2026-12-05T01:57:46",
+  "first": {
+   "home_odds": -130,
+   "away_odds": 110,
+   "home_prob": 0.5427
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -130,
+   "away_odds": 110,
+   "home_prob": 0.5427
+  },
+  "last_seen": "2026-12-05T01:57:46"
  }
 }

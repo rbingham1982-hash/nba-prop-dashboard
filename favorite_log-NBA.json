@@ -9400,12 +9400,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.6301,
-   "odds": -190,
-   "home_odds": -190,
-   "away_odds": 160
+   "fav_prob": 0.5965,
+   "odds": -164,
+   "home_odds": -164,
+   "away_odds": 138
   },
-  "last_seen": "2026-12-04T19:56:12"
+  "last_seen": "2026-12-05T01:57:44"
  },
  "SAS @ DAL|2026-12-05T02:40": {
   "label": "SAS @ DAL",
@@ -9420,8 +9420,8 @@
    "home_odds": 260,
    "away_odds": -320
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "fav": "away",
    "fav_prob": 0.7434,
@@ -10020,7 +10020,7 @@
    "home_odds": -255,
    "away_odds": 210
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "home",
@@ -10605,7 +10605,7 @@
    "home_odds": -400,
    "away_odds": 315
   },
-  "last_seen": "2026-12-04T19:56:12"
+  "last_seen": "2026-12-05T01:57:44"
  },
  "DEN @ ORL|2026-12-05T02:07": {
   "label": "DEN @ ORL",
@@ -10702,5 +10702,77 @@
    "away_odds": 205
   },
   "last_seen": "2026-12-04T19:56:12"
+ },
+ "WAS @ NYK|2026-12-06T23:10": {
+  "label": "WAS @ NYK",
+  "home_name": "New York Knicks",
+  "away_name": "Washington Wizards",
+  "start_time": "2026-12-06T23:10:00.000Z",
+  "first_seen": "2026-12-05T01:57:44",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.8075,
+   "odds": -520,
+   "home_odds": -520,
+   "away_odds": 400
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.8075,
+   "odds": -520,
+   "home_odds": -520,
+   "away_odds": 400
+  },
+  "last_seen": "2026-12-05T01:57:44"
+ },
+ "SAC @ DEN|2026-12-07T02:10": {
+  "label": "SAC @ DEN",
+  "home_name": "Denver Nuggets",
+  "away_name": "Sacramento Kings",
+  "start_time": "2026-12-07T02:10:00.000Z",
+  "first_seen": "2026-12-05T01:57:44",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.8544,
+   "odds": -800,
+   "home_odds": -800,
+   "away_odds": 560
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.8544,
+   "odds": -800,
+   "home_odds": -800,
+   "away_odds": 560
+  },
+  "last_seen": "2026-12-05T01:57:44"
+ },
+ "LAC @ MIN|2026-12-07T00:10": {
+  "label": "LAC @ MIN",
+  "home_name": "Minnesota Timberwolves",
+  "away_name": "Los Angeles Clippers",
+  "start_time": "2026-12-07T00:10:00.000Z",
+  "first_seen": "2026-12-05T01:57:44",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.7002,
+   "odds": -270,
+   "home_odds": -270,
+   "away_odds": 220
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.7002,
+   "odds": -270,
+   "home_odds": -270,
+   "away_odds": 220
+  },
+  "last_seen": "2026-12-05T01:57:44"
  }
 }
