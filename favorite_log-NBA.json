@@ -9405,7 +9405,7 @@
    "home_odds": -166,
    "away_odds": 140
   },
-  "last_seen": "2026-12-05T16:58:03"
+  "last_seen": "2026-12-05T19:01:38"
  },
  "SAS @ DAL|2026-12-05T02:40": {
   "label": "SAS @ DAL",
@@ -10605,7 +10605,7 @@
    "home_odds": -390,
    "away_odds": 310
   },
-  "last_seen": "2026-12-05T16:58:03"
+  "last_seen": "2026-12-05T19:01:38"
  },
  "DEN @ ORL|2026-12-05T02:07": {
   "label": "DEN @ ORL",
@@ -10720,12 +10720,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.8152,
-   "odds": -560,
-   "home_odds": -560,
-   "away_odds": 420
+   "fav_prob": 0.7995,
+   "odds": -490,
+   "home_odds": -490,
+   "away_odds": 380
   },
-  "last_seen": "2026-12-05T16:58:03"
+  "last_seen": "2026-12-05T19:01:38"
  },
  "SAC @ DEN|2026-12-07T02:10": {
   "label": "SAC @ DEN",
@@ -10749,7 +10749,7 @@
    "home_odds": -770,
    "away_odds": 540
   },
-  "last_seen": "2026-12-05T16:58:03"
+  "last_seen": "2026-12-05T19:01:38"
  },
  "LAC @ MIN|2026-12-07T00:10": {
   "label": "LAC @ MIN",
@@ -10773,7 +10773,7 @@
    "home_odds": -295,
    "away_odds": 240
   },
-  "last_seen": "2026-12-05T16:58:03"
+  "last_seen": "2026-12-05T19:01:38"
  },
  "BOS @ DET|2026-12-06T00:40": {
   "label": "BOS @ DET",
@@ -10846,5 +10846,77 @@
    "away_odds": -450
   },
   "last_seen": "2026-12-05T16:58:03"
+ },
+ "CHA @ DAL|2026-12-06T01:23": {
+  "label": "CHA @ DAL",
+  "home_name": "Dallas Mavericks",
+  "away_name": "Charlotte Hornets",
+  "start_time": "2026-12-06T01:23:00.000Z",
+  "first_seen": "2026-12-05T19:01:38",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.694,
+   "odds": -310,
+   "home_odds": -310,
+   "away_odds": 200
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.694,
+   "odds": -310,
+   "home_odds": -310,
+   "away_odds": 200
+  },
+  "last_seen": "2026-12-05T19:01:38"
+ },
+ "DAL @ ORL|2026-12-06T01:19": {
+  "label": "DAL @ ORL",
+  "home_name": "Orlando Magic",
+  "away_name": "Dallas Mavericks",
+  "start_time": "2026-12-06T01:19:00.000Z",
+  "first_seen": "2026-12-05T19:01:38",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.7041,
+   "odds": -330,
+   "home_odds": 210,
+   "away_odds": -330
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.7041,
+   "odds": -330,
+   "home_odds": 210,
+   "away_odds": -330
+  },
+  "last_seen": "2026-12-05T19:01:38"
+ },
+ "DAL @ CHA|2026-12-06T01:31": {
+  "label": "DAL @ CHA",
+  "home_name": "Charlotte Hornets",
+  "away_name": "Dallas Mavericks",
+  "start_time": "2026-12-06T01:31:00.000Z",
+  "first_seen": "2026-12-05T19:01:38",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.7846,
+   "odds": -600,
+   "home_odds": 325,
+   "away_odds": -600
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.7846,
+   "odds": -600,
+   "home_odds": 325,
+   "away_odds": -600
+  },
+  "last_seen": "2026-12-05T19:01:38"
  }
 }
