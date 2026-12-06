@@ -9396,8 +9396,8 @@
    "home_odds": -240,
    "away_odds": 198
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "fav": "home",
    "fav_prob": 0.5996,
@@ -10356,7 +10356,7 @@
    "home_odds": 194,
    "away_odds": -235
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "away",
@@ -10600,12 +10600,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.7654,
-   "odds": -390,
-   "home_odds": -390,
-   "away_odds": 310
+   "fav_prob": 0.7764,
+   "odds": -420,
+   "home_odds": -420,
+   "away_odds": 330
   },
-  "last_seen": "2026-12-05T19:01:38"
+  "last_seen": "2026-12-06T01:43:12"
  },
  "DEN @ ORL|2026-12-05T02:07": {
   "label": "DEN @ ORL",
@@ -10720,12 +10720,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.7995,
-   "odds": -490,
-   "home_odds": -490,
-   "away_odds": 380
+   "fav_prob": 0.8017,
+   "odds": -500,
+   "home_odds": -500,
+   "away_odds": 385
   },
-  "last_seen": "2026-12-05T19:01:38"
+  "last_seen": "2026-12-06T01:43:12"
  },
  "SAC @ DEN|2026-12-07T02:10": {
   "label": "SAC @ DEN",
@@ -10744,12 +10744,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.8499,
-   "odds": -770,
-   "home_odds": -770,
-   "away_odds": 540
+   "fav_prob": 0.8606,
+   "odds": -850,
+   "home_odds": -850,
+   "away_odds": 590
   },
-  "last_seen": "2026-12-05T19:01:38"
+  "last_seen": "2026-12-06T01:43:12"
  },
  "LAC @ MIN|2026-12-07T00:10": {
   "label": "LAC @ MIN",
@@ -10768,12 +10768,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.7175,
-   "odds": -295,
-   "home_odds": -295,
-   "away_odds": 240
+   "fav_prob": 0.7213,
+   "odds": -300,
+   "home_odds": -300,
+   "away_odds": 245
   },
-  "last_seen": "2026-12-05T19:01:38"
+  "last_seen": "2026-12-06T01:43:12"
  },
  "BOS @ DET|2026-12-06T00:40": {
   "label": "BOS @ DET",
@@ -10788,8 +10788,8 @@
    "home_odds": 176,
    "away_odds": -210
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "fav": "away",
    "fav_prob": 0.6515,
@@ -10918,5 +10918,53 @@
    "away_odds": -600
   },
   "last_seen": "2026-12-05T19:01:38"
+ },
+ "TOR @ BKN|2026-12-06T08:43": {
+  "label": "TOR @ BKN",
+  "home_name": "Brooklyn Nets",
+  "away_name": "Toronto Raptors",
+  "start_time": "2026-12-06T08:43:00.000Z",
+  "first_seen": "2026-12-06T01:43:12",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.7441,
+   "odds": -420,
+   "home_odds": -420,
+   "away_odds": 260
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.7441,
+   "odds": -420,
+   "home_odds": -420,
+   "away_odds": 260
+  },
+  "last_seen": "2026-12-06T01:43:12"
+ },
+ "SAS @ MEM|2026-12-09T02:40": {
+  "label": "SAS @ MEM",
+  "home_name": "Memphis Grizzlies",
+  "away_name": "San Antonio Spurs",
+  "start_time": "2026-12-09T02:40:00.000Z",
+  "first_seen": "2026-12-06T01:43:12",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.7258,
+   "odds": -310,
+   "home_odds": 250,
+   "away_odds": -310
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.7258,
+   "odds": -310,
+   "home_odds": 250,
+   "away_odds": -310
+  },
+  "last_seen": "2026-12-06T01:43:12"
  }
 }

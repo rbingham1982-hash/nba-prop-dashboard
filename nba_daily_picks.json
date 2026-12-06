@@ -7259,9 +7259,9 @@
     "edge": 5.78,
     "pick": "home",
     "pick_label": "DET +5.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 103,
+    "away_pts": 117,
     "published": true
    },
    {
@@ -7276,9 +7276,9 @@
     "edge": 0.15,
     "pick": "away",
     "pick_label": "MEM +3.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 88,
+    "away_pts": 102,
     "published": false
    }
   ],
@@ -7298,8 +7298,8 @@
     "implied_prob": 0.6481,
     "blended_prob": 0.6481,
     "edge": -0.0124,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Jaylen Wells",
@@ -7313,8 +7313,8 @@
     "implied_prob": 0.6454,
     "blended_prob": 0.6454,
     "edge": -0.1183,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 6.0
    },
    {
     "player": "Scoot Henderson",
@@ -7328,8 +7328,8 @@
     "implied_prob": 0.608,
     "blended_prob": 0.608,
     "edge": 0.182,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 3.0
    },
    {
     "player": "Sam Hauser",
@@ -7343,8 +7343,8 @@
     "implied_prob": 0.5678,
     "blended_prob": 0.5678,
     "edge": -0.2578,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 2.0
    },
    {
     "player": "Kevin Huerter",
@@ -7358,8 +7358,8 @@
     "implied_prob": 0.5539,
     "blended_prob": 0.5539,
     "edge": -0.1982,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 16.0
    }
   ],
   "parlay_withheld_price": {
