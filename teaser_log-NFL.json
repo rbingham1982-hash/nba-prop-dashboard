@@ -823,10 +823,13 @@
   "start_time": "2026-12-06T18:01:00.000Z",
   "first_seen": "2026-11-24T21:07:21",
   "first_line": 2.5,
-  "outcome": null,
+  "outcome": "graded",
   "last_line": 3.0,
   "last_odds": -106,
-  "last_seen": "2026-12-06T01:43:12"
+  "last_seen": "2026-12-06T01:43:12",
+  "margin": -18.0,
+  "last_result": "loss",
+  "first_result": "loss"
  },
  "Detroit Lions @ Atlanta Falcons|2026-12-06T18:01": {
   "dog": "Atlanta Falcons",
@@ -836,10 +839,13 @@
   "start_time": "2026-12-06T18:01:00.000Z",
   "first_seen": "2026-11-24T21:07:21",
   "first_line": 3.5,
-  "outcome": null,
+  "outcome": "graded",
   "last_line": 6.5,
   "last_odds": -105,
-  "last_seen": "2026-12-06T01:43:12"
+  "last_seen": "2026-12-06T01:43:12",
+  "margin": -8.0,
+  "last_result": "win",
+  "first_result": "win"
  },
  "Philadelphia Eagles @ Arizona Cardinals|2026-12-06T21:06": {
   "dog": "Arizona Cardinals",
@@ -865,7 +871,7 @@
   "outcome": null,
   "last_line": 2.5,
   "last_odds": -120,
-  "last_seen": "2026-12-06T15:43:23"
+  "last_seen": "2026-12-06T16:24:28"
  },
  "Los Angeles Chargers @ Las Vegas Raiders|2026-12-13T21:06": {
   "dog": "Los Angeles Chargers",
@@ -992,9 +998,12 @@
   "start_time": "2026-12-06T18:01:00.000Z",
   "first_seen": "2026-12-03T14:16:06",
   "first_line": 3.5,
-  "outcome": null,
+  "outcome": "graded",
   "last_line": 3.5,
   "last_odds": -105,
-  "last_seen": "2026-12-06T01:43:12"
+  "last_seen": "2026-12-06T01:43:12",
+  "margin": 7.0,
+  "last_result": "win",
+  "first_result": "win"
  }
 }
