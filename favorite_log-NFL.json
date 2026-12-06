@@ -1773,7 +1773,7 @@
    "home_odds": -320,
    "away_odds": 260
   },
-  "last_seen": "2026-12-06T16:24:28"
+  "last_seen": "2026-12-06T16:53:40"
  },
  "HOU @ PIT|2026-12-07T01:21": {
   "label": "HOU @ PIT",
@@ -1797,7 +1797,7 @@
    "home_odds": 106,
    "away_odds": -124
   },
-  "last_seen": "2026-12-06T16:24:28"
+  "last_seen": "2026-12-06T16:53:40"
  },
  "DEN @ PIT|2026-11-27T20:01": {
   "label": "DEN @ PIT",
@@ -1893,7 +1893,7 @@
    "home_odds": -700,
    "away_odds": 500
   },
-  "last_seen": "2026-12-06T16:24:28"
+  "last_seen": "2026-12-06T16:53:40"
  },
  "CHI @ MIA|2026-12-13T18:01": {
   "label": "CHI @ MIA",
@@ -1917,7 +1917,7 @@
    "home_odds": 980,
    "away_odds": -1800
   },
-  "last_seen": "2026-12-06T16:24:28"
+  "last_seen": "2026-12-06T16:53:40"
  },
  "MIN @ NE|2026-12-11T01:16": {
   "label": "MIN @ NE",
@@ -1941,7 +1941,7 @@
    "home_odds": 205,
    "away_odds": -250
   },
-  "last_seen": "2026-12-06T16:24:28"
+  "last_seen": "2026-12-06T16:53:40"
  },
  "NO @ CAR|2026-12-13T18:01": {
   "label": "NO @ CAR",
@@ -1960,12 +1960,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.7258,
-   "odds": -310,
-   "home_odds": -310,
-   "away_odds": 250
+   "fav_prob": 0.7213,
+   "odds": -300,
+   "home_odds": -300,
+   "away_odds": 245
   },
-  "last_seen": "2026-12-06T01:43:12"
+  "last_seen": "2026-12-06T16:53:40"
  },
  "NYG @ SEA|2026-12-13T21:26": {
   "label": "NYG @ SEA",
@@ -2038,5 +2038,29 @@
    "away_odds": 180
   },
   "last_seen": "2026-12-06T01:43:12"
+ },
+ "IND @ PHI|2026-12-13T18:01": {
+  "label": "IND @ PHI",
+  "home_name": "Philadelphia Eagles",
+  "away_name": "Indianapolis Colts",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "first_seen": "2026-12-06T16:53:40",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.6613,
+   "odds": -220,
+   "home_odds": -220,
+   "away_odds": 184
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.6613,
+   "odds": -220,
+   "home_odds": -220,
+   "away_odds": 184
+  },
+  "last_seen": "2026-12-06T16:53:40"
  }
 }
