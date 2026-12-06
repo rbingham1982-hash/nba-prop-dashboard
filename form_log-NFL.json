@@ -78802,5 +78802,93 @@
   "logged_at": "2026-12-06T01:42:30",
   "outcome": null,
   "actual": null
+ },
+ "mason rudolph|Passing Yards|163.5|36359288": {
+  "player": "Mason Rudolph",
+  "stat": "Passing Yards",
+  "line": 163.5,
+  "side": "under",
+  "american_odds": -113,
+  "fair_prob": 0.525,
+  "med5": 0.0,
+  "last5": [
+   0.0,
+   0.0,
+   0.0,
+   2.0,
+   142.0
+  ],
+  "game": "HOU @ PIT",
+  "start_time": "2026-12-07T01:21:00.000Z",
+  "game_day": "2026-12-06",
+  "logged_at": "2026-12-06T15:43:07",
+  "outcome": null,
+  "actual": null
+ },
+ "woody marks|Receptions|1.5|36359288": {
+  "player": "Woody Marks",
+  "stat": "Receptions",
+  "line": 1.5,
+  "side": "under",
+  "american_odds": 128,
+  "fair_prob": 0.4345,
+  "med5": 1.0,
+  "last5": [
+   2.0,
+   1.0,
+   1.0,
+   1.0,
+   4.0
+  ],
+  "game": "HOU @ PIT",
+  "start_time": "2026-12-07T01:21:00.000Z",
+  "game_day": "2026-12-06",
+  "logged_at": "2026-12-06T15:43:07",
+  "outcome": null,
+  "actual": null
+ },
+ "mason rudolph|Rushing Yards|6.5|36359288": {
+  "player": "Mason Rudolph",
+  "stat": "Rushing Yards",
+  "line": 6.5,
+  "side": "under",
+  "american_odds": -106,
+  "fair_prob": 0.5104,
+  "med5": 0.0,
+  "last5": [
+   0.0,
+   3.0,
+   -2.0,
+   9.0,
+   0.0
+  ],
+  "game": "HOU @ PIT",
+  "start_time": "2026-12-07T01:21:00.000Z",
+  "game_day": "2026-12-06",
+  "logged_at": "2026-12-06T15:43:07",
+  "outcome": null,
+  "actual": null
+ },
+ "jaylen warren|Rushing Yards|61.5|36359288": {
+  "player": "Jaylen Warren",
+  "stat": "Rushing Yards",
+  "line": 61.5,
+  "side": "under",
+  "american_odds": -113,
+  "fair_prob": 0.525,
+  "med5": 46.0,
+  "last5": [
+   101.0,
+   143.0,
+   15.0,
+   28.0,
+   46.0
+  ],
+  "game": "HOU @ PIT",
+  "start_time": "2026-12-07T01:21:00.000Z",
+  "game_day": "2026-12-06",
+  "logged_at": "2026-12-06T15:43:07",
+  "outcome": null,
+  "actual": null
  }
 }

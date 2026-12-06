@@ -4828,8 +4828,8 @@
     "edge": -6.16,
     "pick": "away",
     "pick_label": "JAX +3.0",
-    "outcome": null,
-    "result": null
+    "outcome": "loss",
+    "result": 18.0
    },
    {
     "game": "CIN @ CLE",
@@ -4840,8 +4840,8 @@
     "edge": 5.72,
     "pick": "home",
     "pick_label": "CLE +7.0",
-    "outcome": null,
-    "result": null
+    "outcome": "win",
+    "result": 17.0
    },
    {
     "game": "CAR @ MIN",
@@ -5041,9 +5041,9 @@
     "wind_mph": 14.7,
     "expected_adj": -5.72,
     "gameday": "2026-12-06",
-    "outcome": null,
-    "actual_total": null,
-    "residual": null
+    "outcome": "over",
+    "actual_total": 47.0,
+    "residual": 3.5
    },
    {
     "game": "JAX @ CHI",
@@ -5053,9 +5053,9 @@
     "wind_mph": 13.2,
     "expected_adj": -5.13,
     "gameday": "2026-12-06",
-    "outcome": null,
-    "actual_total": null,
-    "residual": null
+    "outcome": "under",
+    "actual_total": 36.0,
+    "residual": -8.5
    },
    {
     "game": "CIN @ CLE",
@@ -5065,9 +5065,9 @@
     "wind_mph": 12.5,
     "expected_adj": -4.86,
     "gameday": "2026-12-06",
-    "outcome": null,
-    "actual_total": null,
-    "residual": null
+    "outcome": "under",
+    "actual_total": 37.0,
+    "residual": -5.5
    },
    {
     "game": "DET @ ATL",
@@ -5077,9 +5077,9 @@
     "wind_mph": 11.1,
     "expected_adj": -4.32,
     "gameday": "2026-12-06",
-    "outcome": null,
-    "actual_total": null,
-    "residual": null
+    "outcome": "under",
+    "actual_total": 32.0,
+    "residual": -22.5
    },
    {
     "game": "HOU @ PIT",
@@ -5262,6 +5262,7 @@
    "fair_prob": 0.3548,
    "breakeven": 0.3876,
    "frozen_at": "2026-12-04T04:19:26"
-  }
+  },
+  "graded": false
  }
 }
