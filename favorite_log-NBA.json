@@ -10744,12 +10744,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.8647,
-   "odds": -900,
-   "home_odds": -900,
-   "away_odds": 610
+   "fav_prob": 0.87,
+   "odds": -950,
+   "home_odds": -950,
+   "away_odds": 640
   },
-  "last_seen": "2026-12-06T16:53:40"
+  "last_seen": "2026-12-06T18:29:28"
  },
  "LAC @ MIN|2026-12-07T00:10": {
   "label": "LAC @ MIN",
@@ -10965,7 +10965,7 @@
    "home_odds": 250,
    "away_odds": -310
   },
-  "last_seen": "2026-12-06T16:53:40"
+  "last_seen": "2026-12-06T18:29:28"
  },
  "OKC @ NYK|2026-12-06T21:51": {
   "label": "OKC @ NYK",
@@ -11014,5 +11014,29 @@
    "away_odds": 185
   },
   "last_seen": "2026-12-06T16:53:40"
+ },
+ "NYK @ OKC|2026-12-07T00:31": {
+  "label": "NYK @ OKC",
+  "home_name": "Oklahoma City Thunder",
+  "away_name": "New York Knicks",
+  "start_time": "2026-12-07T00:31:00.000Z",
+  "first_seen": "2026-12-06T18:29:28",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.694,
+   "odds": -310,
+   "home_odds": -310,
+   "away_odds": 200
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.694,
+   "odds": -310,
+   "home_odds": -310,
+   "away_odds": 200
+  },
+  "last_seen": "2026-12-06T18:29:28"
  }
 }

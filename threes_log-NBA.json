@@ -5380,5 +5380,28 @@
    "home_prob": 0.4615
   },
   "last_seen": "2026-12-06T01:43:15"
+ },
+ "ORL @ DAL|2026-12-07T00:47": {
+  "label": "ORL @ DAL",
+  "home_name": "Dallas Mavericks",
+  "away_name": "Orlando Magic",
+  "start_time": "2026-12-07T00:47:00.000Z",
+  "luck_home": -1.98,
+  "luck_away": 1.38,
+  "bet": "home",
+  "first_seen": "2026-12-06T18:29:31",
+  "first": {
+   "home_odds": 120,
+   "away_odds": -175,
+   "home_prob": 0.4167
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": 120,
+   "away_odds": -175,
+   "home_prob": 0.4167
+  },
+  "last_seen": "2026-12-06T18:29:31"
  }
 }

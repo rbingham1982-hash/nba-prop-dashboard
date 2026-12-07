@@ -20032,5 +20032,41 @@
   "logged_at": "2026-12-06T15:43:22",
   "outcome": null,
   "actual": null
+ },
+ "nico collins|Receptions|4.5|36359288": {
+  "player": "Nico Collins",
+  "stat": "Receptions",
+  "line": 4.5,
+  "side": "over",
+  "american_odds": -102,
+  "model_prob": 0.5258,
+  "fair_prob": 0.4468,
+  "edge": 0.079,
+  "sample_n": 24,
+  "depth": 1,
+  "game": "HOU @ PIT",
+  "start_time": "2026-12-07T01:21:00.000Z",
+  "game_day": "2026-12-06",
+  "logged_at": "2026-12-06T18:29:27",
+  "outcome": null,
+  "actual": null
+ },
+ "nico collins|Receiving Yards|56.5|36359288": {
+  "player": "Nico Collins",
+  "stat": "Receiving Yards",
+  "line": 56.5,
+  "side": "over",
+  "american_odds": -113,
+  "model_prob": 0.6024,
+  "fair_prob": 0.475,
+  "edge": 0.1274,
+  "sample_n": 24,
+  "depth": 1,
+  "game": "HOU @ PIT",
+  "start_time": "2026-12-07T01:21:00.000Z",
+  "game_day": "2026-12-06",
+  "logged_at": "2026-12-06T18:29:27",
+  "outcome": null,
+  "actual": null
  }
 }

@@ -78890,5 +78890,49 @@
   "logged_at": "2026-12-06T15:43:07",
   "outcome": null,
   "actual": null
+ },
+ "cj stroud|Passing Yards|214.5|36359288": {
+  "player": "C.J. Stroud",
+  "stat": "Passing Yards",
+  "line": 214.5,
+  "side": "under",
+  "american_odds": -113,
+  "fair_prob": 0.525,
+  "med5": 211.0,
+  "last5": [
+   153.0,
+   384.0,
+   211.0,
+   194.0,
+   346.0
+  ],
+  "game": "HOU @ PIT",
+  "start_time": "2026-12-07T01:21:00.000Z",
+  "game_day": "2026-12-06",
+  "logged_at": "2026-12-06T18:29:15",
+  "outcome": null,
+  "actual": null
+ },
+ "mason rudolph|Passing Yards|159.5|36359288": {
+  "player": "Mason Rudolph",
+  "stat": "Passing Yards",
+  "line": 159.5,
+  "side": "under",
+  "american_odds": -113,
+  "fair_prob": 0.525,
+  "med5": 0.0,
+  "last5": [
+   0.0,
+   0.0,
+   0.0,
+   2.0,
+   142.0
+  ],
+  "game": "HOU @ PIT",
+  "start_time": "2026-12-07T01:21:00.000Z",
+  "game_day": "2026-12-06",
+  "logged_at": "2026-12-06T18:29:15",
+  "outcome": null,
+  "actual": null
  }
 }

@@ -569,7 +569,7 @@
   "last": {
    "american_odds": 200,
    "implied_prob": 0.3333,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "AJ Barner",
@@ -792,7 +792,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "alvinkamara|36359284": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 500,
    "implied_prob": 0.1667,
@@ -805,12 +805,12 @@
    "implied_prob": 0.1538,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Alvin Kamara",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
  "amarjohnson|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 2000,
    "implied_prob": 0.0476,
@@ -823,7 +823,7 @@
    "implied_prob": 0.0476,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Amar Johnson",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -918,7 +918,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "ameerabdullah|36359277": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 470,
    "implied_prob": 0.1754,
@@ -931,7 +931,7 @@
    "implied_prob": 0.1538,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Ameer Abdullah",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -1026,7 +1026,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "amonrastbrown|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": -135,
    "implied_prob": 0.5745,
@@ -1039,7 +1039,7 @@
    "implied_prob": 0.5918,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Amon-Ra St. Brown",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -1062,7 +1062,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "andreiiosivas|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 330,
    "implied_prob": 0.2326,
@@ -1075,7 +1075,7 @@
    "implied_prob": 0.1538,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Andrei Iosivas",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -1939,7 +1939,7 @@
    "implied_prob": 0.1429,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Atlanta Defense",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -2034,7 +2034,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "audricestime|36359284": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 500,
    "implied_prob": 0.1667,
@@ -2047,7 +2047,7 @@
    "implied_prob": 0.1538,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Audric Estime",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -2142,7 +2142,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "austinekeler|36359278": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 320,
    "implied_prob": 0.2381,
@@ -2155,7 +2155,7 @@
    "implied_prob": 0.2083,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Austin Ekeler",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -2232,7 +2232,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "austinhooper|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1100,
    "implied_prob": 0.0833,
@@ -2245,7 +2245,7 @@
    "implied_prob": 0.0833,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Austin Hooper",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -2340,7 +2340,7 @@
   "start_time": "2026-12-01T01:16:00.000Z"
  },
  "bakermayfield|36359279": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 500,
    "implied_prob": 0.1667,
@@ -2353,7 +2353,7 @@
    "implied_prob": 0.1429,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Baker Mayfield",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -2592,7 +2592,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "barionbrown|36359284": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 2000,
    "implied_prob": 0.0476,
@@ -2605,7 +2605,7 @@
    "implied_prob": 0.05,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Barion Brown",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -2682,7 +2682,7 @@
   "start_time": "2026-12-01T01:16:00.000Z"
  },
  "bauersharp|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1400,
    "implied_prob": 0.0667,
@@ -2695,7 +2695,7 @@
    "implied_prob": 0.0833,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Bauer Sharp",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -2754,7 +2754,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "beauxcollins|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 950,
    "implied_prob": 0.0952,
@@ -2767,7 +2767,7 @@
    "implied_prob": 0.1053,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Beaux Collins",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -2862,7 +2862,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "bensinnott|36359278": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1000,
    "implied_prob": 0.0909,
@@ -2875,7 +2875,7 @@
    "implied_prob": 0.0769,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Ben Sinnott",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -3217,7 +3217,7 @@
    "implied_prob": 0.4545,
    "seen_at": "2026-12-04T07:35:23"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Bhayshul Tuten",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -3294,7 +3294,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "bijanrobinson|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": -220,
    "implied_prob": 0.6875,
@@ -3307,7 +3307,7 @@
    "implied_prob": 0.7222,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Bijan Robinson",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -3474,7 +3474,7 @@
   "start_time": "2026-11-30T01:21:00.000Z"
  },
  "blakewhiteheart|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1400,
    "implied_prob": 0.0667,
@@ -3487,7 +3487,7 @@
    "implied_prob": 0.0909,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Blake Whiteheart",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -3546,7 +3546,7 @@
   "start_time": "2026-11-15T18:01:00.000Z"
  },
  "bomelton|36359284": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 1000,
    "implied_prob": 0.0909,
@@ -3559,7 +3559,7 @@
    "implied_prob": 0.1,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Bo Melton",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -3737,7 +3737,7 @@
   "last": {
    "american_odds": 2700,
    "implied_prob": 0.0357,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Brady Russell",
@@ -3901,7 +3901,7 @@
    "implied_prob": 0.1429,
    "seen_at": "2026-12-05T01:57:46"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Brandon Aiyuk",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -4050,7 +4050,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "braydenwillis|36359285": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 3500,
    "implied_prob": 0.0278,
@@ -4063,7 +4063,7 @@
    "implied_prob": 0.0294,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Brayden Willis",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -4207,7 +4207,7 @@
    "implied_prob": 0.05,
    "seen_at": "2026-12-05T01:57:46"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Brenen Thompson",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -4351,7 +4351,7 @@
    "implied_prob": 0.2222,
    "seen_at": "2026-12-04T07:35:23"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Brenton Strange",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -4419,9 +4419,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 2700,
-   "implied_prob": 0.0357,
-   "seen_at": "2026-12-06T16:53:41"
+   "american_odds": 4500,
+   "implied_prob": 0.0217,
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Brevin Jordan",
@@ -4529,7 +4529,7 @@
   "last": {
    "american_odds": 490,
    "implied_prob": 0.1695,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Brevyn Spann-Ford",
@@ -4644,7 +4644,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "brianthomas|36359277": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 300,
    "implied_prob": 0.25,
@@ -4657,7 +4657,7 @@
    "implied_prob": 0.2041,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Brian Thomas Jr.",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -4878,7 +4878,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "brockpurdy|36359285": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 460,
    "implied_prob": 0.1786,
@@ -4891,7 +4891,7 @@
    "implied_prob": 0.1695,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Brock Purdy",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -4986,7 +4986,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "brockwright|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 900,
    "implied_prob": 0.1,
@@ -4999,7 +4999,7 @@
    "implied_prob": 0.1053,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Brock Wright",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -5076,7 +5076,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "brycelance|36359284": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1800,
    "implied_prob": 0.0526,
@@ -5089,7 +5089,7 @@
    "implied_prob": 0.0435,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Bryce Lance",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -5346,7 +5346,7 @@
   "start_time": "2026-12-01T01:16:00.000Z"
  },
  "buckyirving|36359279": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": -185,
    "implied_prob": 0.6491,
@@ -5359,7 +5359,7 @@
    "implied_prob": 0.6875,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Bucky Irving",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -5544,7 +5544,7 @@
   "start_time": "2026-12-01T01:16:00.000Z"
  },
  "cadeotton|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 350,
    "implied_prob": 0.2222,
@@ -5557,7 +5557,7 @@
    "implied_prob": 0.2174,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Cade Otton",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -5645,7 +5645,7 @@
   "last": {
    "american_odds": 2700,
    "implied_prob": 0.0357,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Cade Stover",
@@ -5832,7 +5832,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "calebwilliams|36359277": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 360,
    "implied_prob": 0.2174,
@@ -5845,7 +5845,7 @@
    "implied_prob": 0.1961,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Caleb Williams",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -5935,7 +5935,7 @@
    "implied_prob": 0.1333,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Calvin Ridley",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -6041,7 +6041,7 @@
   "last": {
    "american_odds": 1300,
    "implied_prob": 0.0714,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Camden Brown",
@@ -6241,7 +6241,7 @@
    "implied_prob": 0.0244,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Cam Grandy",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -6331,7 +6331,7 @@
    "implied_prob": 0.5238,
    "seen_at": "2026-12-02T15:44:03"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Cam Skattebo",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -6408,7 +6408,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "camward|36359278": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 500,
    "implied_prob": 0.1667,
@@ -6421,7 +6421,7 @@
    "implied_prob": 0.1538,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Cam Ward",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -6498,7 +6498,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "carnelltate|36359278": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 220,
    "implied_prob": 0.3125,
@@ -6511,7 +6511,7 @@
    "implied_prob": 0.2857,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Carnell Tate",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -6678,7 +6678,7 @@
   "start_time": "2026-11-30T01:21:00.000Z"
  },
  "carsenryan|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 6000,
    "implied_prob": 0.0164,
@@ -6691,7 +6691,7 @@
    "implied_prob": 0.0357,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Carsen Ryan",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -6923,7 +6923,7 @@
   "last": {
    "american_odds": 110,
    "implied_prob": 0.4762,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "CeeDee Lamb",
@@ -7056,7 +7056,7 @@
   "start_time": "2026-11-29T21:06:00.000Z"
  },
  "charliekolar|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 700,
    "implied_prob": 0.125,
@@ -7069,7 +7069,7 @@
    "implied_prob": 0.125,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Charlie Kolar",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -7146,7 +7146,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "charliewoerner|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 650,
    "implied_prob": 0.1333,
@@ -7159,7 +7159,7 @@
    "implied_prob": 0.125,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Charlie Woerner",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -7254,7 +7254,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "chasebrown|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 120,
    "implied_prob": 0.4545,
@@ -7267,7 +7267,7 @@
    "implied_prob": 0.3922,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Chase Brown",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -7357,7 +7357,7 @@
    "implied_prob": 0.0909,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Chicago Defense",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -7465,7 +7465,7 @@
    "implied_prob": 0.3125,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Chigoziem Okonkwo",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -7555,7 +7555,7 @@
    "implied_prob": 0.2273,
    "seen_at": "2026-12-04T07:35:23"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Chimere Dike",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -7740,7 +7740,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "chrisblair|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 750,
    "implied_prob": 0.1176,
@@ -7753,7 +7753,7 @@
    "implied_prob": 0.1333,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Chris Blair",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -7794,7 +7794,7 @@
   "start_time": "2026-11-15T18:01:00.000Z"
  },
  "chrisbrooks|36359284": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 700,
    "implied_prob": 0.125,
@@ -7807,7 +7807,7 @@
    "implied_prob": 0.125,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Chris Brooks",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -7884,7 +7884,7 @@
   "start_time": "2026-12-01T01:16:00.000Z"
  },
  "chrisgodwin|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 360,
    "implied_prob": 0.2174,
@@ -7897,7 +7897,7 @@
    "implied_prob": 0.2174,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Chris Godwin",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -7974,7 +7974,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "chrismanhertz|36359285": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1500,
    "implied_prob": 0.0625,
@@ -7987,7 +7987,7 @@
    "implied_prob": 0.0244,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Chris Manhertz",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -8082,7 +8082,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "chrisolave|36359284": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 240,
    "implied_prob": 0.2941,
@@ -8095,7 +8095,7 @@
    "implied_prob": 0.3125,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Chris Olave",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -8190,7 +8190,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "chrisrodriguez|36359277": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 110,
    "implied_prob": 0.4762,
@@ -8203,7 +8203,7 @@
    "implied_prob": 0.4082,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Chris Rodriguez Jr.",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -8298,7 +8298,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "christianmccaffrey|36359285": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": -230,
    "implied_prob": 0.697,
@@ -8311,7 +8311,7 @@
    "implied_prob": 0.697,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Christian McCaffrey",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -8370,7 +8370,7 @@
   "start_time": "2026-11-15T18:01:00.000Z"
  },
  "christianwatson|36359284": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 115,
    "implied_prob": 0.4651,
@@ -8383,7 +8383,7 @@
    "implied_prob": 0.4651,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Christian Watson",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -8581,7 +8581,7 @@
    "implied_prob": 0.1053,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Cincinnati Defense",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -8743,7 +8743,7 @@
    "implied_prob": 0.1538,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "CJ Donaldson",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -8831,7 +8831,7 @@
   "last": {
    "american_odds": 850,
    "implied_prob": 0.1053,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "C.J. Stroud",
@@ -8910,7 +8910,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "cjwilliams|36359277": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 2200,
    "implied_prob": 0.0435,
@@ -8923,7 +8923,7 @@
    "implied_prob": 0.0667,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "C.J. Williams",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -9013,7 +9013,7 @@
    "implied_prob": 0.1053,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Cleveland Defense",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -9288,7 +9288,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "colbieyoung|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 500,
    "implied_prob": 0.1667,
@@ -9301,7 +9301,7 @@
    "implied_prob": 0.0833,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Colbie Young",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -9522,7 +9522,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "colsonyankoff|36359278": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1200,
    "implied_prob": 0.0769,
@@ -9535,7 +9535,7 @@
    "implied_prob": 0.0323,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Colson Yankoff",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -9785,7 +9785,7 @@
   "last": {
    "american_odds": 250,
    "implied_prob": 0.2857,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Cooper Kupp",
@@ -10181,7 +10181,7 @@
   "last": {
    "american_odds": 650,
    "implied_prob": 0.1333,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Dak Prescott",
@@ -10289,7 +10289,7 @@
   "last": {
    "american_odds": 700,
    "implied_prob": 0.125,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Dallas Defense",
@@ -10593,9 +10593,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 650,
-   "implied_prob": 0.1333,
-   "seen_at": "2026-12-06T16:53:41"
+   "american_odds": 600,
+   "implied_prob": 0.1429,
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Dalton Schultz",
@@ -10674,7 +10674,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "dandreswift|36359277": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": -135,
    "implied_prob": 0.5745,
@@ -10687,7 +10687,7 @@
    "implied_prob": 0.5349,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "D'Andre Swift",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -10764,7 +10764,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "danielbellinger|36359278": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 650,
    "implied_prob": 0.1333,
@@ -10777,7 +10777,7 @@
    "implied_prob": 0.1053,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Daniel Bellinger",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -11142,7 +11142,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "darnellmooney|36359285": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 700,
    "implied_prob": 0.125,
@@ -11155,7 +11155,7 @@
    "implied_prob": 0.1176,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Darnell Mooney",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -11243,7 +11243,7 @@
   "last": {
    "american_odds": 650,
    "implied_prob": 0.1333,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Darnell Washington",
@@ -11425,7 +11425,7 @@
    "implied_prob": 0.0323,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "David Martin-Robinson",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -11495,7 +11495,7 @@
   "last": {
    "american_odds": 170,
    "implied_prob": 0.3704,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "David Montgomery",
@@ -11574,7 +11574,7 @@
   "start_time": "2026-11-29T21:06:00.000Z"
  },
  "davidnjoku|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 650,
    "implied_prob": 0.1333,
@@ -11587,7 +11587,7 @@
    "implied_prob": 0.1333,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "David Njoku",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -11934,7 +11934,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "deandrecarter|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1800,
    "implied_prob": 0.0526,
@@ -11947,7 +11947,7 @@
    "implied_prob": 0.0667,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "DeAndre Carter",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -12037,7 +12037,7 @@
    "implied_prob": 0.2703,
    "seen_at": "2026-12-04T07:35:23"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Deebo Samuel",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -12325,7 +12325,7 @@
    "implied_prob": 0.1111,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "DeMarcus Robinson",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -12721,7 +12721,7 @@
    "implied_prob": 0.0588,
    "seen_at": "2026-12-03T14:16:09"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Derius Davis",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -12973,7 +12973,7 @@
    "implied_prob": 0.1429,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Detroit Defense",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -13050,7 +13050,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "devaughnvele|36359284": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 370,
    "implied_prob": 0.2128,
@@ -13063,7 +13063,7 @@
    "implied_prob": 0.2041,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Devaughn Vele",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -13248,7 +13248,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "devinsingletary|36359285": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 320,
    "implied_prob": 0.2381,
@@ -13261,7 +13261,7 @@
    "implied_prob": 0.4348,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Devin Singletary",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -13423,7 +13423,7 @@
    "implied_prob": 0.0357,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Dillon Bell",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -13833,9 +13833,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 410,
-   "implied_prob": 0.1961,
-   "seen_at": "2026-12-06T16:53:41"
+   "american_odds": 420,
+   "implied_prob": 0.1923,
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "DK Metcalf",
@@ -13932,7 +13932,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "dohntemeyers|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 450,
    "implied_prob": 0.1818,
@@ -13945,7 +13945,7 @@
    "implied_prob": 0.0909,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Dohnte Meyers",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -14166,7 +14166,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "drakelondon|36359280": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 130,
    "implied_prob": 0.4348,
@@ -14179,7 +14179,7 @@
    "implied_prob": 0.4255,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Drake London",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -14454,7 +14454,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "drewsample|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 650,
    "implied_prob": 0.1333,
@@ -14467,7 +14467,7 @@
    "implied_prob": 0.0833,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Drew Sample",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -14508,7 +14508,7 @@
   "start_time": "2026-11-08T18:01:00.000Z"
  },
  "dyamibrown|36359278": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 550,
    "implied_prob": 0.1538,
@@ -14521,7 +14521,7 @@
    "implied_prob": 0.1429,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Dyami Brown",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -14688,7 +14688,7 @@
   "start_time": "2026-11-30T01:21:00.000Z"
  },
  "dylansampson|36359282": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 600,
    "implied_prob": 0.1429,
@@ -14701,7 +14701,7 @@
    "implied_prob": 0.1538,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Dylan Sampson",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -14868,7 +14868,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "elicayomanor|36359278": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 390,
    "implied_prob": 0.2041,
@@ -14881,7 +14881,7 @@
    "implied_prob": 0.2174,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Elic Ayomanor",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -15563,7 +15563,7 @@
   "last": {
    "american_odds": 280,
    "implied_prob": 0.2632,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Emanuel Wilson",
@@ -15651,9 +15651,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 2200,
-   "implied_prob": 0.0435,
-   "seen_at": "2026-12-06T16:53:41"
+   "american_odds": 2700,
+   "implied_prob": 0.0357,
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Emari Demercado",
@@ -15714,7 +15714,7 @@
   "start_time": "2026-12-01T01:16:00.000Z"
  },
  "emekaegbuka|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 210,
    "implied_prob": 0.3226,
@@ -15727,7 +15727,7 @@
    "implied_prob": 0.3226,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Emeka Egbuka",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -15923,7 +15923,7 @@
   "last": {
    "american_odds": 1200,
    "implied_prob": 0.0769,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Eric Saubert",
@@ -16353,9 +16353,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 1000,
-   "implied_prob": 0.0909,
-   "seen_at": "2026-12-06T16:53:41"
+   "american_odds": 1200,
+   "implied_prob": 0.0769,
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Foster Moreau",
@@ -16812,7 +16812,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "georgekittle|36359285": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 160,
    "implied_prob": 0.3846,
@@ -16825,7 +16825,7 @@
    "implied_prob": 0.4255,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "George Kittle",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -16931,7 +16931,7 @@
   "last": {
    "american_odds": 170,
    "implied_prob": 0.3704,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "George Pickens",
@@ -17021,7 +17021,7 @@
   "last": {
    "american_odds": 550,
    "implied_prob": 0.1538,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Germie Bernard",
@@ -17185,7 +17185,7 @@
    "implied_prob": 0.1111,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Green Bay Defense",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -17478,7 +17478,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "gregorydesrosiers|36359285": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 850,
    "implied_prob": 0.1053,
@@ -17491,7 +17491,7 @@
    "implied_prob": 0.1,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Gregory Desrosiers",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -17568,7 +17568,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "gunnarhelm|36359278": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 400,
    "implied_prob": 0.2,
@@ -17581,7 +17581,7 @@
    "implied_prob": 0.1818,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Gunnar Helm",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -17694,7 +17694,7 @@
   "start_time": "2026-11-30T01:21:00.000Z"
  },
  "haroldfannin|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 280,
    "implied_prob": 0.2632,
@@ -17707,7 +17707,7 @@
    "implied_prob": 0.25,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Harold Fannin Jr.",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -17939,7 +17939,7 @@
   "last": {
    "american_odds": 850,
    "implied_prob": 0.1053,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Houston Defense",
@@ -18209,7 +18209,7 @@
   "last": {
    "american_odds": 1600,
    "implied_prob": 0.0588,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Hunter Luepke",
@@ -18479,7 +18479,7 @@
   "last": {
    "american_odds": 3300,
    "implied_prob": 0.0294,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Irv Charles",
@@ -18576,7 +18576,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "isaacteslaa|36359280": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 390,
    "implied_prob": 0.2041,
@@ -18589,7 +18589,7 @@
    "implied_prob": 0.2128,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Isaac TeSlaa",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -18666,7 +18666,7 @@
   "start_time": "2026-11-30T01:21:00.000Z"
  },
  "isaiahbond|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1900,
    "implied_prob": 0.05,
@@ -18679,7 +18679,7 @@
    "implied_prob": 0.0714,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Isaiah Bond",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -18846,7 +18846,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "isaiahlikely|36359285": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 230,
    "implied_prob": 0.303,
@@ -18859,7 +18859,7 @@
    "implied_prob": 0.2703,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Isaiah Likely",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -19170,7 +19170,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "jackendries|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 900,
    "implied_prob": 0.1,
@@ -19183,7 +19183,7 @@
    "implied_prob": 0.1176,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Jack Endries",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -19453,7 +19453,7 @@
    "implied_prob": 0.0909,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Jacksonville Defense",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -19548,7 +19548,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "jacobcowing|36359285": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 600,
    "implied_prob": 0.1429,
@@ -19561,7 +19561,7 @@
    "implied_prob": 0.0769,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Jacob Cowing",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -19674,7 +19674,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "jacobsaylors|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 2000,
    "implied_prob": 0.0476,
@@ -19687,7 +19687,7 @@
    "implied_prob": 0.0476,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Jacob Saylors",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -19800,7 +19800,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "jacorycroskeymerritt|36359278": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": -130,
    "implied_prob": 0.5652,
@@ -19813,7 +19813,7 @@
    "implied_prob": 0.5349,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Jacory Croskey-Merritt",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -20101,7 +20101,7 @@
    "implied_prob": 0.0476,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Jahdae Walker",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -20196,7 +20196,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "jahmyrgibbs|36359280": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": -370,
    "implied_prob": 0.7872,
@@ -20209,7 +20209,7 @@
    "implied_prob": 0.8095,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Jahmyr Gibbs",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -20520,7 +20520,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "jakobimeyers|36359277": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 180,
    "implied_prob": 0.3571,
@@ -20533,7 +20533,7 @@
    "implied_prob": 0.3125,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Jakobi Meyers",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -20623,7 +20623,7 @@
    "implied_prob": 0.0476,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Jaleel McLaughlin",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -20718,7 +20718,7 @@
   "start_time": "2026-12-06T21:26:00.000Z"
  },
  "jalenmcmillan|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 600,
    "implied_prob": 0.1429,
@@ -20731,7 +20731,7 @@
    "implied_prob": 0.1333,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Jalen McMillan",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -21163,7 +21163,7 @@
    "implied_prob": 0.0476,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Jalin Hyatt",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -21217,7 +21217,7 @@
    "implied_prob": 0.0714,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Jamarion Miller",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -21312,7 +21312,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "jamarrchase|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": -110,
    "implied_prob": 0.5238,
@@ -21325,7 +21325,7 @@
    "implied_prob": 0.4651,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Ja'Marr Chase",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -21348,7 +21348,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "jameiswinston|36359285": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 410,
    "implied_prob": 0.1961,
@@ -21361,7 +21361,7 @@
    "implied_prob": 0.2222,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Jameis Winston",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -21575,7 +21575,7 @@
   "last": {
    "american_odds": 2200,
    "implied_prob": 0.0435,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "James Mitchell",
@@ -21672,7 +21672,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "jamesonwilliams|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 140,
    "implied_prob": 0.4167,
@@ -21685,7 +21685,7 @@
    "implied_prob": 0.4348,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Jameson Williams",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -21780,7 +21780,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "jaredgoff|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1000,
    "implied_prob": 0.0909,
@@ -21793,7 +21793,7 @@
    "implied_prob": 0.0833,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Jared Goff",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -21971,7 +21971,7 @@
   "last": {
    "american_odds": 950,
    "implied_prob": 0.0952,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Jashaun Corbin",
@@ -22241,7 +22241,7 @@
   "last": {
    "american_odds": -135,
    "implied_prob": 0.5745,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Javonte Williams",
@@ -22331,7 +22331,7 @@
   "last": {
    "american_odds": -180,
    "implied_prob": 0.6429,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Jaxon Smith-Njigba",
@@ -22428,7 +22428,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "jaydendaniels|36359278": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 230,
    "implied_prob": 0.303,
@@ -22441,7 +22441,7 @@
    "implied_prob": 0.2778,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Jayden Daniels",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -22797,9 +22797,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 140,
-   "implied_prob": 0.4167,
-   "seen_at": "2026-12-06T16:53:41"
+   "american_odds": 135,
+   "implied_prob": 0.4255,
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Jaylen Warren",
@@ -23238,7 +23238,7 @@
   "start_time": "2026-11-30T01:21:00.000Z"
  },
  "jerryjeudy|36359282": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 370,
    "implied_prob": 0.2128,
@@ -23251,7 +23251,7 @@
    "implied_prob": 0.1538,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Jerry Jeudy",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -23341,7 +23341,7 @@
    "implied_prob": 0.0357,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Jimmy Horn Jr.",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -23418,7 +23418,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "jjmccarthy|36359285": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 550,
    "implied_prob": 0.1538,
@@ -23431,7 +23431,7 @@
    "implied_prob": 0.1333,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "J.J McCarthy",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -23580,7 +23580,7 @@
   "start_time": "2026-11-15T18:01:00.000Z"
  },
  "jmichaelsturdivant|36359284": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1400,
    "implied_prob": 0.0667,
@@ -23593,7 +23593,7 @@
    "implied_prob": 0.0667,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "J. Michael Sturdivant",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -23688,7 +23688,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "joeburrow|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 480,
    "implied_prob": 0.1724,
@@ -23701,7 +23701,7 @@
    "implied_prob": 0.1667,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Joe Burrow",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -23886,7 +23886,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "johnbates|36359278": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1200,
    "implied_prob": 0.0769,
@@ -23899,7 +23899,7 @@
    "implied_prob": 0.0667,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "John Bates",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -24475,7 +24475,7 @@
    "implied_prob": 0.0556,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Jonnu Smith",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -24642,7 +24642,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "jordanjames|36359285": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 3000,
    "implied_prob": 0.0323,
@@ -24655,7 +24655,7 @@
    "implied_prob": 0.0357,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Jordan James",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -24714,7 +24714,7 @@
   "start_time": "2026-11-15T18:01:00.000Z"
  },
  "jordanlove|36359284": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 900,
    "implied_prob": 0.1,
@@ -24727,7 +24727,7 @@
    "implied_prob": 0.1,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Jordan Love",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -24912,7 +24912,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "jordanwatkins|36359285": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 650,
    "implied_prob": 0.1333,
@@ -24925,7 +24925,7 @@
    "implied_prob": 0.1754,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Jordan Watkins",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -25038,7 +25038,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "jordyntyson|36359284": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 350,
    "implied_prob": 0.2222,
@@ -25051,7 +25051,7 @@
    "implied_prob": 0.2128,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Jordyn Tyson",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -25254,7 +25254,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "joshcameron|36359277": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 250,
    "implied_prob": 0.2857,
@@ -25267,7 +25267,7 @@
    "implied_prob": 0.2439,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Josh Cameron",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -25488,7 +25488,7 @@
   "start_time": "2026-11-08T21:26:00.000Z"
  },
  "joshjacobs|36359284": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": -125,
    "implied_prob": 0.5556,
@@ -25501,7 +25501,7 @@
    "implied_prob": 0.5455,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Josh Jacobs",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -25551,9 +25551,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 3000,
-   "implied_prob": 0.0323,
-   "seen_at": "2026-12-06T16:53:41"
+   "american_odds": 3300,
+   "implied_prob": 0.0294,
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Josh Kelly",
@@ -25614,7 +25614,7 @@
   "start_time": "2026-11-15T18:01:00.000Z"
  },
  "joshwilliams|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1800,
    "implied_prob": 0.0526,
@@ -25627,7 +25627,7 @@
    "implied_prob": 0.0526,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Josh Williams",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -25704,7 +25704,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "juliuschestnut|36359278": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 2000,
    "implied_prob": 0.0476,
@@ -25717,7 +25717,7 @@
    "implied_prob": 0.0476,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Julius Chestnut",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -25884,7 +25884,7 @@
   "start_time": "2026-11-22T21:06:00.000Z"
  },
  "justinherbert|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 500,
    "implied_prob": 0.1667,
@@ -25897,7 +25897,7 @@
    "implied_prob": 0.1695,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Justin Herbert",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -26208,7 +26208,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "juwanjohnson|36359284": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 500,
    "implied_prob": 0.1667,
@@ -26221,7 +26221,7 @@
    "implied_prob": 0.1667,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Juwan Johnson",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -26388,7 +26388,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "kaelonblack|36359285": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 460,
    "implied_prob": 0.1786,
@@ -26401,7 +26401,7 @@
    "implied_prob": 0.2,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Kaelon Black",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -26442,7 +26442,7 @@
   "start_time": "2026-11-15T18:01:00.000Z"
  },
  "kalebjohnson|36359284": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 440,
    "implied_prob": 0.1852,
@@ -26455,7 +26455,7 @@
    "implied_prob": 0.1923,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Kaleb Johnson",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -26550,7 +26550,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "kalifraymond|36359277": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 390,
    "implied_prob": 0.2041,
@@ -26563,7 +26563,7 @@
    "implied_prob": 0.1667,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Kalif Raymond",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -26640,7 +26640,7 @@
   "start_time": "2026-12-01T01:16:00.000Z"
  },
  "kameronjohnson|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 2200,
    "implied_prob": 0.0435,
@@ -26653,7 +26653,7 @@
    "implied_prob": 0.0435,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Kameron Johnson",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -27108,7 +27108,7 @@
   "start_time": "2026-11-30T01:21:00.000Z"
  },
  "kcconcepcion|36359282": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 280,
    "implied_prob": 0.2632,
@@ -27121,7 +27121,7 @@
    "implied_prob": 0.2381,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "KC Concepcion",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -27216,7 +27216,7 @@
   "start_time": "2026-11-29T21:06:00.000Z"
  },
  "keandrelambertsmith|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1900,
    "implied_prob": 0.05,
@@ -27229,7 +27229,7 @@
    "implied_prob": 0.05,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "KeAndre Lambert-Smith",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -27324,7 +27324,7 @@
   "start_time": "2026-11-29T21:06:00.000Z"
  },
  "keatonmitchell|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 700,
    "implied_prob": 0.125,
@@ -27337,7 +27337,7 @@
    "implied_prob": 0.1176,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Keaton Mitchell",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -27450,7 +27450,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "keenanallen|36359285": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 290,
    "implied_prob": 0.2564,
@@ -27463,7 +27463,7 @@
    "implied_prob": 0.2703,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Keenan Allen",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -28296,7 +28296,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "khalilherbert|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 800,
    "implied_prob": 0.1111,
@@ -28309,7 +28309,7 @@
    "implied_prob": 0.0769,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Khalil Herbert",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -28525,7 +28525,7 @@
    "implied_prob": 0.1429,
    "seen_at": "2026-12-03T14:16:09"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Kimani Vidal",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -28638,7 +28638,7 @@
   "start_time": "2026-12-06T21:26:00.000Z"
  },
  "kjosborn|36359278": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1800,
    "implied_prob": 0.0526,
@@ -28651,7 +28651,7 @@
    "implied_prob": 0.0526,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "K.J. Osborn",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -28741,7 +28741,7 @@
    "implied_prob": 0.0323,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Ko Kieft",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -28908,7 +28908,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "kylejuszczyk|36359285": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1200,
    "implied_prob": 0.0769,
@@ -28921,7 +28921,7 @@
    "implied_prob": 0.0909,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Kyle Juszczyk",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -29034,7 +29034,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "kylemonangai|36359277": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 145,
    "implied_prob": 0.4082,
@@ -29047,7 +29047,7 @@
    "implied_prob": 0.3448,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Kyle Monangai",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -29137,7 +29137,7 @@
    "implied_prob": 0.0323,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Kylen Granson",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -29214,7 +29214,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "kylepitts|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 220,
    "implied_prob": 0.3125,
@@ -29227,7 +29227,7 @@
    "implied_prob": 0.3125,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Kyle Pitts",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -29551,7 +29551,7 @@
    "implied_prob": 0.1333,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "LA Chargers Defense",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -29646,7 +29646,7 @@
   "start_time": "2026-11-29T21:06:00.000Z"
  },
  "laddmcconkey|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 320,
    "implied_prob": 0.2381,
@@ -29659,7 +29659,7 @@
    "implied_prob": 0.2381,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Ladd McConkey",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -30127,7 +30127,7 @@
    "implied_prob": 0.0769,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "LeQuint Allen Jr.",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -30213,9 +30213,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 6000,
-   "implied_prob": 0.0164,
-   "seen_at": "2026-12-06T16:53:41"
+   "american_odds": 8000,
+   "implied_prob": 0.0123,
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Lew Nichols III",
@@ -30474,7 +30474,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "lukefarrell|36359285": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 1200,
    "implied_prob": 0.0769,
@@ -30487,7 +30487,7 @@
    "implied_prob": 0.0625,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Luke Farrell",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -30683,7 +30683,7 @@
   "last": {
    "american_odds": 1100,
    "implied_prob": 0.0833,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Luke Schoonmaker",
@@ -30762,7 +30762,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "lutherburden|36359277": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 175,
    "implied_prob": 0.3636,
@@ -30775,7 +30775,7 @@
    "implied_prob": 0.3125,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Luther Burden III",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -31045,7 +31045,7 @@
    "implied_prob": 0.0769,
    "seen_at": "2026-12-03T19:11:28"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Malachi Corley",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -31122,7 +31122,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "malachifields|36359285": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 410,
    "implied_prob": 0.1961,
@@ -31135,7 +31135,7 @@
    "implied_prob": 0.2381,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Malachi Fields",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -31392,7 +31392,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "maliknabers|36359285": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 200,
    "implied_prob": 0.3333,
@@ -31405,7 +31405,7 @@
    "implied_prob": 0.2857,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Malik Nabers",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -31693,7 +31693,7 @@
    "implied_prob": 0.0556,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Mark Redman",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -31781,7 +31781,7 @@
   "last": {
    "american_odds": 1800,
    "implied_prob": 0.0526,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Marlin Klein",
@@ -31891,7 +31891,7 @@
    "implied_prob": 0.125,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "MarShawn Lloyd",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -31977,9 +31977,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 550,
-   "implied_prob": 0.1538,
-   "seen_at": "2026-12-06T16:53:41"
+   "american_odds": 600,
+   "implied_prob": 0.1429,
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Marvin Harrison Jr.",
@@ -32105,7 +32105,7 @@
   "last": {
    "american_odds": 1200,
    "implied_prob": 0.0769,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Mason Rudolph",
@@ -32256,7 +32256,7 @@
   "start_time": "2026-11-15T18:01:00.000Z"
  },
  "matthewgolden|36359284": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 120,
    "implied_prob": 0.4545,
@@ -32269,7 +32269,7 @@
    "implied_prob": 0.4545,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Matthew Golden",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -32607,9 +32607,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 2500,
-   "implied_prob": 0.0385,
-   "seen_at": "2026-12-06T16:53:41"
+   "american_odds": 2200,
+   "implied_prob": 0.0435,
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Max Hurleman",
@@ -33084,7 +33084,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "michaelpenix|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 900,
    "implied_prob": 0.1,
@@ -33097,7 +33097,7 @@
    "implied_prob": 0.1053,
    "seen_at": "2026-12-04T07:35:23"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Michael Penix Jr.",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -33167,7 +33167,7 @@
   "last": {
    "american_odds": 750,
    "implied_prob": 0.1176,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Michael Pittman Jr.",
@@ -33264,7 +33264,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "mikeevans|36359285": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 165,
    "implied_prob": 0.3774,
@@ -33277,7 +33277,7 @@
    "implied_prob": 0.4167,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Mike Evans",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -33372,7 +33372,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "mikegesicki|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 230,
    "implied_prob": 0.303,
@@ -33385,7 +33385,7 @@
    "implied_prob": 0.2222,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Mike Gesicki",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -33768,7 +33768,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "mitchelltinsley|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 2200,
    "implied_prob": 0.0435,
@@ -33781,7 +33781,7 @@
    "implied_prob": 0.0244,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Mitchell Tinsley",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -34164,7 +34164,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "nateboerkircher|36359277": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 310,
    "implied_prob": 0.2439,
@@ -34177,7 +34177,7 @@
    "implied_prob": 0.2083,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Nate Boerkircher",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -34393,7 +34393,7 @@
    "implied_prob": 0.1111,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "New Orleans Defense",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -34560,7 +34560,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "nicholassingleton|36359278": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1100,
    "implied_prob": 0.0833,
@@ -34573,12 +34573,12 @@
    "implied_prob": 0.0833,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Nicholas Singleton",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
  "nickdegennaro|36359278": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 2200,
    "implied_prob": 0.0435,
@@ -34591,7 +34591,7 @@
    "implied_prob": 0.0435,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Nick DeGennaro",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -34679,7 +34679,7 @@
   "last": {
    "american_odds": 2000,
    "implied_prob": 0.0476,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Nick Kallerup",
@@ -34771,7 +34771,7 @@
    "implied_prob": 0.0385,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Nick Muse",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -34983,9 +34983,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 220,
-   "implied_prob": 0.3125,
-   "seen_at": "2026-12-06T16:53:41"
+   "american_odds": 210,
+   "implied_prob": 0.3226,
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Nico Collins",
@@ -35190,7 +35190,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "noahfant|36359284": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 500,
    "implied_prob": 0.1667,
@@ -35203,7 +35203,7 @@
    "implied_prob": 0.125,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Noah Fant",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -35401,7 +35401,7 @@
    "implied_prob": 0.1176,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "NY Giants Defense",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -35496,7 +35496,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "olamidezaccheaus|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 500,
    "implied_prob": 0.1667,
@@ -35509,7 +35509,7 @@
    "implied_prob": 0.1667,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Olamide Zaccheaus",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -35766,7 +35766,7 @@
   "start_time": "2026-11-29T21:06:00.000Z"
  },
  "omarionhampton|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 140,
    "implied_prob": 0.4167,
@@ -35779,7 +35779,7 @@
    "implied_prob": 0.4878,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Omarion Hampton",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -35874,7 +35874,7 @@
   "start_time": "2026-11-29T21:06:00.000Z"
  },
  "orondegadsden|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 850,
    "implied_prob": 0.1053,
@@ -35887,7 +35887,7 @@
    "implied_prob": 0.1,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Oronde Gadsden",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -35977,7 +35977,7 @@
    "implied_prob": 0.0476,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Oscar Delp",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -36225,9 +36225,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 500,
-   "implied_prob": 0.1667,
-   "seen_at": "2026-12-06T16:53:41"
+   "american_odds": 550,
+   "implied_prob": 0.1538,
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Pat Freiermuth",
@@ -36414,7 +36414,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "patrickricard|36359285": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 3000,
    "implied_prob": 0.0323,
@@ -36427,7 +36427,7 @@
    "implied_prob": 0.0323,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Patrick Ricard",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -36517,7 +36517,7 @@
    "implied_prob": 0.0323,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Payne Durham",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -36756,7 +36756,7 @@
   "start_time": "2026-11-22T21:26:00.000Z"
  },
  "philmafah|36359285": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1900,
    "implied_prob": 0.05,
@@ -36769,7 +36769,7 @@
    "implied_prob": 0.05,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Phil Mafah",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -36893,7 +36893,7 @@
   "last": {
    "american_odds": 700,
    "implied_prob": 0.125,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Pittsburgh Defense",
@@ -36936,7 +36936,7 @@
   "start_time": "2026-11-08T18:01:00.000Z"
  },
  "qadirismail|36359277": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 3300,
    "implied_prob": 0.0294,
@@ -36949,7 +36949,7 @@
    "implied_prob": 0.0323,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Qadir Ismail",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -37044,7 +37044,7 @@
   "start_time": "2026-11-29T21:06:00.000Z"
  },
  "quentinjohnston|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 700,
    "implied_prob": 0.125,
@@ -37057,7 +37057,7 @@
    "implied_prob": 0.125,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Quentin Johnston",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -37188,7 +37188,7 @@
   "start_time": "2026-11-30T01:21:00.000Z"
  },
  "quinshonjudkins|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 150,
    "implied_prob": 0.4,
@@ -37201,7 +37201,7 @@
    "implied_prob": 0.3774,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Quinshon Judkins",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -37309,7 +37309,7 @@
    "implied_prob": 0.0769,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Quintin Morris",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -37404,7 +37404,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "rachaadwhite|36359278": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 420,
    "implied_prob": 0.1923,
@@ -37417,7 +37417,7 @@
    "implied_prob": 0.1429,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Rachaad White",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -37440,7 +37440,7 @@
   "start_time": "2026-11-30T01:21:00.000Z"
  },
  "raheimsanders|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 3000,
    "implied_prob": 0.0323,
@@ -37453,7 +37453,7 @@
    "implied_prob": 0.0323,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Raheim Sanders",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -37721,7 +37721,7 @@
   "last": {
    "american_odds": 270,
    "implied_prob": 0.2703,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Rashid Shaheed",
@@ -38261,7 +38261,7 @@
   "last": {
    "american_odds": 270,
    "implied_prob": 0.2703,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Rico Dowdle",
@@ -38349,9 +38349,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 10000,
-   "implied_prob": 0.0099,
-   "seen_at": "2026-12-06T16:53:41"
+   "american_odds": 8000,
+   "implied_prob": 0.0123,
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Riley Nowakowski",
@@ -38479,7 +38479,7 @@
    "implied_prob": 0.0435,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Robert Henry",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -38565,9 +38565,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 8000,
-   "implied_prob": 0.0123,
-   "seen_at": "2026-12-06T16:53:41"
+   "american_odds": 4500,
+   "implied_prob": 0.0217,
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Robert Tonyan",
@@ -38621,7 +38621,7 @@
   "last": {
    "american_odds": 1300,
    "implied_prob": 0.0714,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Roman Wilson",
@@ -38718,7 +38718,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "romeodunze|36359277": {
-  "actual": null,
+  "actual": 2,
   "first": {
    "american_odds": 210,
    "implied_prob": 0.3226,
@@ -38731,7 +38731,7 @@
    "implied_prob": 0.3226,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Rome Odunze",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -38880,7 +38880,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "roschonjohnson|36359277": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1200,
    "implied_prob": 0.0769,
@@ -38893,7 +38893,7 @@
    "implied_prob": 0.0714,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Roschon Johnson",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -38999,7 +38999,7 @@
   "last": {
    "american_odds": 400,
    "implied_prob": 0.2,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Ryan Flournoy",
@@ -39109,7 +39109,7 @@
    "implied_prob": 0.0714,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Salvon Ahmed",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -39204,7 +39204,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "samajeperine|36359282": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 220,
    "implied_prob": 0.3125,
@@ -39217,7 +39217,7 @@
    "implied_prob": 0.3125,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Samaje Perine",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -39287,7 +39287,7 @@
   "last": {
    "american_odds": 1200,
    "implied_prob": 0.0769,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Sam Darnold",
@@ -39384,7 +39384,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "samlaporta|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 195,
    "implied_prob": 0.339,
@@ -39397,7 +39397,7 @@
    "implied_prob": 0.3571,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Sam LaPorta",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -39474,7 +39474,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "samroush|36359277": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 240,
    "implied_prob": 0.2941,
@@ -39487,7 +39487,7 @@
    "implied_prob": 0.2273,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Sam Roush",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -39577,7 +39577,7 @@
    "implied_prob": 0.1333,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "San Francisco Defense",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -39726,7 +39726,7 @@
   "start_time": "2026-11-15T18:01:00.000Z"
  },
  "savionwilliams|36359284": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 450,
    "implied_prob": 0.1818,
@@ -39739,7 +39739,7 @@
    "implied_prob": 0.1923,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Savion Williams",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -39847,7 +39847,7 @@
    "implied_prob": 0.0179,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Scott Matlock",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -39924,7 +39924,7 @@
   "start_time": "2026-12-01T01:16:00.000Z"
  },
  "seantucker|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 270,
    "implied_prob": 0.2703,
@@ -39937,7 +39937,7 @@
    "implied_prob": 0.2222,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Sean Tucker",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -40025,7 +40025,7 @@
   "last": {
    "american_odds": 650,
    "implied_prob": 0.1333,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Seattle Defense",
@@ -40248,7 +40248,7 @@
   "start_time": "2026-11-08T18:01:00.000Z"
  },
  "shedeursanders|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 600,
    "implied_prob": 0.1429,
@@ -40261,7 +40261,7 @@
    "implied_prob": 0.1333,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Shedeur Sanders",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -40464,7 +40464,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "sionevaki|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 500,
    "implied_prob": 0.1667,
@@ -40477,7 +40477,7 @@
    "implied_prob": 0.1538,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Sione Vaki",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -40626,7 +40626,7 @@
   "start_time": "2026-11-15T18:01:00.000Z"
  },
  "skyymoore|36359284": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 2000,
    "implied_prob": 0.0476,
@@ -40639,12 +40639,12 @@
    "implied_prob": 0.0667,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Skyy Moore",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
  "spencerrattler|36359284": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 950,
    "implied_prob": 0.0952,
@@ -40657,7 +40657,7 @@
    "implied_prob": 0.125,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Spencer Rattler",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -40752,7 +40752,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "stefondiggs|36359278": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 140,
    "implied_prob": 0.4167,
@@ -40765,7 +40765,7 @@
    "implied_prob": 0.3571,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Stefon Diggs",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -40824,7 +40824,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "stephencarlson|36359277": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 500,
    "implied_prob": 0.1667,
@@ -40837,7 +40837,7 @@
    "implied_prob": 0.125,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Stephen Carlson",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -40968,7 +40968,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "tahjbrooks|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 3300,
    "implied_prob": 0.0294,
@@ -40981,7 +40981,7 @@
    "implied_prob": 0.0278,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Tahj Brooks",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -41179,7 +41179,7 @@
    "implied_prob": 0.1429,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Tampa Bay Defense",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -41285,7 +41285,7 @@
   "last": {
    "american_odds": 500,
    "implied_prob": 0.1667,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Tank Dell",
@@ -41418,7 +41418,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "tannerkoziol|36359277": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 950,
    "implied_prob": 0.0952,
@@ -41431,7 +41431,7 @@
    "implied_prob": 0.0714,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Tanner Koziol",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -41544,7 +41544,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "taymartin|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 2200,
    "implied_prob": 0.0435,
@@ -41557,7 +41557,7 @@
    "implied_prob": 0.0435,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Tay Martin",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -41742,7 +41742,7 @@
   "start_time": "2026-12-01T01:16:00.000Z"
  },
  "tedhurst|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 380,
    "implied_prob": 0.2083,
@@ -41755,7 +41755,7 @@
    "implied_prob": 0.2041,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Ted Hurst III",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -41863,7 +41863,7 @@
    "implied_prob": 0.3846,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Tee Higgins",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -41953,7 +41953,7 @@
    "implied_prob": 0.125,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Tennessee Defense",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -42120,7 +42120,7 @@
   "start_time": "2026-12-01T01:16:00.000Z"
  },
  "tezjohnson|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 600,
    "implied_prob": 0.1429,
@@ -42133,7 +42133,7 @@
    "implied_prob": 0.1333,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Tez Johnson",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -42223,7 +42223,7 @@
    "implied_prob": 0.0667,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Theo Johnson",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -42331,7 +42331,7 @@
    "implied_prob": 0.0357,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Theo Wease Jr.",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -42421,7 +42421,7 @@
    "implied_prob": 0.0667,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Thomas Fidone II",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -42822,7 +42822,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "tonypollard|36359278": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": -135,
    "implied_prob": 0.5745,
@@ -42835,7 +42835,7 @@
    "implied_prob": 0.5238,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Tony Pollard",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -42923,7 +42923,7 @@
   "last": {
    "american_odds": 650,
    "implied_prob": 0.1333,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Tory Horton",
@@ -42984,7 +42984,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "travisetienne|36359284": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 185,
    "implied_prob": 0.3509,
@@ -42997,7 +42997,7 @@
    "implied_prob": 0.4,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Travis Etienne",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -43083,9 +43083,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 6000,
-   "implied_prob": 0.0164,
-   "seen_at": "2026-12-06T16:53:41"
+   "american_odds": 8000,
+   "implied_prob": 0.0123,
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Travis Homer",
@@ -43182,7 +43182,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "travishunter|36359277": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 550,
    "implied_prob": 0.1538,
@@ -43195,7 +43195,7 @@
    "implied_prob": 0.1333,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Travis Hunter",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -43398,7 +43398,7 @@
   "start_time": "2026-11-29T21:06:00.000Z"
  },
  "treharris|36359279": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 440,
    "implied_prob": 0.1852,
@@ -43411,7 +43411,7 @@
    "implied_prob": 0.1695,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Tre Harris",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -43704,7 +43704,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "trevorlawrence|36359277": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 600,
    "implied_prob": 0.1429,
@@ -43717,7 +43717,7 @@
    "implied_prob": 0.1667,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Trevor Lawrence",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -43812,7 +43812,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "treylonburks|36359278": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 300,
    "implied_prob": 0.25,
@@ -43825,7 +43825,7 @@
    "implied_prob": 0.2041,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Treylon Burks",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -44118,7 +44118,7 @@
   "start_time": "2026-11-15T18:01:00.000Z"
  },
  "tuckerkraft|36359284": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 195,
    "implied_prob": 0.339,
@@ -44131,7 +44131,7 @@
    "implied_prob": 0.339,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Tucker Kraft",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -44442,7 +44442,7 @@
   "start_time": "2026-11-30T01:21:00.000Z"
  },
  "tylanwallace|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1000,
    "implied_prob": 0.0909,
@@ -44455,7 +44455,7 @@
    "implied_prob": 0.125,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Tylan Wallace",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -44694,7 +44694,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "tylerconklin|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1400,
    "implied_prob": 0.0667,
@@ -44707,7 +44707,7 @@
    "implied_prob": 0.0714,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Tyler Conklin",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -45067,7 +45067,7 @@
    "implied_prob": 0.3636,
    "seen_at": "2026-12-04T07:35:23"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Tyrone Tracy Jr",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -45162,7 +45162,7 @@
   "start_time": "2026-11-29T21:26:00.000Z"
  },
  "vanjefferson|36359278": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 500,
    "implied_prob": 0.1667,
@@ -45175,7 +45175,7 @@
    "implied_prob": 0.0909,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Van Jefferson",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -45209,7 +45209,7 @@
   "last": {
    "american_odds": 750,
    "implied_prob": 0.1176,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Velus Jones Jr.",
@@ -45355,7 +45355,7 @@
    "implied_prob": 0.0909,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "void",
   "player": "Washington Defense",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -45639,9 +45639,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 360,
-   "implied_prob": 0.2174,
-   "seen_at": "2026-12-06T16:53:41"
+   "american_odds": 340,
+   "implied_prob": 0.2273,
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Woody Marks",
@@ -45684,7 +45684,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "xaviergipson|36359285": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 1700,
    "implied_prob": 0.0556,
@@ -45697,7 +45697,7 @@
    "implied_prob": 0.0556,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Xavier Gipson",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -45783,9 +45783,9 @@
   "game": "Houston Texans @ Pittsburgh Steelers",
   "game_id": "36359288",
   "last": {
-   "american_odds": 480,
-   "implied_prob": 0.1724,
-   "seen_at": "2026-12-06T16:53:41"
+   "american_odds": 500,
+   "implied_prob": 0.1667,
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Xavier Hutchinson",
@@ -45936,7 +45936,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "xavierrestrepo|36359278": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 420,
    "implied_prob": 0.1923,
@@ -45949,7 +45949,7 @@
    "implied_prob": 0.1,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Xavier Restrepo",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -46152,7 +46152,7 @@
   "start_time": "2026-11-29T18:01:00.000Z"
  },
  "zachariahbranch|36359280": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 700,
    "implied_prob": 0.125,
@@ -46165,7 +46165,7 @@
    "implied_prob": 0.1667,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Zachariah Branch",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -46253,7 +46253,7 @@
   "last": {
    "american_odds": -195,
    "implied_prob": 0.661,
-   "seen_at": "2026-12-06T16:53:41"
+   "seen_at": "2026-12-06T18:29:30"
   },
   "outcome": null,
   "player": "Zach Charbonnet",
@@ -46350,7 +46350,7 @@
   "start_time": "2026-11-30T01:21:00.000Z"
  },
  "zairemitchellpaden|36359282": {
-  "actual": null,
+  "actual": 0,
   "first": {
    "american_odds": 4000,
    "implied_prob": 0.0244,
@@ -46363,7 +46363,7 @@
    "implied_prob": 0.0294,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "loss",
   "player": "Zaire Mitchell-Paden",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
@@ -46494,7 +46494,7 @@
   "start_time": "2026-11-22T18:01:00.000Z"
  },
  "zavionthomas|36359277": {
-  "actual": null,
+  "actual": 1,
   "first": {
    "american_odds": 950,
    "implied_prob": 0.0952,
@@ -46507,7 +46507,7 @@
    "implied_prob": 0.0714,
    "seen_at": "2026-12-06T01:43:15"
   },
-  "outcome": null,
+  "outcome": "win",
   "player": "Zavion Thomas",
   "start_time": "2026-12-06T18:01:00.000Z"
  },
