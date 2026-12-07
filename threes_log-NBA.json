@@ -5027,7 +5027,7 @@
    "away_odds": 125,
    "home_prob": 0.5936
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "home_odds": -185,
@@ -5050,7 +5050,7 @@
    "away_odds": -180,
    "home_prob": 0.4088
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "home_odds": 125,
@@ -5073,7 +5073,7 @@
    "away_odds": -180,
    "home_prob": 0.4088
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "home_odds": 125,
@@ -5096,7 +5096,7 @@
    "away_odds": 160,
    "home_prob": 0.6487
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "home_odds": -245,
@@ -5257,8 +5257,8 @@
    "away_odds": 400,
    "home_prob": 0.8075
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "home_odds": -375,
    "away_odds": 300,
@@ -5280,8 +5280,8 @@
    "away_odds": 110,
    "home_prob": 0.5427
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "home_odds": -118,
    "away_odds": 100,

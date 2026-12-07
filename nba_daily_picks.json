@@ -7387,9 +7387,9 @@
     "edge": 4.74,
     "pick": "home",
     "pick_label": "MIN -7.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 105,
+    "away_pts": 104,
     "published": true
    },
    {
@@ -7404,9 +7404,9 @@
     "edge": 3.05,
     "pick": "away",
     "pick_label": "SAC +14.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 115,
+    "away_pts": 102,
     "published": true
    },
    {
@@ -7421,9 +7421,9 @@
     "edge": 1.44,
     "pick": "home",
     "pick_label": "NYK -9.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 112,
+    "away_pts": 115,
     "published": false
    },
    {
@@ -7438,9 +7438,9 @@
     "edge": 1.23,
     "pick": "home",
     "pick_label": "CLE -1.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 105,
+    "away_pts": 118,
     "published": false
    },
    {
@@ -7455,9 +7455,9 @@
     "edge": 1.19,
     "pick": "away",
     "pick_label": "LAL +1.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 113,
+    "away_pts": 117,
     "published": false
    },
    {
@@ -7472,9 +7472,9 @@
     "edge": 0.67,
     "pick": "away",
     "pick_label": "MIL +3.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 136,
+    "away_pts": 109,
     "published": false
    }
   ],
@@ -7492,8 +7492,8 @@
     "implied_prob": 0.6888,
     "blended_prob": 0.7151,
     "edge": 0.1355,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Brice Sensabaugh",
@@ -7507,8 +7507,8 @@
     "implied_prob": 0.6046,
     "blended_prob": 0.6262,
     "edge": 0.1111,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 4.0
    },
    {
     "player": "Bones Hyland",
@@ -7522,8 +7522,8 @@
     "implied_prob": 0.5881,
     "blended_prob": 0.6076,
     "edge": 0.1005,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 4.0
    },
    {
     "player": "Ryan Rollins",
@@ -7537,8 +7537,8 @@
     "implied_prob": 0.5622,
     "blended_prob": 0.597,
     "edge": 0.1792,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 12.0
    },
    {
     "player": "Ajay Mitchell",
@@ -7552,8 +7552,8 @@
     "implied_prob": 0.5438,
     "blended_prob": 0.5591,
     "edge": 0.0791,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 25.0
    }
   ],
   "parlay_rule": "band",

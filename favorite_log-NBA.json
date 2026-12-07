@@ -10716,8 +10716,8 @@
    "home_odds": -520,
    "away_odds": 400
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "fav": "home",
    "fav_prob": 0.7595,
@@ -10740,8 +10740,8 @@
    "home_odds": -800,
    "away_odds": 560
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "fav": "home",
    "fav_prob": 0.88,
@@ -10960,12 +10960,12 @@
   "winner": null,
   "last": {
    "fav": "away",
-   "fav_prob": 0.7258,
-   "odds": -310,
-   "home_odds": 250,
-   "away_odds": -310
+   "fav_prob": 0.7328,
+   "odds": -320,
+   "home_odds": 260,
+   "away_odds": -320
   },
-  "last_seen": "2026-12-06T19:16:36"
+  "last_seen": "2026-12-07T02:24:43"
  },
  "OKC @ NYK|2026-12-06T21:51": {
   "label": "OKC @ NYK",
@@ -11038,5 +11038,29 @@
    "away_odds": 200
   },
   "last_seen": "2026-12-06T18:29:28"
+ },
+ "CHA @ TOR|2026-12-08T00:40": {
+  "label": "CHA @ TOR",
+  "home_name": "Toronto Raptors",
+  "away_name": "Charlotte Hornets",
+  "start_time": "2026-12-08T00:40:00.000Z",
+  "first_seen": "2026-12-07T02:24:43",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.666,
+   "odds": -225,
+   "home_odds": -225,
+   "away_odds": 188
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.666,
+   "odds": -225,
+   "home_odds": -225,
+   "away_odds": 188
+  },
+  "last_seen": "2026-12-07T02:24:43"
  }
 }
