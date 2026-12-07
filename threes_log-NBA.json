@@ -5142,8 +5142,8 @@
    "away_odds": 315,
    "home_prob": 0.7685
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "home_odds": -420,
    "away_odds": 330,
@@ -5403,5 +5403,74 @@
    "home_prob": 0.4167
   },
   "last_seen": "2026-12-06T18:29:31"
+ },
+ "ORL @ DAL|2026-12-07T02:07": {
+  "label": "ORL @ DAL",
+  "home_name": "Dallas Mavericks",
+  "away_name": "Orlando Magic",
+  "start_time": "2026-12-07T02:07:00.000Z",
+  "luck_home": -1.98,
+  "luck_away": 1.38,
+  "bet": "home",
+  "first_seen": "2026-12-06T19:16:39",
+  "first": {
+   "home_odds": -160,
+   "away_odds": 110,
+   "home_prob": 0.5638
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -160,
+   "away_odds": 110,
+   "home_prob": 0.5638
+  },
+  "last_seen": "2026-12-06T19:16:39"
+ },
+ "DEN @ ORL|2026-12-07T01:31": {
+  "label": "DEN @ ORL",
+  "home_name": "Orlando Magic",
+  "away_name": "Denver Nuggets",
+  "start_time": "2026-12-07T01:31:00.000Z",
+  "luck_home": 1.38,
+  "luck_away": -1.99,
+  "bet": "away",
+  "first_seen": "2026-12-06T19:16:39",
+  "first": {
+   "home_odds": -205,
+   "away_odds": 140,
+   "home_prob": 0.6173
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -205,
+   "away_odds": 140,
+   "home_prob": 0.6173
+  },
+  "last_seen": "2026-12-06T19:16:39"
+ },
+ "DEN @ ORL|2026-12-07T01:35": {
+  "label": "DEN @ ORL",
+  "home_name": "Orlando Magic",
+  "away_name": "Denver Nuggets",
+  "start_time": "2026-12-07T01:35:00.000Z",
+  "luck_home": 1.38,
+  "luck_away": -1.99,
+  "bet": "away",
+  "first_seen": "2026-12-06T19:16:39",
+  "first": {
+   "home_odds": -240,
+   "away_odds": 160,
+   "home_prob": 0.6473
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -240,
+   "away_odds": 160,
+   "home_prob": 0.6473
+  },
+  "last_seen": "2026-12-06T19:16:39"
  }
 }
