@@ -4866,8 +4866,8 @@
     "fair_prob": 0.7668,
     "blended_prob": 0.6362,
     "edge": -0.1306,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Jonah Coleman",
@@ -4877,8 +4877,8 @@
     "fair_prob": 0.6753,
     "blended_prob": 0.5674,
     "edge": -0.1079,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Javonte Williams",
@@ -4888,8 +4888,8 @@
     "fair_prob": 0.5294,
     "blended_prob": 0.5505,
     "edge": 0.0211,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Christian McCaffrey",
@@ -4899,8 +4899,8 @@
     "fair_prob": 0.6467,
     "blended_prob": 0.5322,
     "edge": -0.1145,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "James Cook",
@@ -4910,8 +4910,8 @@
     "fair_prob": 0.586,
     "blended_prob": 0.5295,
     "edge": -0.0565,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Chuba Hubbard",
@@ -4921,8 +4921,8 @@
     "fair_prob": 0.5294,
     "blended_prob": 0.5158,
     "edge": -0.0136,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Bhayshul Tuten",
@@ -4932,7 +4932,7 @@
     "fair_prob": 0.4247,
     "blended_prob": 0.5035,
     "edge": 0.0788,
-    "outcome": null,
+    "outcome": "dnp",
     "actual": null
    },
    {
@@ -4943,8 +4943,8 @@
     "fair_prob": 0.5214,
     "blended_prob": 0.5004,
     "edge": -0.021,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "D'Andre Swift",
@@ -4954,8 +4954,8 @@
     "fair_prob": 0.4754,
     "blended_prob": 0.4968,
     "edge": 0.0214,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Rhamondre Stevenson",
@@ -4965,8 +4965,8 @@
     "fair_prob": 0.4951,
     "blended_prob": 0.472,
     "edge": -0.0232,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    }
   ],
   "receivers_rule": "edge",
@@ -4980,8 +4980,8 @@
     "fair_prob": 0.4951,
     "blended_prob": 0.1901,
     "edge": -0.3051,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Pat Freiermuth",
@@ -4992,8 +4992,8 @@
     "fair_prob": 0.1606,
     "blended_prob": 0.3807,
     "edge": 0.2201,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Darren Waller",
@@ -5004,8 +5004,8 @@
     "fair_prob": 0.1482,
     "blended_prob": 0.3633,
     "edge": 0.2151,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Jaxon Smith-Njigba",
@@ -5016,8 +5016,8 @@
     "fair_prob": 0.6188,
     "blended_prob": 0.4142,
     "edge": -0.2045,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Matthew Golden",
@@ -5028,8 +5028,8 @@
     "fair_prob": 0.4247,
     "blended_prob": 0.2441,
     "edge": -0.1805,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    }
   ],
   "wind": [
@@ -5115,8 +5115,8 @@
      "games": 11,
      "tilt": -0.137
     },
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 2.0
    },
    {
     "player": "Saquon Barkley",
@@ -5129,8 +5129,8 @@
     "implied_prob": 0.6811,
     "team": "",
     "matchup": null,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Jared Goff",
@@ -5150,8 +5150,8 @@
      "games": 11,
      "tilt": 0.574
     },
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 10.0
    },
    {
     "player": "Caleb Williams",
@@ -5171,8 +5171,8 @@
      "games": 11,
      "tilt": -0.016
     },
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 234.0
    },
    {
     "player": "D'Andre Swift",
@@ -5192,8 +5192,8 @@
      "games": 11,
      "tilt": -0.191
     },
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 0.0
    }
   ],
   "parlay_withheld_price": {
@@ -5263,6 +5263,6 @@
    "breakeven": 0.3876,
    "frozen_at": "2026-12-04T04:19:26"
   },
-  "graded": false
+  "graded": true
  }
 }

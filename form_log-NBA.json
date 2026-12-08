@@ -401738,7 +401738,7 @@
   "start_time": "2026-12-06T03:10:00.000Z",
   "game_day": "2026-12-05",
   "logged_at": "2026-12-03T14:15:38",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "ja morant|Points|17.5|36372512": {
@@ -401958,7 +401958,7 @@
   "start_time": "2026-12-06T03:10:00.000Z",
   "game_day": "2026-12-05",
   "logged_at": "2026-12-03T14:15:38",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "ja morant|Rebounds|3.5|36372512": {
@@ -402068,7 +402068,7 @@
   "start_time": "2026-12-06T03:10:00.000Z",
   "game_day": "2026-12-05",
   "logged_at": "2026-12-03T14:15:38",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "jrue holiday|Pts+Asts|18.5|36372512": {
@@ -402090,7 +402090,7 @@
   "start_time": "2026-12-06T03:10:00.000Z",
   "game_day": "2026-12-05",
   "logged_at": "2026-12-03T14:15:38",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "zach edey|Pts+Rebs|14.5|36372512": {
@@ -402464,7 +402464,7 @@
   "start_time": "2026-12-06T03:10:00.000Z",
   "game_day": "2026-12-05",
   "logged_at": "2026-12-03T14:15:38",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "sidy cissoko|3-PT Made|1.5|36372512": {
@@ -407568,7 +407568,7 @@
   "start_time": "2026-12-06T03:10:00.000Z",
   "game_day": "2026-12-05",
   "logged_at": "2026-12-04T04:18:15",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "deaaron fox|Pts+Asts|18.5|36372524": {
@@ -408096,7 +408096,7 @@
   "start_time": "2026-12-06T03:10:00.000Z",
   "game_day": "2026-12-05",
   "logged_at": "2026-12-04T19:55:38",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "kyrie irving|Points|21.5|36372524": {
@@ -409504,7 +409504,7 @@
   "start_time": "2026-12-06T03:10:00.000Z",
   "game_day": "2026-12-05",
   "logged_at": "2026-12-05T01:57:05",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "ja morant|Points|18.5|36372512": {
@@ -421560,8 +421560,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 18.0
  },
  "grayson allen|Points|12.5|36398200": {
   "player": "Grayson Allen",
@@ -421582,8 +421582,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 13.0
  },
  "collin murray-boyles|Points|9.5|36398200": {
   "player": "Collin Murray-Boyles",
@@ -421604,8 +421604,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 6.0
  },
  "naz reid|Assists|2.5|36398200": {
   "player": "Naz Reid",
@@ -421626,8 +421626,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "immanuel quickley|Rebounds|3.5|36398200": {
   "player": "Immanuel Quickley",
@@ -421648,8 +421648,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 4.0
  },
  "scottie barnes|Rebounds|6.5|36398200": {
   "player": "Scottie Barnes",
@@ -421670,8 +421670,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 7.0
  },
  "coby white|Rebounds|3.5|36398200": {
   "player": "Coby White",
@@ -421692,8 +421692,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 2.0
  },
  "naz reid|Rebounds|7.5|36398200": {
   "player": "Naz Reid",
@@ -421714,8 +421714,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 14.0
  },
  "jakobe walter|Rebounds|3.5|36398200": {
   "player": "Ja'Kobe Walter",
@@ -421736,8 +421736,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 4.0
  },
  "brandon miller|Rebounds|4.5|36398200": {
   "player": "Brandon Miller",
@@ -421758,8 +421758,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 4.0
  },
  "immanuel quickley|Pts+Rebs|19.5|36398200": {
   "player": "Immanuel Quickley",
@@ -421780,8 +421780,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 12.0
  },
  "naz reid|Rebs+Asts|9.5|36398200": {
   "player": "Naz Reid",
@@ -421802,8 +421802,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 15.0
  },
  "brandon miller|Pts+Rebs|24.5|36398200": {
   "player": "Brandon Miller",
@@ -421824,8 +421824,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 22.0
  },
  "brandon miller|Rebs+Asts|7.5|36398200": {
   "player": "Brandon Miller",
@@ -421846,8 +421846,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 6.0
  },
  "jakobe walter|Pts+Rebs+Asts|17.5|36398200": {
   "player": "Ja'Kobe Walter",
@@ -421868,8 +421868,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 10.0
  },
  "jakobe walter|Pts+Asts|13.5|36398200": {
   "player": "Ja'Kobe Walter",
@@ -421890,8 +421890,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 6.0
  },
  "jakobe walter|Pts+Rebs|14.5|36398200": {
   "player": "Ja'Kobe Walter",
@@ -421912,8 +421912,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 9.0
  },
  "jakobe walter|3-PT Made|2.5|36398200": {
   "player": "Ja'Kobe Walter",
@@ -421934,8 +421934,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "naz reid|3-PT Made|2.5|36398200": {
   "player": "Naz Reid",
@@ -421956,8 +421956,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 3.0
  },
  "rj barrett|3-PT Made|1.5|36398200": {
   "player": "RJ Barrett",
@@ -422000,8 +422000,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 2.0
  },
  "brandon miller|3-PT Made|2.5|36398200": {
   "player": "Brandon Miller",
@@ -422022,8 +422022,8 @@
   "start_time": "2026-12-08T00:40:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 2.0
  },
  "yaxel lendeborg|Points|18.5|36398201": {
   "player": "Yaxel Lendeborg",
@@ -422044,8 +422044,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 8.0
  },
  "jeremiah fears|Points|17.5|36398201": {
   "player": "Jeremiah Fears",
@@ -422066,8 +422066,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 14.0
  },
  "saddiq bey|Points|13.5|36398201": {
   "player": "Saddiq Bey",
@@ -422088,8 +422088,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 7.0
  },
  "yves missi|Points|5.5|36398201": {
   "player": "Yves Missi",
@@ -422110,8 +422110,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 2.0
  },
  "stephen curry|Assists|4.5|36398201": {
   "player": "Stephen Curry",
@@ -422132,8 +422132,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 3.0
  },
  "yaxel lendeborg|Assists|3.5|36398201": {
   "player": "Yaxel Lendeborg",
@@ -422154,8 +422154,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 4.0
  },
  "jalen green|Assists|2.5|36398201": {
   "player": "Jalen Green",
@@ -422176,8 +422176,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "trey murphy|Assists|2.5|36398201": {
   "player": "Trey Murphy III",
@@ -422198,8 +422198,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 2.0
  },
  "draymond green|Assists|5.5|36398201": {
   "player": "Draymond Green",
@@ -422220,8 +422220,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 9.0
  },
  "derik queen|Assists|2.5|36398201": {
   "player": "Derik Queen",
@@ -422242,8 +422242,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 2.0
  },
  "charles bassey|Rebounds|8.5|36398201": {
   "player": "Charles Bassey",
@@ -422264,8 +422264,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 11.0
  },
  "brandin podziemski|Rebounds|4.5|36398201": {
   "player": "Brandin Podziemski",
@@ -422286,8 +422286,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 9.0
  },
  "saddiq bey|Rebounds|4.5|36398201": {
   "player": "Saddiq Bey",
@@ -422308,8 +422308,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 3.0
  },
  "jeremiah fears|Rebounds|4.5|36398201": {
   "player": "Jeremiah Fears",
@@ -422330,8 +422330,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 4.0
  },
  "charles bassey|Pts+Rebs|19.5|36398201": {
   "player": "Charles Bassey",
@@ -422352,8 +422352,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 25.0
  },
  "yaxel lendeborg|Pts+Rebs|26.5|36398201": {
   "player": "Yaxel Lendeborg",
@@ -422374,8 +422374,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 17.0
  },
  "saddiq bey|Pts+Rebs+Asts|19.5|36398201": {
   "player": "Saddiq Bey",
@@ -422396,8 +422396,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 14.0
  },
  "yaxel lendeborg|Pts+Asts|22.5|36398201": {
   "player": "Yaxel Lendeborg",
@@ -422418,8 +422418,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 12.0
  },
  "yaxel lendeborg|Pts+Rebs+Asts|30.5|36398201": {
   "player": "Yaxel Lendeborg",
@@ -422440,8 +422440,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 21.0
  },
  "saddiq bey|Pts+Rebs|17.5|36398201": {
   "player": "Saddiq Bey",
@@ -422462,8 +422462,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 10.0
  },
  "saddiq bey|Pts+Asts|15.5|36398201": {
   "player": "Saddiq Bey",
@@ -422484,8 +422484,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 11.0
  },
  "jeremiah fears|Rebs+Asts|10.5|36398201": {
   "player": "Jeremiah Fears",
@@ -422506,8 +422506,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 7.0
  },
  "draymond green|Pts+Rebs+Asts|16.5|36398201": {
   "player": "Draymond Green",
@@ -422528,8 +422528,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 24.0
  },
  "draymond green|Rebs+Asts|11.5|36398201": {
   "player": "Draymond Green",
@@ -422550,8 +422550,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 19.0
  },
  "draymond green|Pts+Asts|11.5|36398201": {
   "player": "Draymond Green",
@@ -422572,8 +422572,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 14.0
  },
  "draymond green|Pts+Rebs|10.5|36398201": {
   "player": "Draymond Green",
@@ -422594,8 +422594,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 15.0
  },
  "stephen curry|Rebs+Asts|7.5|36398201": {
   "player": "Stephen Curry",
@@ -422616,8 +422616,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 5.0
  },
  "brandin podziemski|Rebs+Asts|8.5|36398201": {
   "player": "Brandin Podziemski",
@@ -422638,8 +422638,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 10.0
  },
  "jeremiah fears|Pts+Asts|23.5|36398201": {
   "player": "Jeremiah Fears",
@@ -422660,8 +422660,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 17.0
  },
  "jalen green|Rebs+Asts|6.5|36398201": {
   "player": "Jalen Green",
@@ -422682,8 +422682,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 3.0
  },
  "yves missi|Pts+Rebs|12.5|36398201": {
   "player": "Yves Missi",
@@ -422704,8 +422704,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 7.0
  },
  "jeremiah fears|Pts+Rebs+Asts|27.5|36398201": {
   "player": "Jeremiah Fears",
@@ -422726,8 +422726,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 21.0
  },
  "jeremiah fears|Pts+Rebs|21.5|36398201": {
   "player": "Jeremiah Fears",
@@ -422748,8 +422748,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 18.0
  },
  "deanthony melton|3-PT Made|1.5|36398201": {
   "player": "De'Anthony Melton",
@@ -422770,8 +422770,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "yaxel lendeborg|3-PT Made|1.5|36398201": {
   "player": "Yaxel Lendeborg",
@@ -422792,8 +422792,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "jeremiah fears|3-PT Made|1.5|36398201": {
   "player": "Jeremiah Fears",
@@ -422814,8 +422814,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 2.0
  },
  "jalen green|3-PT Made|1.5|36398201": {
   "player": "Jalen Green",
@@ -422836,8 +422836,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 3.0
  },
  "bam adebayo|Points|19.5|36398202": {
   "player": "Bam Adebayo",
@@ -422858,8 +422858,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 20.0
  },
  "aaron nesmith|Points|13.5|36398202": {
   "player": "Aaron Nesmith",
@@ -422880,8 +422880,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 17.0
  },
  "pascal siakam|Points|23.5|36398202": {
   "player": "Pascal Siakam",
@@ -422902,8 +422902,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 22.0
  },
  "andrew nembhard|Points|14.5|36398202": {
   "player": "Andrew Nembhard",
@@ -422924,8 +422924,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 5.0
  },
  "ivica zubac|Points|12.5|36398202": {
   "player": "Ivica Zubac",
@@ -422946,8 +422946,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 16.0
  },
  "obi toppin|Points|9.5|36398202": {
   "player": "Obi Toppin",
@@ -422968,8 +422968,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 13.0
  },
  "giannis antetokounmpo|Assists|5.5|36398202": {
   "player": "Giannis Antetokounmpo",
@@ -423012,8 +423012,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "andrew nembhard|Assists|6.5|36398202": {
   "player": "Andrew Nembhard",
@@ -423034,8 +423034,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 6.0
  },
  "pelle larsson|Rebounds|2.5|36398202": {
   "player": "Pelle Larsson",
@@ -423056,8 +423056,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 6.0
  },
  "obi toppin|Rebounds|3.5|36398202": {
   "player": "Obi Toppin",
@@ -423078,8 +423078,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 6.0
  },
  "pascal siakam|Rebounds|6.5|36398202": {
   "player": "Pascal Siakam",
@@ -423100,8 +423100,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "davion mitchell|Rebounds|2.5|36398202": {
   "player": "Davion Mitchell",
@@ -423122,8 +423122,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 2.0
  },
  "aaron nesmith|Rebounds|4.5|36398202": {
   "player": "Aaron Nesmith",
@@ -423144,8 +423144,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 2.0
  },
  "andrew nembhard|Rebounds|2.5|36398202": {
   "player": "Andrew Nembhard",
@@ -423166,8 +423166,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 2.0
  },
  "bam adebayo|Pts+Asts|23.5|36398202": {
   "player": "Bam Adebayo",
@@ -423188,8 +423188,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 21.0
  },
  "bam adebayo|Pts+Rebs|29.5|36398202": {
   "player": "Bam Adebayo",
@@ -423210,8 +423210,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 21.0
  },
  "davion mitchell|Rebs+Asts|11.5|36398202": {
   "player": "Davion Mitchell",
@@ -423232,8 +423232,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 10.0
  },
  "pascal siakam|Rebs+Asts|10.5|36398202": {
   "player": "Pascal Siakam",
@@ -423254,8 +423254,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 5.0
  },
  "andrew nembhard|Pts+Asts|21.5|36398202": {
   "player": "Andrew Nembhard",
@@ -423276,8 +423276,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 11.0
  },
  "pascal siakam|Pts+Asts|26.5|36398202": {
   "player": "Pascal Siakam",
@@ -423298,8 +423298,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 26.0
  },
  "ivica zubac|Pts+Rebs+Asts|25.5|36398202": {
   "player": "Ivica Zubac",
@@ -423320,8 +423320,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 32.0
  },
  "ivica zubac|Pts+Asts|14.5|36398202": {
   "player": "Ivica Zubac",
@@ -423342,8 +423342,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 20.0
  },
  "andrew nembhard|Rebs+Asts|9.5|36398202": {
   "player": "Andrew Nembhard",
@@ -423364,8 +423364,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 8.0
  },
  "giannis antetokounmpo|Rebs+Asts|18.5|36398202": {
   "player": "Giannis Antetokounmpo",
@@ -423408,8 +423408,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 22.0
  },
  "pascal siakam|Pts+Rebs+Asts|33.5|36398202": {
   "player": "Pascal Siakam",
@@ -423430,8 +423430,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 27.0
  },
  "bam adebayo|Pts+Rebs+Asts|33.5|36398202": {
   "player": "Bam Adebayo",
@@ -423452,8 +423452,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 22.0
  },
  "aaron nesmith|Pts+Rebs+Asts|19.5|36398202": {
   "player": "Aaron Nesmith",
@@ -423474,8 +423474,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 23.0
  },
  "pascal siakam|Pts+Rebs|29.5|36398202": {
   "player": "Pascal Siakam",
@@ -423496,8 +423496,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 23.0
  },
  "andrew nembhard|Pts+Rebs|17.5|36398202": {
   "player": "Andrew Nembhard",
@@ -423518,8 +423518,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 7.0
  },
  "ivica zubac|Pts+Rebs|23.5|36398202": {
   "player": "Ivica Zubac",
@@ -423540,8 +423540,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 28.0
  },
  "aaron nesmith|Pts+Rebs|17.5|36398202": {
   "player": "Aaron Nesmith",
@@ -423562,8 +423562,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 19.0
  },
  "aaron nesmith|Rebs+Asts|6.5|36398202": {
   "player": "Aaron Nesmith",
@@ -423584,8 +423584,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 6.0
  },
  "giannis antetokounmpo|Pts+Asts|33.5|36398202": {
   "player": "Giannis Antetokounmpo",
@@ -423628,8 +423628,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 20.0
  },
  "andrew nembhard|Pts+Rebs+Asts|24.5|36398202": {
   "player": "Andrew Nembhard",
@@ -423650,8 +423650,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 13.0
  },
  "obi toppin|Pts+Rebs|13.5|36398202": {
   "player": "Obi Toppin",
@@ -423672,8 +423672,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 19.0
  },
  "aaron nesmith|Pts+Asts|15.5|36398202": {
   "player": "Aaron Nesmith",
@@ -423694,8 +423694,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 21.0
  },
  "pelle larsson|3-PT Made|1.5|36398202": {
   "player": "Pelle Larsson",
@@ -423716,8 +423716,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "bam adebayo|3-PT Made|1.5|36398202": {
   "player": "Bam Adebayo",
@@ -423738,8 +423738,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "klay thompson|3-PT Made|3.5|36398202": {
   "player": "Klay Thompson",
@@ -423760,8 +423760,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "aaron nesmith|3-PT Made|1.5|36398202": {
   "player": "Aaron Nesmith",
@@ -423782,8 +423782,8 @@
   "start_time": "2026-12-08T00:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 2.0
  },
  "julius randle|Points|22.5|36398203": {
   "player": "Julius Randle",
@@ -423804,8 +423804,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 24.0
  },
  "danny wolf|Points|9.5|36398203": {
   "player": "Danny Wolf",
@@ -423826,8 +423826,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 22.0
  },
  "jalen smith|Points|15.5|36398203": {
   "player": "Jalen Smith",
@@ -423848,8 +423848,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 2.0
  },
  "josh giddey|Points|12.5|36398203": {
   "player": "Josh Giddey",
@@ -423892,8 +423892,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 6.0
  },
  "dayron sharpe|Points|11.5|36398203": {
   "player": "Day'Ron Sharpe",
@@ -423914,8 +423914,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 4.0
  },
  "isaac okoro|Points|9.5|36398203": {
   "player": "Isaac Okoro",
@@ -423936,8 +423936,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "mikel brown|Points|16.5|36398203": {
   "player": "Mikel Brown Jr.",
@@ -423958,8 +423958,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 12.0
  },
  "nic claxton|Points|7.5|36398203": {
   "player": "Nic Claxton",
@@ -423980,8 +423980,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 11.0
  },
  "buddy hield|Assists|2.5|36398203": {
   "player": "Buddy Hield",
@@ -424002,8 +424002,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "mikel brown|Assists|4.5|36398203": {
   "player": "Mikel Brown Jr.",
@@ -424024,8 +424024,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 3.0
  },
  "julius randle|Assists|4.5|36398203": {
   "player": "Julius Randle",
@@ -424046,8 +424046,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 4.0
  },
  "julius randle|Rebounds|5.5|36398203": {
   "player": "Julius Randle",
@@ -424068,8 +424068,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 8.0
  },
  "egor demin|Rebounds|2.5|36398203": {
   "player": "Egor Demin",
@@ -424090,8 +424090,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 3.0
  },
  "danny wolf|Rebounds|5.5|36398203": {
   "player": "Danny Wolf",
@@ -424112,8 +424112,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 10.0
  },
  "mikel brown|Rebounds|2.5|36398203": {
   "player": "Mikel Brown Jr.",
@@ -424134,8 +424134,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 1.0
  },
  "michael porter|Rebounds|7.5|36398203": {
   "player": "Michael Porter Jr.",
@@ -424156,8 +424156,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 6.0
  },
  "dayron sharpe|Rebounds|8.5|36398203": {
   "player": "Day'Ron Sharpe",
@@ -424178,8 +424178,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 9.0
  },
  "jalen smith|Rebounds|8.5|36398203": {
   "player": "Jalen Smith",
@@ -424200,8 +424200,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 5.0
  },
  "matas buzelis|Rebounds|5.5|36398203": {
   "player": "Matas Buzelis",
@@ -424222,8 +424222,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 4.0
  },
  "nic claxton|Rebounds|4.5|36398203": {
   "player": "Nic Claxton",
@@ -424244,8 +424244,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 3.0
  },
  "julius randle|Pts+Asts|27.5|36398203": {
   "player": "Julius Randle",
@@ -424266,8 +424266,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 28.0
  },
  "matas buzelis|Rebs+Asts|7.5|36398203": {
   "player": "Matas Buzelis",
@@ -424288,8 +424288,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 7.0
  },
  "dayron sharpe|Pts+Asts|16.5|36398203": {
   "player": "Day'Ron Sharpe",
@@ -424310,8 +424310,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 9.0
  },
  "dayron sharpe|Rebs+Asts|13.5|36398203": {
   "player": "Day'Ron Sharpe",
@@ -424332,8 +424332,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 14.0
  },
  "julius randle|Pts+Rebs+Asts|33.5|36398203": {
   "player": "Julius Randle",
@@ -424354,8 +424354,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 36.0
  },
  "julius randle|Pts+Rebs|28.5|36398203": {
   "player": "Julius Randle",
@@ -424376,8 +424376,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 32.0
  },
  "julius randle|Rebs+Asts|10.5|36398203": {
   "player": "Julius Randle",
@@ -424398,8 +424398,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 12.0
  },
  "dayron sharpe|Pts+Rebs+Asts|25.5|36398203": {
   "player": "Day'Ron Sharpe",
@@ -424420,8 +424420,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 18.0
  },
  "danny wolf|Pts+Rebs|14.5|36398203": {
   "player": "Danny Wolf",
@@ -424442,8 +424442,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 32.0
  },
  "jalen smith|Pts+Rebs|24.5|36398203": {
   "player": "Jalen Smith",
@@ -424464,8 +424464,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 7.0
  },
  "jalen smith|Pts+Asts|17.5|36398203": {
   "player": "Jalen Smith",
@@ -424486,8 +424486,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 3.0
  },
  "nic claxton|Pts+Rebs|12.5|36398203": {
   "player": "Nic Claxton",
@@ -424508,8 +424508,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 14.0
  },
  "egor demin|Pts+Rebs+Asts|14.5|36398203": {
   "player": "Egor Demin",
@@ -424530,8 +424530,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 12.0
  },
  "isaac okoro|Pts+Asts|10.5|36398203": {
   "player": "Isaac Okoro",
@@ -424552,8 +424552,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 3.0
  },
  "egor demin|Pts+Rebs|11.5|36398203": {
   "player": "Egor Demin",
@@ -424574,8 +424574,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 9.0
  },
  "buddy hield|Pts+Asts|17.5|36398203": {
   "player": "Buddy Hield",
@@ -424596,8 +424596,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 11.0
  },
  "jalen smith|Rebs+Asts|10.5|36398203": {
   "player": "Jalen Smith",
@@ -424618,8 +424618,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 6.0
  },
  "mikel brown|Pts+Rebs+Asts|23.5|36398203": {
   "player": "Mikel Brown Jr.",
@@ -424640,8 +424640,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 16.0
  },
  "mikel brown|Rebs+Asts|7.5|36398203": {
   "player": "Mikel Brown Jr.",
@@ -424662,8 +424662,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 4.0
  },
  "mikel brown|Pts+Rebs|18.5|36398203": {
   "player": "Mikel Brown Jr.",
@@ -424684,8 +424684,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 13.0
  },
  "josh giddey|Pts+Asts|22.5|36398203": {
   "player": "Josh Giddey",
@@ -424750,8 +424750,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 7.0
  },
  "isaac okoro|Pts+Rebs|11.5|36398203": {
   "player": "Isaac Okoro",
@@ -424772,8 +424772,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 5.0
  },
  "mikel brown|Pts+Asts|20.5|36398203": {
   "player": "Mikel Brown Jr.",
@@ -424794,8 +424794,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 15.0
  },
  "josh giddey|Pts+Rebs+Asts|28.5|36398203": {
   "player": "Josh Giddey",
@@ -424838,8 +424838,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 6.0
  },
  "jalen smith|3-PT Made|2.5|36398203": {
   "player": "Jalen Smith",
@@ -424860,8 +424860,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "matas buzelis|3-PT Made|2.5|36398203": {
   "player": "Matas Buzelis",
@@ -424882,8 +424882,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 2.0
  },
  "egor demin|3-PT Made|1.5|36398203": {
   "player": "Egor Demin",
@@ -424904,8 +424904,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "isaac okoro|3-PT Made|1.5|36398203": {
   "player": "Isaac Okoro",
@@ -424926,8 +424926,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 0.0
  },
  "mikel brown|3-PT Made|2.5|36398203": {
   "player": "Mikel Brown Jr.",
@@ -424948,8 +424948,8 @@
   "start_time": "2026-12-08T01:10:00.000Z",
   "game_day": "2026-12-07",
   "logged_at": "2026-12-07T02:24:29",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 2.0
  },
  "josh giddey|3-PT Made|1.5|36398203": {
   "player": "Josh Giddey",
@@ -425124,6 +425124,424 @@
   "start_time": "2026-12-09T02:40:00.000Z",
   "game_day": "2026-12-08",
   "logged_at": "2026-12-07T02:24:29",
+  "outcome": null,
+  "actual": null
+ },
+ "corey kispert|Points|8.5|36406536": {
+  "player": "Corey Kispert",
+  "stat": "Points",
+  "line": 8.5,
+  "side": "under",
+  "american_odds": -125,
+  "fair_prob": 0.5442,
+  "med5": 7.0,
+  "last5": [
+   4.0,
+   12.0,
+   3.0,
+   16.0,
+   7.0
+  ],
+  "game": "BOS @ ATL",
+  "start_time": "2026-12-09T00:10:00.000Z",
+  "game_day": "2026-12-08",
+  "logged_at": "2026-12-08T00:29:01",
+  "outcome": null,
+  "actual": null
+ },
+ "jayson tatum|Points|25.5|36406536": {
+  "player": "Jayson Tatum",
+  "stat": "Points",
+  "line": 25.5,
+  "side": "under",
+  "american_odds": -106,
+  "fair_prob": 0.5058,
+  "med5": 22.0,
+  "last5": [
+   20.0,
+   23.0,
+   22.0,
+   17.0,
+   27.0
+  ],
+  "game": "BOS @ ATL",
+  "start_time": "2026-12-09T00:10:00.000Z",
+  "game_day": "2026-12-08",
+  "logged_at": "2026-12-08T00:29:01",
+  "outcome": null,
+  "actual": null
+ },
+ "dyson daniels|Assists|5.5|36406536": {
+  "player": "Dyson Daniels",
+  "stat": "Assists",
+  "line": 5.5,
+  "side": "under",
+  "american_odds": 118,
+  "fair_prob": 0.4533,
+  "med5": 5.0,
+  "last5": [
+   5.0,
+   6.0,
+   5.0,
+   6.0,
+   3.0
+  ],
+  "game": "BOS @ ATL",
+  "start_time": "2026-12-09T00:10:00.000Z",
+  "game_day": "2026-12-08",
+  "logged_at": "2026-12-08T00:29:01",
+  "outcome": null,
+  "actual": null
+ },
+ "sam hauser|Rebounds|2.5|36406536": {
+  "player": "Sam Hauser",
+  "stat": "Rebounds",
+  "line": 2.5,
+  "side": "under",
+  "american_odds": -122,
+  "fair_prob": 0.5392,
+  "med5": 2.0,
+  "last5": [
+   2.0,
+   5.0,
+   3.0,
+   1.0,
+   2.0
+  ],
+  "game": "BOS @ ATL",
+  "start_time": "2026-12-09T00:10:00.000Z",
+  "game_day": "2026-12-08",
+  "logged_at": "2026-12-08T00:29:01",
+  "outcome": null,
+  "actual": null
+ },
+ "aaron wiggins|Pts+Rebs+Asts|20.5|36406536": {
+  "player": "Aaron Wiggins",
+  "stat": "Pts+Rebs+Asts",
+  "line": 20.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 20.0,
+  "last5": [
+   13.0,
+   20.0,
+   15.0,
+   21.0,
+   28.0
+  ],
+  "game": "BOS @ ATL",
+  "start_time": "2026-12-09T00:10:00.000Z",
+  "game_day": "2026-12-08",
+  "logged_at": "2026-12-08T00:29:01",
+  "outcome": null,
+  "actual": null
+ },
+ "kingston flemings|Pts+Asts|12.5|36406536": {
+  "player": "Kingston Flemings",
+  "stat": "Pts+Asts",
+  "line": 12.5,
+  "side": "under",
+  "american_odds": -125,
+  "fair_prob": 0.5442,
+  "med5": 11.0,
+  "last5": [
+   4.0,
+   11.0,
+   5.0,
+   15.0,
+   13.0
+  ],
+  "game": "BOS @ ATL",
+  "start_time": "2026-12-09T00:10:00.000Z",
+  "game_day": "2026-12-08",
+  "logged_at": "2026-12-08T00:29:01",
+  "outcome": null,
+  "actual": null
+ },
+ "jayson tatum|Pts+Rebs+Asts|41.5|36406536": {
+  "player": "Jayson Tatum",
+  "stat": "Pts+Rebs+Asts",
+  "line": 41.5,
+  "side": "under",
+  "american_odds": -106,
+  "fair_prob": 0.5058,
+  "med5": 37.0,
+  "last5": [
+   34.0,
+   37.0,
+   39.0,
+   35.0,
+   39.0
+  ],
+  "game": "BOS @ ATL",
+  "start_time": "2026-12-09T00:10:00.000Z",
+  "game_day": "2026-12-08",
+  "logged_at": "2026-12-08T00:29:01",
+  "outcome": null,
+  "actual": null
+ },
+ "kingston flemings|Pts+Rebs|11.5|36406536": {
+  "player": "Kingston Flemings",
+  "stat": "Pts+Rebs",
+  "line": 11.5,
+  "side": "under",
+  "american_odds": -130,
+  "fair_prob": 0.5532,
+  "med5": 6.0,
+  "last5": [
+   5.0,
+   6.0,
+   6.0,
+   16.0,
+   10.0
+  ],
+  "game": "BOS @ ATL",
+  "start_time": "2026-12-09T00:10:00.000Z",
+  "game_day": "2026-12-08",
+  "logged_at": "2026-12-08T00:29:01",
+  "outcome": null,
+  "actual": null
+ },
+ "aaron wiggins|Pts+Rebs|18.5|36406536": {
+  "player": "Aaron Wiggins",
+  "stat": "Pts+Rebs",
+  "line": 18.5,
+  "side": "under",
+  "american_odds": -128,
+  "fair_prob": 0.5491,
+  "med5": 16.0,
+  "last5": [
+   11.0,
+   16.0,
+   14.0,
+   20.0,
+   25.0
+  ],
+  "game": "BOS @ ATL",
+  "start_time": "2026-12-09T00:10:00.000Z",
+  "game_day": "2026-12-08",
+  "logged_at": "2026-12-08T00:29:01",
+  "outcome": null,
+  "actual": null
+ },
+ "sam hauser|Rebs+Asts|3.5|36406536": {
+  "player": "Sam Hauser",
+  "stat": "Rebs+Asts",
+  "line": 3.5,
+  "side": "under",
+  "american_odds": -112,
+  "fair_prob": 0.5189,
+  "med5": 2.0,
+  "last5": [
+   2.0,
+   6.0,
+   5.0,
+   2.0,
+   2.0
+  ],
+  "game": "BOS @ ATL",
+  "start_time": "2026-12-09T00:10:00.000Z",
+  "game_day": "2026-12-08",
+  "logged_at": "2026-12-08T00:29:01",
+  "outcome": null,
+  "actual": null
+ },
+ "corey kispert|3-PT Made|1.5|36406536": {
+  "player": "Corey Kispert",
+  "stat": "3-PT Made",
+  "line": 1.5,
+  "side": "under",
+  "american_odds": -102,
+  "fair_prob": 0.4968,
+  "med5": 1.0,
+  "last5": [
+   0.0,
+   2.0,
+   1.0,
+   4.0,
+   1.0
+  ],
+  "game": "BOS @ ATL",
+  "start_time": "2026-12-09T00:10:00.000Z",
+  "game_day": "2026-12-08",
+  "logged_at": "2026-12-08T00:29:01",
+  "outcome": null,
+  "actual": null
+ },
+ "julian champagnie|Points|8.5|36406627": {
+  "player": "Julian Champagnie",
+  "stat": "Points",
+  "line": 8.5,
+  "side": "under",
+  "american_odds": -102,
+  "fair_prob": 0.4968,
+  "med5": 7.0,
+  "last5": [
+   7.0,
+   14.0,
+   27.0,
+   0.0,
+   6.0
+  ],
+  "game": "SAS @ MEM",
+  "start_time": "2026-12-09T02:40:00.000Z",
+  "game_day": "2026-12-08",
+  "logged_at": "2026-12-08T00:29:01",
+  "outcome": null,
+  "actual": null
+ },
+ "jaylen wells|Points|10.5|36406627": {
+  "player": "Jaylen Wells",
+  "stat": "Points",
+  "line": 10.5,
+  "side": "under",
+  "american_odds": -138,
+  "fair_prob": 0.5669,
+  "med5": 10.0,
+  "last5": [
+   10.0,
+   13.0,
+   5.0,
+   10.0,
+   9.0
+  ],
+  "game": "SAS @ MEM",
+  "start_time": "2026-12-09T02:40:00.000Z",
+  "game_day": "2026-12-08",
+  "logged_at": "2026-12-08T00:29:01",
+  "outcome": null,
+  "actual": null
+ },
+ "ty jerome|Pts+Asts|22.5|36406627": {
+  "player": "Ty Jerome",
+  "stat": "Pts+Asts",
+  "line": 22.5,
+  "side": "under",
+  "american_odds": -112,
+  "fair_prob": 0.5189,
+  "med5": 18.0,
+  "last5": [
+   21.0,
+   15.0,
+   16.0,
+   21.0,
+   18.0
+  ],
+  "game": "SAS @ MEM",
+  "start_time": "2026-12-09T02:40:00.000Z",
+  "game_day": "2026-12-08",
+  "logged_at": "2026-12-08T00:29:01",
+  "outcome": null,
+  "actual": null
+ },
+ "ty jerome|Pts+Rebs+Asts|25.5|36406627": {
+  "player": "Ty Jerome",
+  "stat": "Pts+Rebs+Asts",
+  "line": 25.5,
+  "side": "under",
+  "american_odds": -110,
+  "fair_prob": 0.5149,
+  "med5": 21.0,
+  "last5": [
+   22.0,
+   18.0,
+   20.0,
+   25.0,
+   21.0
+  ],
+  "game": "SAS @ MEM",
+  "start_time": "2026-12-09T02:40:00.000Z",
+  "game_day": "2026-12-08",
+  "logged_at": "2026-12-08T00:29:01",
+  "outcome": null,
+  "actual": null
+ },
+ "julian champagnie|Pts+Rebs+Asts|14.5|36406627": {
+  "player": "Julian Champagnie",
+  "stat": "Pts+Rebs+Asts",
+  "line": 14.5,
+  "side": "under",
+  "american_odds": -104,
+  "fair_prob": 0.5009,
+  "med5": 14.0,
+  "last5": [
+   14.0,
+   24.0,
+   36.0,
+   7.0,
+   10.0
+  ],
+  "game": "SAS @ MEM",
+  "start_time": "2026-12-09T02:40:00.000Z",
+  "game_day": "2026-12-08",
+  "logged_at": "2026-12-08T00:29:01",
+  "outcome": null,
+  "actual": null
+ },
+ "zach edey|Pts+Rebs|14.5|36406627": {
+  "player": "Zach Edey",
+  "stat": "Pts+Rebs",
+  "line": 14.5,
+  "side": "under",
+  "american_odds": -102,
+  "fair_prob": 0.4968,
+  "med5": 13.0,
+  "last5": [
+   19.0,
+   11.0,
+   11.0,
+   13.0,
+   16.0
+  ],
+  "game": "SAS @ MEM",
+  "start_time": "2026-12-09T02:40:00.000Z",
+  "game_day": "2026-12-08",
+  "logged_at": "2026-12-08T00:29:01",
+  "outcome": null,
+  "actual": null
+ },
+ "jaylen wells|Pts+Rebs|13.5|36406627": {
+  "player": "Jaylen Wells",
+  "stat": "Pts+Rebs",
+  "line": 13.5,
+  "side": "under",
+  "american_odds": -122,
+  "fair_prob": 0.5392,
+  "med5": 13.0,
+  "last5": [
+   13.0,
+   17.0,
+   9.0,
+   13.0,
+   15.0
+  ],
+  "game": "SAS @ MEM",
+  "start_time": "2026-12-09T02:40:00.000Z",
+  "game_day": "2026-12-08",
+  "logged_at": "2026-12-08T00:29:01",
+  "outcome": null,
+  "actual": null
+ },
+ "devin vassell|Pts+Rebs|15.5|36406627": {
+  "player": "Devin Vassell",
+  "stat": "Pts+Rebs",
+  "line": 15.5,
+  "side": "under",
+  "american_odds": -132,
+  "fair_prob": 0.5573,
+  "med5": 10.0,
+  "last5": [
+   10.0,
+   10.0,
+   21.0,
+   20.0,
+   9.0
+  ],
+  "game": "SAS @ MEM",
+  "start_time": "2026-12-09T02:40:00.000Z",
+  "game_day": "2026-12-08",
+  "logged_at": "2026-12-08T00:29:01",
   "outcome": null,
   "actual": null
  }
