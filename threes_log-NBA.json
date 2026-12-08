@@ -5472,5 +5472,28 @@
    "home_prob": 0.6473
   },
   "last_seen": "2026-12-06T19:16:39"
+ },
+ "DEN @ ORL|2026-12-08T11:15": {
+  "label": "DEN @ ORL",
+  "home_name": "Orlando Magic",
+  "away_name": "Denver Nuggets",
+  "start_time": "2026-12-08T11:15:00.000Z",
+  "luck_home": 1.81,
+  "luck_away": -2.01,
+  "bet": "away",
+  "first_seen": "2026-12-08T05:00:13",
+  "first": {
+   "home_odds": 165,
+   "away_odds": -250,
+   "home_prob": 0.3457
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": 165,
+   "away_odds": -250,
+   "home_prob": 0.3457
+  },
+  "last_seen": "2026-12-08T05:00:13"
  }
 }
