@@ -72178,7 +72178,7 @@
   "start_time": "2026-12-06T21:26:00.000Z",
   "game_day": "2026-12-06",
   "logged_at": "2026-12-02T09:41:01",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "jalen coker|Receiving Yards|47.5|36359286": {
@@ -72266,7 +72266,7 @@
   "start_time": "2026-12-06T21:26:00.000Z",
   "game_day": "2026-12-06",
   "logged_at": "2026-12-02T09:41:01",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "aaron jones|Receptions|1.5|36359286": {
@@ -74928,7 +74928,7 @@
   "start_time": "2026-12-06T21:26:00.000Z",
   "game_day": "2026-12-06",
   "logged_at": "2026-12-03T14:15:28",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "keon coleman|Receiving Yards|19.5|36359287": {
@@ -74950,7 +74950,7 @@
   "start_time": "2026-12-06T21:26:00.000Z",
   "game_day": "2026-12-06",
   "logged_at": "2026-12-03T14:15:28",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "dawson knox|Receiving Yards|10.5|36359287": {
@@ -76776,7 +76776,7 @@
   "start_time": "2026-12-06T18:01:00.000Z",
   "game_day": "2026-12-06",
   "logged_at": "2026-12-04T19:55:31",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "xavier restrepo|Receiving Yards|10.5|36359278": {
@@ -76842,7 +76842,7 @@
   "start_time": "2026-12-06T18:01:00.000Z",
   "game_day": "2026-12-06",
   "logged_at": "2026-12-04T19:55:31",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "daniel bellinger|Receiving Yards|7.5|36359278": {
@@ -77172,7 +77172,7 @@
   "start_time": "2026-12-06T21:06:00.000Z",
   "game_day": "2026-12-06",
   "logged_at": "2026-12-04T19:55:31",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "elijah moore|Receiving Yards|9.5|36359281": {
@@ -77194,7 +77194,7 @@
   "start_time": "2026-12-06T21:06:00.000Z",
   "game_day": "2026-12-06",
   "logged_at": "2026-12-04T19:55:31",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "elijah moore|Receptions|1.5|36359281": {
@@ -77216,7 +77216,7 @@
   "start_time": "2026-12-06T21:06:00.000Z",
   "game_day": "2026-12-06",
   "logged_at": "2026-12-04T19:55:31",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "simi fehoko|Receiving Yards|30.5|36359281": {
@@ -77304,7 +77304,7 @@
   "start_time": "2026-12-06T21:06:00.000Z",
   "game_day": "2026-12-06",
   "logged_at": "2026-12-04T19:55:31",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "evan hull|Rushing Yards|4.5|36359281": {
@@ -78492,7 +78492,7 @@
   "start_time": "2026-12-06T21:06:00.000Z",
   "game_day": "2026-12-06",
   "logged_at": "2026-12-05T16:57:26",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "simi fehoko|Receiving Yards|29.5|36359281": {
@@ -80890,6 +80890,490 @@
   "start_time": "2026-12-15T01:16:00.000Z",
   "game_day": "2026-12-14",
   "logged_at": "2026-12-08T22:11:36",
+  "outcome": null,
+  "actual": null
+ },
+ "jared goff|Passing Yards|283.5|36387055": {
+  "player": "Jared Goff",
+  "stat": "Passing Yards",
+  "line": 283.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 279.0,
+  "last5": [
+   170.0,
+   303.0,
+   279.0,
+   313.0,
+   258.0
+  ],
+  "game": "TEN @ DET",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "calvin ridley|Receiving Yards|16.5|36387055": {
+  "player": "Calvin Ridley",
+  "stat": "Receiving Yards",
+  "line": 16.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 10.0,
+  "last5": [
+   33.0,
+   0.0,
+   10.0,
+   68.0,
+   9.0
+  ],
+  "game": "TEN @ DET",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "calvin ridley|Receptions|1.5|36387055": {
+  "player": "Calvin Ridley",
+  "stat": "Receptions",
+  "line": 1.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 1.0,
+  "last5": [
+   2.0,
+   0.0,
+   1.0,
+   5.0,
+   1.0
+  ],
+  "game": "TEN @ DET",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "xavier restrepo|Receptions|3.5|36387055": {
+  "player": "Xavier Restrepo",
+  "stat": "Receptions",
+  "line": 3.5,
+  "side": "under",
+  "american_odds": 104,
+  "fair_prob": 0.4831,
+  "med5": 1.0,
+  "last5": [
+   0.0,
+   3.0,
+   1.0,
+   1.0,
+   7.0
+  ],
+  "game": "TEN @ DET",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "elic ayomanor|Receiving Yards|33.5|36387055": {
+  "player": "Elic Ayomanor",
+  "stat": "Receiving Yards",
+  "line": 33.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 28.0,
+  "last5": [
+   34.0,
+   79.0,
+   27.0,
+   28.0,
+   24.0
+  ],
+  "game": "TEN @ DET",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "daniel bellinger|Receiving Yards|9.5|36387055": {
+  "player": "Daniel Bellinger",
+  "stat": "Receiving Yards",
+  "line": 9.5,
+  "side": "under",
+  "american_odds": -102,
+  "fair_prob": 0.4985,
+  "med5": 6.0,
+  "last5": [
+   36.0,
+   6.0,
+   5.0,
+   -1.0,
+   23.0
+  ],
+  "game": "TEN @ DET",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "xavier restrepo|Receiving Yards|34.5|36387055": {
+  "player": "Xavier Restrepo",
+  "stat": "Receiving Yards",
+  "line": 34.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 7.0,
+  "last5": [
+   0.0,
+   31.0,
+   5.0,
+   7.0,
+   49.0
+  ],
+  "game": "TEN @ DET",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "jordan addison|Receptions|3.5|36387059": {
+  "player": "Jordan Addison",
+  "stat": "Receptions",
+  "line": 3.5,
+  "side": "under",
+  "american_odds": -200,
+  "fair_prob": 0.6481,
+  "med5": 3.0,
+  "last5": [
+   4.0,
+   2.0,
+   3.0,
+   2.0,
+   4.0
+  ],
+  "game": "MIN @ NE",
+  "start_time": "2026-12-11T01:16:00.000Z",
+  "game_day": "2026-12-10",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "geno smith|Passing Yards|199.5|36387063": {
+  "player": "Geno Smith",
+  "stat": "Passing Yards",
+  "line": 199.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 176.0,
+  "last5": [
+   290.0,
+   165.0,
+   148.0,
+   176.0,
+   243.0
+  ],
+  "game": "DEN @ NYJ",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "geno smith|Passing TDs|1.5|36387063": {
+  "player": "Geno Smith",
+  "stat": "Passing TDs",
+  "line": 1.5,
+  "side": "under",
+  "american_odds": -210,
+  "fair_prob": 0.6574,
+  "med5": 1.0,
+  "last5": [
+   2.0,
+   0.0,
+   0.0,
+   3.0,
+   1.0
+  ],
+  "game": "DEN @ NYJ",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "evan engram|Receiving Yards|19.5|36387063": {
+  "player": "Evan Engram",
+  "stat": "Receiving Yards",
+  "line": 19.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 0.0,
+  "last5": [
+   0.0,
+   33.0,
+   74.0,
+   0.0,
+   0.0
+  ],
+  "game": "DEN @ NYJ",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "jaylen waddle|Receptions|3.5|36387063": {
+  "player": "Jaylen Waddle",
+  "stat": "Receptions",
+  "line": 3.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 3.0,
+  "last5": [
+   3.0,
+   1.0,
+   3.0,
+   5.0,
+   5.0
+  ],
+  "game": "DEN @ NYJ",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "rj harvey|Receptions|3.5|36387063": {
+  "player": "RJ Harvey",
+  "stat": "Receptions",
+  "line": 3.5,
+  "side": "under",
+  "american_odds": -154,
+  "fair_prob": 0.592,
+  "med5": 3.0,
+  "last5": [
+   10.0,
+   0.0,
+   3.0,
+   2.0,
+   5.0
+  ],
+  "game": "DEN @ NYJ",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "evan engram|Receptions|2.5|36387063": {
+  "player": "Evan Engram",
+  "stat": "Receptions",
+  "line": 2.5,
+  "side": "under",
+  "american_odds": -174,
+  "fair_prob": 0.6186,
+  "med5": 0.0,
+  "last5": [
+   0.0,
+   4.0,
+   6.0,
+   0.0,
+   0.0
+  ],
+  "game": "DEN @ NYJ",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "bo nix|Rushing Yards|7.5|36387063": {
+  "player": "Bo Nix",
+  "stat": "Rushing Yards",
+  "line": 7.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 4.0,
+  "last5": [
+   4.0,
+   2.0,
+   5.0,
+   7.0,
+   1.0
+  ],
+  "game": "DEN @ NYJ",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "breece hall|Rushing Yards|48.5|36387063": {
+  "player": "Breece Hall",
+  "stat": "Rushing Yards",
+  "line": 48.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 41.0,
+  "last5": [
+   32.0,
+   61.0,
+   41.0,
+   86.0,
+   23.0
+  ],
+  "game": "DEN @ NYJ",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "jonah coleman|Rushing Yards|72.5|36387063": {
+  "player": "Jonah Coleman",
+  "stat": "Rushing Yards",
+  "line": 72.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 57.0,
+  "last5": [
+   41.0,
+   57.0,
+   111.0,
+   26.0,
+   90.0
+  ],
+  "game": "DEN @ NYJ",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "mike gesicki|Receiving Yards|21.5|36387065": {
+  "player": "Mike Gesicki",
+  "stat": "Receiving Yards",
+  "line": 21.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 11.0,
+  "last5": [
+   11.0,
+   9.0,
+   77.0,
+   11.0,
+   12.0
+  ],
+  "game": "KC @ CIN",
+  "start_time": "2026-12-13T18:01:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "josh allen|Passing TDs|1.5|36418537": {
+  "player": "Josh Allen",
+  "stat": "Passing TDs",
+  "line": 1.5,
+  "side": "under",
+  "american_odds": -180,
+  "fair_prob": 0.6257,
+  "med5": 1.0,
+  "last5": [
+   1.0,
+   1.0,
+   1.0,
+   0.0,
+   2.0
+  ],
+  "game": "BUF @ GB",
+  "start_time": "2026-12-14T01:21:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "josh allen|Passing Yards|217.5|36418537": {
+  "player": "Josh Allen",
+  "stat": "Passing Yards",
+  "line": 217.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 217.0,
+  "last5": [
+   234.0,
+   196.0,
+   304.0,
+   81.0,
+   217.0
+  ],
+  "game": "BUF @ GB",
+  "start_time": "2026-12-14T01:21:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "josh jacobs|Rushing Yards|57.5|36418537": {
+  "player": "Josh Jacobs",
+  "stat": "Rushing Yards",
+  "line": 57.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 36.0,
+  "last5": [
+   3.0,
+   36.0,
+   39.0,
+   5.0,
+   69.0
+  ],
+  "game": "BUF @ GB",
+  "start_time": "2026-12-14T01:21:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
+  "outcome": null,
+  "actual": null
+ },
+ "josh allen|Rushing Yards|30.5|36418537": {
+  "player": "Josh Allen",
+  "stat": "Rushing Yards",
+  "line": 30.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 15.0,
+  "last5": [
+   15.0,
+   5.0,
+   0.0,
+   43.0,
+   70.0
+  ],
+  "game": "BUF @ GB",
+  "start_time": "2026-12-14T01:21:00.000Z",
+  "game_day": "2026-12-13",
+  "logged_at": "2026-12-09T05:35:06",
   "outcome": null,
   "actual": null
  }
