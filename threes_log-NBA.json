@@ -5303,7 +5303,7 @@
    "away_odds": -330,
    "home_prob": 0.2959
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "home_odds": 210,
@@ -5326,7 +5326,7 @@
    "away_odds": 280,
    "home_prob": 0.7587
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "home_odds": -480,
@@ -5349,7 +5349,7 @@
    "away_odds": -120,
    "home_prob": 0.5
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "home_odds": -120,
@@ -5495,5 +5495,74 @@
    "home_prob": 0.3457
   },
   "last_seen": "2026-12-08T05:00:13"
+ },
+ "CHA @ ORL|2026-12-09T04:15": {
+  "label": "CHA @ ORL",
+  "home_name": "Orlando Magic",
+  "away_name": "Charlotte Hornets",
+  "start_time": "2026-12-09T04:15:00.000Z",
+  "luck_home": 1.81,
+  "luck_away": -1.49,
+  "bet": "away",
+  "first_seen": "2026-12-08T22:11:56",
+  "first": {
+   "home_odds": -170,
+   "away_odds": 120,
+   "home_prob": 0.5807
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -170,
+   "away_odds": 120,
+   "home_prob": 0.5807
+  },
+  "last_seen": "2026-12-08T22:11:56"
+ },
+ "DEN @ ORL|2026-12-09T04:47": {
+  "label": "DEN @ ORL",
+  "home_name": "Orlando Magic",
+  "away_name": "Denver Nuggets",
+  "start_time": "2026-12-09T04:47:00.000Z",
+  "luck_home": 1.81,
+  "luck_away": -2.01,
+  "bet": "away",
+  "first_seen": "2026-12-08T22:11:56",
+  "first": {
+   "home_odds": -135,
+   "away_odds": -105,
+   "home_prob": 0.5287
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -135,
+   "away_odds": -105,
+   "home_prob": 0.5287
+  },
+  "last_seen": "2026-12-08T22:11:56"
+ },
+ "DEN @ ORL|2026-12-09T04:31": {
+  "label": "DEN @ ORL",
+  "home_name": "Orlando Magic",
+  "away_name": "Denver Nuggets",
+  "start_time": "2026-12-09T04:31:00.000Z",
+  "luck_home": 1.81,
+  "luck_away": -2.01,
+  "bet": "away",
+  "first_seen": "2026-12-08T22:11:56",
+  "first": {
+   "home_odds": 110,
+   "away_odds": -160,
+   "home_prob": 0.4362
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": 110,
+   "away_odds": -160,
+   "home_prob": 0.4362
+  },
+  "last_seen": "2026-12-08T22:11:56"
  }
 }

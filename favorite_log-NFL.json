@@ -1888,12 +1888,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.8017,
-   "odds": -500,
-   "home_odds": -500,
-   "away_odds": 385
+   "fav_prob": 0.7764,
+   "odds": -420,
+   "home_odds": -420,
+   "away_odds": 330
   },
-  "last_seen": "2026-12-08T05:00:10"
+  "last_seen": "2026-12-08T22:11:54"
  },
  "CHI @ MIA|2026-12-13T18:01": {
   "label": "CHI @ MIA",
@@ -1912,12 +1912,12 @@
   "winner": null,
   "last": {
    "fav": "away",
-   "fav_prob": 0.9259,
-   "odds": -2500,
-   "home_odds": 1200,
-   "away_odds": -2500
+   "fav_prob": 0.9313,
+   "odds": -3000,
+   "home_odds": 1300,
+   "away_odds": -3000
   },
-  "last_seen": "2026-12-08T05:00:10"
+  "last_seen": "2026-12-08T22:11:54"
  },
  "MIN @ NE|2026-12-11T01:16": {
   "label": "MIN @ NE",
@@ -1936,12 +1936,12 @@
   "winner": null,
   "last": {
    "fav": "away",
-   "fav_prob": 0.6778,
+   "fav_prob": 0.6748,
    "odds": -240,
-   "home_odds": 198,
+   "home_odds": 194,
    "away_odds": -240
   },
-  "last_seen": "2026-12-08T05:00:10"
+  "last_seen": "2026-12-08T22:11:54"
  },
  "NO @ CAR|2026-12-13T18:01": {
   "label": "NO @ CAR",
@@ -1965,7 +1965,7 @@
    "home_odds": -250,
    "away_odds": 205
   },
-  "last_seen": "2026-12-08T05:00:10"
+  "last_seen": "2026-12-08T22:11:54"
  },
  "NYG @ SEA|2026-12-13T21:26": {
   "label": "NYG @ SEA",
@@ -1984,12 +1984,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.7369,
-   "odds": -330,
-   "home_odds": -330,
-   "away_odds": 265
+   "fav_prob": 0.7567,
+   "odds": -370,
+   "home_odds": -370,
+   "away_odds": 295
   },
-  "last_seen": "2026-12-08T05:00:10"
+  "last_seen": "2026-12-08T22:11:54"
  },
  "PIT @ JAX|2026-12-15T01:16": {
   "label": "PIT @ JAX",
@@ -2008,12 +2008,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.7136,
-   "odds": -290,
-   "home_odds": -290,
-   "away_odds": 235
+   "fav_prob": 0.7213,
+   "odds": -300,
+   "home_odds": -300,
+   "away_odds": 245
   },
-  "last_seen": "2026-12-08T05:00:10"
+  "last_seen": "2026-12-08T22:11:54"
  },
  "LA @ SF|2026-12-13T21:26": {
   "label": "LA @ SF",
@@ -2037,7 +2037,7 @@
    "home_odds": -270,
    "away_odds": 220
   },
-  "last_seen": "2026-12-08T05:00:10"
+  "last_seen": "2026-12-08T22:11:54"
  },
  "IND @ PHI|2026-12-13T18:01": {
   "label": "IND @ PHI",
@@ -2056,12 +2056,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.6027,
-   "odds": -168,
-   "home_odds": -168,
-   "away_odds": 142
+   "fav_prob": 0.5707,
+   "odds": -146,
+   "home_odds": -146,
+   "away_odds": 124
   },
-  "last_seen": "2026-12-08T05:00:10"
+  "last_seen": "2026-12-08T22:11:54"
  },
  "ATL @ CLE|2026-12-13T18:01": {
   "label": "ATL @ CLE",
@@ -2080,11 +2080,203 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.669,
-   "odds": -230,
-   "home_odds": -230,
-   "away_odds": 190
+   "fav_prob": 0.6464,
+   "odds": -205,
+   "home_odds": -205,
+   "away_odds": 172
   },
-  "last_seen": "2026-12-08T05:00:10"
+  "last_seen": "2026-12-08T22:11:54"
+ },
+ "SF @ LAC|2026-12-18T01:16": {
+  "label": "SF @ LAC",
+  "home_name": "Los Angeles Chargers",
+  "away_name": "San Francisco 49ers",
+  "start_time": "2026-12-18T01:16:00.000Z",
+  "first_seen": "2026-12-08T22:11:54",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.8842,
+   "odds": -1150,
+   "home_odds": 730,
+   "away_odds": -1150
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.8842,
+   "odds": -1150,
+   "home_odds": 730,
+   "away_odds": -1150
+  },
+  "last_seen": "2026-12-08T22:11:54"
+ },
+ "SEA @ PHI|2026-12-19T22:01": {
+  "label": "SEA @ PHI",
+  "home_name": "Philadelphia Eagles",
+  "away_name": "Seattle Seahawks",
+  "start_time": "2026-12-19T22:01:00.000Z",
+  "first_seen": "2026-12-08T22:11:54",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.7812,
+   "odds": -430,
+   "home_odds": 340,
+   "away_odds": -430
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.7812,
+   "odds": -430,
+   "home_odds": 340,
+   "away_odds": -430
+  },
+  "last_seen": "2026-12-08T22:11:54"
+ },
+ "DEN @ LV|2026-12-20T21:26": {
+  "label": "DEN @ LV",
+  "home_name": "Las Vegas Raiders",
+  "away_name": "Denver Broncos",
+  "start_time": "2026-12-20T21:26:00.000Z",
+  "first_seen": "2026-12-08T22:11:54",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.6778,
+   "odds": -240,
+   "home_odds": 198,
+   "away_odds": -240
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.6778,
+   "odds": -240,
+   "home_odds": 198,
+   "away_odds": -240
+  },
+  "last_seen": "2026-12-08T22:11:54"
+ },
+ "NO @ TB|2026-12-20T18:01": {
+  "label": "NO @ TB",
+  "home_name": "Tampa Bay Buccaneers",
+  "away_name": "New Orleans Saints",
+  "start_time": "2026-12-20T18:01:00.000Z",
+  "first_seen": "2026-12-08T22:11:54",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.6854,
+   "odds": -250,
+   "home_odds": -250,
+   "away_odds": 205
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.6854,
+   "odds": -250,
+   "home_odds": -250,
+   "away_odds": 205
+  },
+  "last_seen": "2026-12-08T22:11:54"
+ },
+ "ATL @ WAS|2026-12-20T18:01": {
+  "label": "ATL @ WAS",
+  "home_name": "Washington Commanders",
+  "away_name": "Atlanta Falcons",
+  "start_time": "2026-12-20T18:01:00.000Z",
+  "first_seen": "2026-12-08T22:11:54",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.6735,
+   "odds": -235,
+   "home_odds": -235,
+   "away_odds": 194
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.6735,
+   "odds": -235,
+   "home_odds": -235,
+   "away_odds": 194
+  },
+  "last_seen": "2026-12-08T22:11:54"
+ },
+ "MIA @ GB|2026-12-20T18:01": {
+  "label": "MIA @ GB",
+  "home_name": "Green Bay Packers",
+  "away_name": "Miami Dolphins",
+  "start_time": "2026-12-20T18:01:00.000Z",
+  "first_seen": "2026-12-08T22:11:54",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.8842,
+   "odds": -1150,
+   "home_odds": -1150,
+   "away_odds": 730
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.8842,
+   "odds": -1150,
+   "home_odds": -1150,
+   "away_odds": 730
+  },
+  "last_seen": "2026-12-08T22:11:54"
+ },
+ "DAL @ LA|2026-12-20T21:26": {
+  "label": "DAL @ LA",
+  "home_name": "Los Angeles Rams",
+  "away_name": "Dallas Cowboys",
+  "start_time": "2026-12-20T21:26:00.000Z",
+  "first_seen": "2026-12-08T22:11:54",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.7175,
+   "odds": -295,
+   "home_odds": -295,
+   "away_odds": 240
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.7175,
+   "odds": -295,
+   "home_odds": -295,
+   "away_odds": 240
+  },
+  "last_seen": "2026-12-08T22:11:54"
+ },
+ "NE @ KC|2026-12-22T01:16": {
+  "label": "NE @ KC",
+  "home_name": "Kansas City Chiefs",
+  "away_name": "New England Patriots",
+  "start_time": "2026-12-22T01:16:00.000Z",
+  "first_seen": "2026-12-08T22:11:54",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.8119,
+   "odds": -550,
+   "home_odds": -550,
+   "away_odds": 410
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.8119,
+   "odds": -550,
+   "home_odds": -550,
+   "away_odds": 410
+  },
+  "last_seen": "2026-12-08T22:11:54"
  }
 }
