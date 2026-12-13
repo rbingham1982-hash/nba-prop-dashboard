@@ -5602,8 +5602,8 @@
    "away_odds": 124,
    "home_prob": 0.5707
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "home_odds": -134,
    "away_odds": 114,
@@ -5625,8 +5625,8 @@
    "away_odds": 295,
    "home_prob": 0.7567
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "home_odds": -330,
    "away_odds": 265,
@@ -5648,13 +5648,36 @@
    "away_odds": -200,
    "home_prob": 0.3589
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "home_odds": 184,
    "away_odds": -220,
    "home_prob": 0.3387
   },
   "last_seen": "2026-12-12T08:54:07"
+ },
+ "DET @ IND|2026-12-13T22:10": {
+  "label": "DET @ IND",
+  "home_name": "Indiana Pacers",
+  "away_name": "Detroit Pistons",
+  "start_time": "2026-12-13T22:10:00.000Z",
+  "luck_home": 2.03,
+  "luck_away": -1.12,
+  "bet": "away",
+  "first_seen": "2026-12-13T00:46:40",
+  "first": {
+   "home_odds": -120,
+   "away_odds": 102,
+   "home_prob": 0.5242
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -120,
+   "away_odds": 102,
+   "home_prob": 0.5242
+  },
+  "last_seen": "2026-12-13T00:46:40"
  }
 }

@@ -11364,8 +11364,8 @@
    "home_odds": -370,
    "away_odds": 295
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "fav": "home",
    "fav_prob": 0.7369,
@@ -11412,8 +11412,8 @@
    "home_odds": 184,
    "away_odds": -220
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "fav": "away",
    "fav_prob": 0.6613,
@@ -11422,5 +11422,101 @@
    "away_odds": -220
   },
   "last_seen": "2026-12-12T08:54:04"
+ },
+ "CLE @ MEM|2026-12-13T07:03": {
+  "label": "CLE @ MEM",
+  "home_name": "MEM Grizzlies",
+  "away_name": "CLE Cavaliers",
+  "start_time": "2026-12-13T07:03:00.000Z",
+  "first_seen": "2026-12-13T00:46:37",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.6794,
+   "odds": -290,
+   "home_odds": 185,
+   "away_odds": -290
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.6794,
+   "odds": -290,
+   "home_odds": 185,
+   "away_odds": -290
+  },
+  "last_seen": "2026-12-13T00:46:37"
+ },
+ "BOS @ BKN|2026-12-13T20:10": {
+  "label": "BOS @ BKN",
+  "home_name": "Brooklyn Nets",
+  "away_name": "Boston Celtics",
+  "start_time": "2026-12-13T20:10:00.000Z",
+  "first_seen": "2026-12-13T00:46:37",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.7369,
+   "odds": -330,
+   "home_odds": 265,
+   "away_odds": -330
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.7369,
+   "odds": -330,
+   "home_odds": 265,
+   "away_odds": -330
+  },
+  "last_seen": "2026-12-13T00:46:37"
+ },
+ "HOU @ CHI|2026-12-13T23:10": {
+  "label": "HOU @ CHI",
+  "home_name": "Chicago Bulls",
+  "away_name": "Houston Rockets",
+  "start_time": "2026-12-13T23:10:00.000Z",
+  "first_seen": "2026-12-13T00:46:37",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.7864,
+   "odds": -450,
+   "home_odds": 350,
+   "away_odds": -450
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.7864,
+   "odds": -450,
+   "home_odds": 350,
+   "away_odds": -450
+  },
+  "last_seen": "2026-12-13T00:46:37"
+ },
+ "LAC @ SAS|2026-12-14T00:10": {
+  "label": "LAC @ SAS",
+  "home_name": "San Antonio Spurs",
+  "away_name": "Los Angeles Clippers",
+  "start_time": "2026-12-14T00:10:00.000Z",
+  "first_seen": "2026-12-13T00:46:37",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.6735,
+   "odds": -235,
+   "home_odds": -235,
+   "away_odds": 194
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.6735,
+   "odds": -235,
+   "home_odds": -235,
+   "away_odds": 194
+  },
+  "last_seen": "2026-12-13T00:46:37"
  }
 }
