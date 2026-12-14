@@ -11565,7 +11565,7 @@
    "home_odds": -320,
    "away_odds": 260
   },
-  "last_seen": "2026-12-13T22:55:05"
+  "last_seen": "2026-12-13T23:42:30"
  },
  "MIA @ CHI|2026-12-15T01:10": {
   "label": "MIA @ CHI",
@@ -11584,12 +11584,12 @@
   "winner": null,
   "last": {
    "fav": "away",
-   "fav_prob": 0.7175,
-   "odds": -295,
-   "home_odds": 240,
-   "away_odds": -295
+   "fav_prob": 0.7136,
+   "odds": -290,
+   "home_odds": 235,
+   "away_odds": -290
   },
-  "last_seen": "2026-12-13T22:55:05"
+  "last_seen": "2026-12-13T23:42:30"
  },
  "NOP @ LAL|2026-12-15T03:10": {
   "label": "NOP @ LAL",
@@ -11613,7 +11613,7 @@
    "home_odds": -270,
    "away_odds": 220
   },
-  "last_seen": "2026-12-13T22:55:05"
+  "last_seen": "2026-12-13T23:42:30"
  },
  "MIL @ DAL|2026-12-15T01:10": {
   "label": "MIL @ DAL",
@@ -11637,7 +11637,7 @@
    "home_odds": -290,
    "away_odds": 235
   },
-  "last_seen": "2026-12-13T22:55:05"
+  "last_seen": "2026-12-13T23:42:30"
  },
  "WAS @ BOS|2026-12-15T00:40": {
   "label": "WAS @ BOS",
@@ -11661,7 +11661,7 @@
    "home_odds": -480,
    "away_odds": 370
   },
-  "last_seen": "2026-12-13T22:55:05"
+  "last_seen": "2026-12-13T23:42:30"
  },
  "CHA @ ORL|2026-12-14T05:51": {
   "label": "CHA @ ORL",
@@ -11680,12 +11680,12 @@
   "winner": null,
   "last": {
    "fav": "away",
-   "fav_prob": 0.7262,
-   "odds": -380,
-   "home_odds": 235,
-   "away_odds": -380
+   "fav_prob": 0.6794,
+   "odds": -290,
+   "home_odds": 185,
+   "away_odds": -290
   },
-  "last_seen": "2026-12-13T22:55:05"
+  "last_seen": "2026-12-13T23:42:30"
  },
  "CHA @ DAL|2026-12-14T05:07": {
   "label": "CHA @ DAL",
@@ -11710,5 +11710,53 @@
    "away_odds": -265
   },
   "last_seen": "2026-12-13T22:55:05"
+ },
+ "DAL @ ORL|2026-12-14T06:11": {
+  "label": "DAL @ ORL",
+  "home_name": "ORL Magic",
+  "away_name": "DAL Mavericks",
+  "start_time": "2026-12-14T06:11:00.000Z",
+  "first_seen": "2026-12-13T23:42:30",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.6991,
+   "odds": -320,
+   "home_odds": -320,
+   "away_odds": 205
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.6991,
+   "odds": -320,
+   "home_odds": -320,
+   "away_odds": 205
+  },
+  "last_seen": "2026-12-13T23:42:30"
+ },
+ "PHX @ MEM|2026-12-14T06:27": {
+  "label": "PHX @ MEM",
+  "home_name": "MEM Grizzlies",
+  "away_name": "PHX Suns",
+  "start_time": "2026-12-14T06:27:00.000Z",
+  "first_seen": "2026-12-13T23:42:30",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.6991,
+   "odds": -320,
+   "home_odds": 205,
+   "away_odds": -320
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.6991,
+   "odds": -320,
+   "home_odds": 205,
+   "away_odds": -320
+  },
+  "last_seen": "2026-12-13T23:42:30"
  }
 }

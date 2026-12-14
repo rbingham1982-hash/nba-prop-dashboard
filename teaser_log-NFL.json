@@ -935,10 +935,13 @@
   "start_time": "2026-12-14T01:21:00.000Z",
   "first_seen": "2026-12-02T09:41:39",
   "first_line": 3.0,
-  "outcome": null,
+  "outcome": "graded",
   "last_line": 2.5,
   "last_odds": -108,
-  "last_seen": "2026-12-13T07:34:21"
+  "last_seen": "2026-12-13T07:34:21",
+  "margin": -3.0,
+  "last_result": "win",
+  "first_result": "win"
  },
  "Tampa Bay Buccaneers @ Baltimore Ravens|2026-12-13T18:01": {
   "dog": "Tampa Bay Buccaneers",
@@ -1047,7 +1050,7 @@
   "outcome": null,
   "last_line": 3.0,
   "last_odds": -108,
-  "last_seen": "2026-12-13T22:55:06"
+  "last_seen": "2026-12-13T23:42:30"
  },
  "Jacksonville Jaguars @ Houston Texans|2026-12-20T18:01": {
   "dog": "Houston Texans",
@@ -1060,7 +1063,7 @@
   "outcome": null,
   "last_line": 2.5,
   "last_odds": -115,
-  "last_seen": "2026-12-13T22:55:06"
+  "last_seen": "2026-12-13T23:42:30"
  },
  "Cincinnati Bengals @ Carolina Panthers|2026-12-20T18:01": {
   "dog": "Carolina Panthers",
@@ -1073,7 +1076,7 @@
   "outcome": null,
   "last_line": 3.5,
   "last_odds": -115,
-  "last_seen": "2026-12-13T22:55:06"
+  "last_seen": "2026-12-13T23:42:30"
  },
  "Indianapolis Colts @ Tennessee Titans|2026-12-20T18:01": {
   "dog": "Indianapolis Colts",
@@ -1086,7 +1089,7 @@
   "outcome": null,
   "last_line": 1.5,
   "last_odds": -115,
-  "last_seen": "2026-12-13T22:55:06"
+  "last_seen": "2026-12-13T23:42:30"
  },
  "Chicago Bears @ Buffalo Bills|2026-12-20T01:21": {
   "dog": "Chicago Bears",
@@ -1112,7 +1115,7 @@
   "outcome": null,
   "last_line": 2.5,
   "last_odds": -106,
-  "last_seen": "2026-12-13T22:55:06"
+  "last_seen": "2026-12-13T23:42:30"
  },
  "New York Jets @ Arizona Cardinals|2026-12-20T21:06": {
   "dog": "Arizona Cardinals",
@@ -1125,7 +1128,7 @@
   "outcome": null,
   "last_line": 3.5,
   "last_odds": -116,
-  "last_seen": "2026-12-13T22:55:06"
+  "last_seen": "2026-12-13T23:42:30"
  },
  "Detroit Lions @ Minnesota Vikings|2026-12-21T01:21": {
   "dog": "Detroit Lions",
@@ -1138,7 +1141,7 @@
   "outcome": null,
   "last_line": 3.5,
   "last_odds": -115,
-  "last_seen": "2026-12-13T22:55:06"
+  "last_seen": "2026-12-13T23:42:30"
  },
  "Denver Broncos @ Las Vegas Raiders|2026-12-20T21:26": {
   "dog": "Las Vegas Raiders",
@@ -1151,6 +1154,6 @@
   "outcome": null,
   "last_line": 5.5,
   "last_odds": -116,
-  "last_seen": "2026-12-13T22:55:06"
+  "last_seen": "2026-12-13T23:42:30"
  }
 }
