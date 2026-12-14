@@ -5279,8 +5279,8 @@
     "edge": 9.05,
     "pick": "home",
     "pick_label": "MIA +15.5",
-    "outcome": null,
-    "result": null
+    "outcome": "win",
+    "result": -6.0
    },
    {
     "game": "LA @ SF",
@@ -5291,8 +5291,8 @@
     "edge": -4.36,
     "pick": "away",
     "pick_label": "LA +5.5",
-    "outcome": null,
-    "result": null
+    "outcome": "loss",
+    "result": 15.0
    },
    {
     "game": "TEN @ DET",
@@ -5303,8 +5303,8 @@
     "edge": 3.34,
     "pick": "home",
     "pick_label": "DET -9.5",
-    "outcome": null,
-    "result": null
+    "outcome": "loss",
+    "result": 7.0
    },
    {
     "game": "NO @ CAR",
@@ -5315,8 +5315,8 @@
     "edge": -2.81,
     "pick": "away",
     "pick_label": "NO +5.5",
-    "outcome": null,
-    "result": null
+    "outcome": "loss",
+    "result": 17.0
    },
    {
     "game": "LAC @ LV",
@@ -5327,8 +5327,8 @@
     "edge": -2.47,
     "pick": "away",
     "pick_label": "LAC +3.0",
-    "outcome": null,
-    "result": null
+    "outcome": "win",
+    "result": -23.0
    }
   ],
   "parlay": [],
@@ -5516,9 +5516,9 @@
     "wind_mph": 20.7,
     "expected_adj": -8.05,
     "gameday": "2026-12-13",
-    "outcome": null,
-    "actual_total": null,
-    "residual": null
+    "outcome": "over",
+    "actual_total": 52.0,
+    "residual": 11.5
    },
    {
     "game": "BUF @ GB",
@@ -5528,9 +5528,9 @@
     "wind_mph": 15.9,
     "expected_adj": -6.19,
     "gameday": "2026-12-13",
-    "outcome": null,
-    "actual_total": null,
-    "residual": null
+    "outcome": "over",
+    "actual_total": 77.0,
+    "residual": 26.5
    },
    {
     "game": "ATL @ CLE",
@@ -5540,9 +5540,9 @@
     "wind_mph": 12.9,
     "expected_adj": -5.02,
     "gameday": "2026-12-13",
-    "outcome": null,
-    "actual_total": null,
-    "residual": null
+    "outcome": "over",
+    "actual_total": 40.0,
+    "residual": 4.5
    },
    {
     "game": "IND @ PHI",
@@ -5552,9 +5552,9 @@
     "wind_mph": 10.0,
     "expected_adj": -3.89,
     "gameday": "2026-12-13",
-    "outcome": null,
-    "actual_total": null,
-    "residual": null
+    "outcome": "under",
+    "actual_total": 27.0,
+    "residual": -15.5
    }
   ],
   "parlay_gate": true,
@@ -5725,6 +5725,7 @@
    "fair_prob": 0.3452,
    "breakeven": 0.3783,
    "frozen_at": "2026-12-11T03:49:12"
-  }
+  },
+  "graded": false
  }
 }
