@@ -7565,5 +7565,133 @@
    "fair_prob": 0.07488,
    "breakeven_prob": 0.08154
   }
+ },
+ "2026-12-15": {
+  "date": "2026-12-15",
+  "generated": "2026-12-15T13:39:16",
+  "ats": [
+   {
+    "event": "401910116",
+    "game": "DEN @ POR",
+    "home": "POR",
+    "away": "DEN",
+    "start_time": "2026-12-16T04:00Z",
+    "home_spread": 2.5,
+    "book": "DraftKings",
+    "pred_margin": 4.58,
+    "edge": 7.08,
+    "pick": "home",
+    "pick_label": "POR +2.5",
+    "outcome": null,
+    "home_pts": null,
+    "away_pts": null,
+    "published": false
+   },
+   {
+    "event": "401910115",
+    "game": "SAS @ CLE",
+    "home": "CLE",
+    "away": "SAS",
+    "start_time": "2026-12-16T01:00Z",
+    "home_spread": 5.5,
+    "book": "DraftKings",
+    "pred_margin": -8.94,
+    "edge": 3.44,
+    "pick": "away",
+    "pick_label": "SAS -5.5",
+    "outcome": null,
+    "home_pts": null,
+    "away_pts": null,
+    "published": true
+   }
+  ],
+  "ats_rule": "published when the model and the line differ by 2-6 points",
+  "parlay": [],
+  "parlay_rule": "market",
+  "parlay_withheld": [
+   {
+    "player": "Aaron Gordon",
+    "stat_type": "3-PT Made",
+    "line": 1.5,
+    "side": "under",
+    "american_odds": -270,
+    "game": "DEN @ POR",
+    "start_time": "2026-12-16T04:10:00.000Z",
+    "model_prob": 0.8886,
+    "implied_prob": 0.7071,
+    "blended_prob": 0.7071,
+    "edge": 0.1815,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Devin Vassell",
+    "stat_type": "Assists",
+    "line": 3.5,
+    "side": "under",
+    "american_odds": -198,
+    "game": "SAS @ CLE",
+    "start_time": "2026-12-16T01:11:00.000Z",
+    "model_prob": 0.6714,
+    "implied_prob": 0.6454,
+    "blended_prob": 0.6454,
+    "edge": 0.026,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Ja Morant",
+    "stat_type": "Rebounds",
+    "line": 3.5,
+    "side": "under",
+    "american_odds": -166,
+    "game": "DEN @ POR",
+    "start_time": "2026-12-16T04:10:00.000Z",
+    "model_prob": 0.7614,
+    "implied_prob": 0.608,
+    "blended_prob": 0.608,
+    "edge": 0.1534,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Sidy Cissoko",
+    "stat_type": "Points",
+    "line": 8.5,
+    "side": "under",
+    "american_odds": -136,
+    "game": "DEN @ POR",
+    "start_time": "2026-12-16T04:10:00.000Z",
+    "model_prob": 0.5643,
+    "implied_prob": 0.5629,
+    "blended_prob": 0.5629,
+    "edge": 0.0014,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Sam Merrill",
+    "stat_type": "Pts+Rebs+Asts",
+    "line": 12.5,
+    "side": "under",
+    "american_odds": -130,
+    "game": "SAS @ CLE",
+    "start_time": "2026-12-16T01:11:00.000Z",
+    "model_prob": 0.5414,
+    "implied_prob": 0.5532,
+    "blended_prob": 0.5532,
+    "edge": -0.0118,
+    "outcome": null,
+    "actual": null
+   }
+  ],
+  "parlay_withheld_price": {
+   "decimal": 10.147,
+   "american": 915,
+   "model_prob": 0.13878,
+   "blended_prob": 0.0864,
+   "fair_prob": 0.0864,
+   "breakeven_prob": 0.09856
+  }
  }
 }
