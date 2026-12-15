@@ -5341,7 +5341,7 @@
     "fair_prob": 0.8119,
     "blended_prob": 0.6303,
     "edge": -0.1816,
-    "outcome": null,
+    "outcome": "dnp",
     "actual": null
    },
    {
@@ -5352,8 +5352,8 @@
     "fair_prob": 0.5214,
     "blended_prob": 0.563,
     "edge": 0.0416,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Derrick Henry",
@@ -5363,8 +5363,8 @@
     "fair_prob": 0.586,
     "blended_prob": 0.5377,
     "edge": -0.0483,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Christian McCaffrey",
@@ -5374,8 +5374,8 @@
     "fair_prob": 0.6063,
     "blended_prob": 0.5345,
     "edge": -0.0718,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Jonathan Taylor",
@@ -5385,8 +5385,8 @@
     "fair_prob": 0.5294,
     "blended_prob": 0.5312,
     "edge": 0.0018,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "James Cook",
@@ -5396,8 +5396,8 @@
     "fair_prob": 0.5554,
     "blended_prob": 0.5251,
     "edge": -0.0303,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 2.0
    },
    {
     "player": "Chuba Hubbard",
@@ -5407,8 +5407,8 @@
     "fair_prob": 0.6126,
     "blended_prob": 0.5075,
     "edge": -0.1052,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 3.0
    },
    {
     "player": "Bhayshul Tuten",
@@ -5418,8 +5418,8 @@
     "fair_prob": 0.4071,
     "blended_prob": 0.5005,
     "edge": 0.0934,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Josh Jacobs",
@@ -5429,8 +5429,8 @@
     "fair_prob": 0.5383,
     "blended_prob": 0.4975,
     "edge": -0.0408,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Kenneth Walker III",
@@ -5440,8 +5440,8 @@
     "fair_prob": 0.6126,
     "blended_prob": 0.4907,
     "edge": -0.1219,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    }
   ],
   "receivers_rule": "edge",
@@ -5455,8 +5455,8 @@
     "fair_prob": 0.1606,
     "blended_prob": 0.394,
     "edge": 0.2334,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Matthew Golden",
@@ -5467,8 +5467,8 @@
     "fair_prob": 0.454,
     "blended_prob": 0.2586,
     "edge": -0.1954,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 2.0
    },
    {
     "player": "Jakobi Meyers",
@@ -5479,8 +5479,8 @@
     "fair_prob": 0.3703,
     "blended_prob": 0.1901,
     "edge": -0.1802,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Tory Horton",
@@ -5491,8 +5491,8 @@
     "fair_prob": 0.0739,
     "blended_prob": 0.2511,
     "edge": 0.1772,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Amon-Ra St. Brown",
@@ -5503,8 +5503,8 @@
     "fair_prob": 0.5214,
     "blended_prob": 0.3779,
     "edge": -0.1435,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    }
   ],
   "wind": [
@@ -5578,8 +5578,8 @@
      "games": 12,
      "tilt": -0.223
     },
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Kyle Monangai",
@@ -5592,8 +5592,8 @@
     "implied_prob": 0.7003,
     "team": "",
     "matchup": null,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Jared Goff",
@@ -5613,8 +5613,8 @@
      "games": 12,
      "tilt": 0.086
     },
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 4.0
    },
    {
     "player": "Fernando Mendoza",
@@ -5634,8 +5634,8 @@
      "games": 12,
      "tilt": -0.034
     },
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 211.0
    },
    {
     "player": "Tre Harris",
@@ -5655,7 +5655,7 @@
      "games": 12,
      "tilt": -0.094
     },
-    "outcome": null,
+    "outcome": "dnp",
     "actual": null
    }
   ],
@@ -5726,6 +5726,6 @@
    "breakeven": 0.3783,
    "frozen_at": "2026-12-11T03:49:12"
   },
-  "graded": false
+  "graded": true
  }
 }
