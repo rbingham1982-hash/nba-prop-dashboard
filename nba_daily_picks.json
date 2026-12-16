@@ -7582,9 +7582,9 @@
     "edge": 7.08,
     "pick": "home",
     "pick_label": "POR +2.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 111,
+    "away_pts": 120,
     "published": false
    },
    {
@@ -7599,9 +7599,9 @@
     "edge": 3.44,
     "pick": "away",
     "pick_label": "SAS -5.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 113,
+    "away_pts": 117,
     "published": true
    }
   ],
@@ -7621,8 +7621,8 @@
     "implied_prob": 0.7071,
     "blended_prob": 0.7071,
     "edge": 0.1815,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 0.0
    },
    {
     "player": "Devin Vassell",
@@ -7636,8 +7636,8 @@
     "implied_prob": 0.6454,
     "blended_prob": 0.6454,
     "edge": 0.026,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 0.0
    },
    {
     "player": "Ja Morant",
@@ -7651,8 +7651,8 @@
     "implied_prob": 0.608,
     "blended_prob": 0.608,
     "edge": 0.1534,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 7.0
    },
    {
     "player": "Sidy Cissoko",
@@ -7666,8 +7666,8 @@
     "implied_prob": 0.5629,
     "blended_prob": 0.5629,
     "edge": 0.0014,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 9.0
    },
    {
     "player": "Sam Merrill",
@@ -7681,8 +7681,8 @@
     "implied_prob": 0.5532,
     "blended_prob": 0.5532,
     "edge": -0.0118,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 16.0
    }
   ],
   "parlay_withheld_price": {
