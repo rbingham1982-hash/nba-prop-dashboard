@@ -5763,8 +5763,8 @@
    "away_odds": 132,
    "home_prob": 0.5857
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "home_odds": -158,
    "away_odds": 134,
@@ -5809,8 +5809,8 @@
    "away_odds": 640,
    "home_prob": 0.87
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "home_odds": -1200,
    "away_odds": 750,
@@ -5832,8 +5832,8 @@
    "away_odds": -148,
    "home_prob": 0.4258
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "home_odds": 126,
    "away_odds": -148,
@@ -5863,5 +5863,28 @@
    "home_prob": 0.4955
   },
   "last_seen": "2026-12-16T19:01:45"
+ },
+ "POR @ IND|2026-12-18T00:10": {
+  "label": "POR @ IND",
+  "home_name": "Indiana Pacers",
+  "away_name": "Portland Trail Blazers",
+  "start_time": "2026-12-18T00:10:00.000Z",
+  "luck_home": 4.45,
+  "luck_away": -0.52,
+  "bet": "away",
+  "first_seen": "2026-12-17T00:00:40",
+  "first": {
+   "home_odds": 100,
+   "away_odds": -118,
+   "home_prob": 0.4802
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": 100,
+   "away_odds": -118,
+   "home_prob": 0.4802
+  },
+  "last_seen": "2026-12-17T00:00:40"
  }
 }

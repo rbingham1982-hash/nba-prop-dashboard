@@ -11676,7 +11676,7 @@
    "home_odds": 235,
    "away_odds": -380
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "away",
@@ -11700,7 +11700,7 @@
    "home_odds": 175,
    "away_odds": -265
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "away",
@@ -11988,8 +11988,8 @@
    "home_odds": 205,
    "away_odds": -250
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "fav": "away",
    "fav_prob": 0.6901,
@@ -12012,8 +12012,8 @@
    "home_odds": -750,
    "away_odds": 530
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "fav": "home",
    "fav_prob": 0.8499,
@@ -12036,8 +12036,8 @@
    "home_odds": -950,
    "away_odds": 640
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "fav": "home",
    "fav_prob": 0.887,
@@ -12060,8 +12060,8 @@
    "home_odds": -590,
    "away_odds": 430
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "fav": "home",
    "fav_prob": 0.8192,
@@ -12214,5 +12214,77 @@
    "away_odds": -400
   },
   "last_seen": "2026-12-16T05:48:26"
+ },
+ "DAL @ PHI|2026-12-18T00:10": {
+  "label": "DAL @ PHI",
+  "home_name": "Philadelphia 76ers",
+  "away_name": "Dallas Mavericks",
+  "start_time": "2026-12-18T00:10:00.000Z",
+  "first_seen": "2026-12-17T00:00:37",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.7213,
+   "odds": -300,
+   "home_odds": -300,
+   "away_odds": 245
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.7213,
+   "odds": -300,
+   "home_odds": -300,
+   "away_odds": 245
+  },
+  "last_seen": "2026-12-17T00:00:37"
+ },
+ "DEN @ DAL|2026-12-17T06:11": {
+  "label": "DEN @ DAL",
+  "home_name": "DAL Mavericks",
+  "away_name": "DEN Nuggets",
+  "start_time": "2026-12-17T06:11:00.000Z",
+  "first_seen": "2026-12-17T00:00:37",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.694,
+   "odds": -310,
+   "home_odds": 200,
+   "away_odds": -310
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.694,
+   "odds": -310,
+   "home_odds": 200,
+   "away_odds": -310
+  },
+  "last_seen": "2026-12-17T00:00:37"
+ },
+ "CHA @ DEN|2026-12-17T06:19": {
+  "label": "CHA @ DEN",
+  "home_name": "DEN Nuggets",
+  "away_name": "CHA Hornets",
+  "start_time": "2026-12-17T06:19:00.000Z",
+  "first_seen": "2026-12-17T00:00:37",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.6794,
+   "odds": -290,
+   "home_odds": -290,
+   "away_odds": 185
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.6794,
+   "odds": -290,
+   "home_odds": -290,
+   "away_odds": 185
+  },
+  "last_seen": "2026-12-17T00:00:37"
  }
 }
