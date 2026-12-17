@@ -5812,11 +5812,11 @@
   "outcome": null,
   "winner": null,
   "last": {
-   "home_odds": -950,
-   "away_odds": 640,
-   "home_prob": 0.87
+   "home_odds": -1200,
+   "away_odds": 750,
+   "home_prob": 0.887
   },
-  "last_seen": "2026-12-16T05:48:28"
+  "last_seen": "2026-12-16T19:01:45"
  },
  "DAL @ BKN|2026-12-17T00:40": {
   "label": "DAL @ BKN",
@@ -5840,5 +5840,28 @@
    "home_prob": 0.4258
   },
   "last_seen": "2026-12-16T05:48:28"
+ },
+ "LAL @ MIN|2026-12-17T02:41": {
+  "label": "LAL @ MIN",
+  "home_name": "Minnesota Timberwolves",
+  "away_name": "Los Angeles Lakers",
+  "start_time": "2026-12-17T02:41:00.000Z",
+  "luck_home": 1.85,
+  "luck_away": -1.15,
+  "bet": "away",
+  "first_seen": "2026-12-16T19:01:45",
+  "first": {
+   "home_odds": -106,
+   "away_odds": -110,
+   "home_prob": 0.4955
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -106,
+   "away_odds": -110,
+   "home_prob": 0.4955
+  },
+  "last_seen": "2026-12-16T19:01:45"
  }
 }
