@@ -5786,8 +5786,8 @@
    "away_odds": 118,
    "home_prob": 0.5583
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "home_odds": -138,
    "away_odds": 118,
@@ -5855,8 +5855,8 @@
    "away_odds": -110,
    "home_prob": 0.4955
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "home_odds": -106,
    "away_odds": -110,
@@ -5881,10 +5881,33 @@
   "outcome": null,
   "winner": null,
   "last": {
-   "home_odds": 100,
-   "away_odds": -118,
-   "home_prob": 0.4802
+   "home_odds": 112,
+   "away_odds": -132,
+   "home_prob": 0.4533
   },
-  "last_seen": "2026-12-17T00:00:40"
+  "last_seen": "2026-12-17T16:55:28"
+ },
+ "HOU @ MEM|2026-12-19T01:10": {
+  "label": "HOU @ MEM",
+  "home_name": "Memphis Grizzlies",
+  "away_name": "Houston Rockets",
+  "start_time": "2026-12-19T01:10:00.000Z",
+  "luck_home": 0.84,
+  "luck_away": -2.31,
+  "bet": "away",
+  "first_seen": "2026-12-17T16:55:28",
+  "first": {
+   "home_odds": 144,
+   "away_odds": -172,
+   "home_prob": 0.3932
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": 144,
+   "away_odds": -172,
+   "home_prob": 0.3932
+  },
+  "last_seen": "2026-12-17T16:55:28"
  }
 }

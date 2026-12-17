@@ -11724,7 +11724,7 @@
    "home_odds": -320,
    "away_odds": 205
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "home",
@@ -11748,7 +11748,7 @@
    "home_odds": 205,
    "away_odds": -320
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "away",
@@ -11772,7 +11772,7 @@
    "home_odds": 180,
    "away_odds": -280
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "away",
@@ -11796,7 +11796,7 @@
    "home_odds": -300,
    "away_odds": 195
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "home",
@@ -11820,7 +11820,7 @@
    "home_odds": 190,
    "away_odds": -290
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "away",
@@ -11844,7 +11844,7 @@
    "home_odds": 185,
    "away_odds": -290
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "away",
@@ -11868,7 +11868,7 @@
    "home_odds": -250,
    "away_odds": 165
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "home",
@@ -12232,12 +12232,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.7213,
-   "odds": -300,
-   "home_odds": -300,
-   "away_odds": 245
+   "fav_prob": 0.7328,
+   "odds": -320,
+   "home_odds": -320,
+   "away_odds": 260
   },
-  "last_seen": "2026-12-17T00:00:37"
+  "last_seen": "2026-12-17T16:55:25"
  },
  "DEN @ DAL|2026-12-17T06:11": {
   "label": "DEN @ DAL",
@@ -12286,5 +12286,53 @@
    "away_odds": 185
   },
   "last_seen": "2026-12-17T00:00:37"
+ },
+ "NYK @ WAS|2026-12-19T00:10": {
+  "label": "NYK @ WAS",
+  "home_name": "Washington Wizards",
+  "away_name": "New York Knicks",
+  "start_time": "2026-12-19T00:10:00.000Z",
+  "first_seen": "2026-12-17T16:55:25",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.7086,
+   "odds": -280,
+   "home_odds": 230,
+   "away_odds": -280
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.7086,
+   "odds": -280,
+   "home_odds": 230,
+   "away_odds": -280
+  },
+  "last_seen": "2026-12-17T16:55:25"
+ },
+ "BOS @ NYK|2026-12-17T23:43": {
+  "label": "BOS @ NYK",
+  "home_name": "NY Knicks",
+  "away_name": "BOS Celtics",
+  "start_time": "2026-12-17T23:43:00.000Z",
+  "first_seen": "2026-12-17T16:55:25",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.6598,
+   "odds": -255,
+   "home_odds": -255,
+   "away_odds": 170
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.6598,
+   "odds": -255,
+   "home_odds": -255,
+   "away_odds": 170
+  },
+  "last_seen": "2026-12-17T16:55:25"
  }
 }
