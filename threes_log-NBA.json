@@ -5878,8 +5878,8 @@
    "away_odds": -118,
    "home_prob": 0.4802
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "home_odds": 112,
    "away_odds": -132,
@@ -5904,11 +5904,11 @@
   "outcome": null,
   "winner": null,
   "last": {
-   "home_odds": 144,
-   "away_odds": -172,
-   "home_prob": 0.3932
+   "home_odds": 138,
+   "away_odds": -164,
+   "home_prob": 0.4035
   },
-  "last_seen": "2026-12-17T20:28:36"
+  "last_seen": "2026-12-17T23:31:38"
  },
  "GSW @ TOR|2026-12-19T00:10": {
   "label": "GSW @ TOR",
@@ -5927,10 +5927,10 @@
   "outcome": null,
   "winner": null,
   "last": {
-   "home_odds": -112,
-   "away_odds": -104,
-   "home_prob": 0.5089
+   "home_odds": -118,
+   "away_odds": 100,
+   "home_prob": 0.5198
   },
-  "last_seen": "2026-12-17T20:28:36"
+  "last_seen": "2026-12-17T23:31:38"
  }
 }

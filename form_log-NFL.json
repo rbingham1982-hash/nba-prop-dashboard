@@ -96270,5 +96270,71 @@
   "logged_at": "2026-12-17T20:27:45",
   "outcome": null,
   "actual": null
+ },
+ "anthony richardson|Rushing Yards|47.5|36416013": {
+  "player": "Anthony Richardson",
+  "stat": "Rushing Yards",
+  "line": 47.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 4.0,
+  "last5": [
+   0.0,
+   4.0,
+   2.0,
+   53.0,
+   61.0
+  ],
+  "game": "IND @ TEN",
+  "start_time": "2026-12-20T18:01:00.000Z",
+  "game_day": "2026-12-20",
+  "logged_at": "2026-12-17T23:30:46",
+  "outcome": null,
+  "actual": null
+ },
+ "kyren williams|Receiving Yards|15.5|36416021": {
+  "player": "Kyren Williams",
+  "stat": "Receiving Yards",
+  "line": 15.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 9.0,
+  "last5": [
+   16.0,
+   9.0,
+   19.0,
+   1.0,
+   0.0
+  ],
+  "game": "DAL @ LA",
+  "start_time": "2026-12-20T21:26:00.000Z",
+  "game_day": "2026-12-20",
+  "logged_at": "2026-12-17T23:30:46",
+  "outcome": null,
+  "actual": null
+ },
+ "jordan addison|Receiving Yards|41.5|36416022": {
+  "player": "Jordan Addison",
+  "stat": "Receiving Yards",
+  "line": 41.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 28.0,
+  "last5": [
+   20.0,
+   66.0,
+   28.0,
+   21.0,
+   60.0
+  ],
+  "game": "DET @ MIN",
+  "start_time": "2026-12-21T01:21:00.000Z",
+  "game_day": "2026-12-20",
+  "logged_at": "2026-12-17T23:30:46",
+  "outcome": null,
+  "actual": null
  }
 }
