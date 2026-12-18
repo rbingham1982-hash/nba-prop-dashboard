@@ -5727,5 +5727,462 @@
    "frozen_at": "2026-12-11T03:49:12"
   },
   "graded": true
+ },
+ "2026-15": {
+  "season": 2026,
+  "week": 15,
+  "generated": "2026-12-18T16:56:45",
+  "ats": [
+   {
+    "game": "NYJ @ ARI",
+    "away_team": "NYJ",
+    "home_team": "ARI",
+    "spread_line": -5.5,
+    "pred_margin": 1.45,
+    "edge": 6.95,
+    "pick": "home",
+    "pick_label": "ARI +5.5",
+    "outcome": null,
+    "result": null
+   },
+   {
+    "game": "JAX @ HOU",
+    "away_team": "JAX",
+    "home_team": "HOU",
+    "spread_line": 3.5,
+    "pred_margin": -2.97,
+    "edge": -6.47,
+    "pick": "away",
+    "pick_label": "JAX +3.5",
+    "outcome": null,
+    "result": null
+   },
+   {
+    "game": "SEA @ PHI",
+    "away_team": "SEA",
+    "home_team": "PHI",
+    "spread_line": -11.5,
+    "pred_margin": -5.7,
+    "edge": 5.8,
+    "pick": "home",
+    "pick_label": "PHI +11.5",
+    "outcome": null,
+    "result": null
+   },
+   {
+    "game": "DET @ MIN",
+    "away_team": "DET",
+    "home_team": "MIN",
+    "spread_line": 4.5,
+    "pred_margin": -1.06,
+    "edge": -5.56,
+    "pick": "away",
+    "pick_label": "DET +4.5",
+    "outcome": null,
+    "result": null
+   },
+   {
+    "game": "NE @ KC",
+    "away_team": "NE",
+    "home_team": "KC",
+    "spread_line": 10.5,
+    "pred_margin": 5.11,
+    "edge": -5.39,
+    "pick": "away",
+    "pick_label": "NE +10.5",
+    "outcome": null,
+    "result": null
+   }
+  ],
+  "parlay": [],
+  "td": [
+   {
+    "player": "Jahmyr Gibbs",
+    "game": "Detroit Lions @ Minnesota Vikings",
+    "american_odds": -180,
+    "model_prob": 0.6303,
+    "fair_prob": 0.5998,
+    "blended_prob": 0.6303,
+    "edge": 0.0306,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Jonah Coleman",
+    "game": "Denver Broncos @ Las Vegas Raiders",
+    "american_odds": -150,
+    "model_prob": 0.5539,
+    "fair_prob": 0.5554,
+    "blended_prob": 0.5539,
+    "edge": -0.0016,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Javonte Williams",
+    "game": "Dallas Cowboys @ Los Angeles Rams",
+    "american_odds": -175,
+    "model_prob": 0.5431,
+    "fair_prob": 0.593,
+    "blended_prob": 0.5431,
+    "edge": -0.0499,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Derrick Henry",
+    "game": "Baltimore Ravens @ Pittsburgh Steelers",
+    "american_odds": -135,
+    "model_prob": 0.5377,
+    "fair_prob": 0.5294,
+    "blended_prob": 0.5377,
+    "edge": 0.0083,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Jonathan Taylor",
+    "game": "Indianapolis Colts @ Tennessee Titans",
+    "american_odds": -190,
+    "model_prob": 0.5377,
+    "fair_prob": 0.6126,
+    "blended_prob": 0.5377,
+    "edge": -0.0749,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "James Cook",
+    "game": "Chicago Bears @ Buffalo Bills",
+    "american_odds": -220,
+    "model_prob": 0.5352,
+    "fair_prob": 0.6467,
+    "blended_prob": 0.5352,
+    "edge": -0.1115,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Chuba Hubbard",
+    "game": "Cincinnati Bengals @ Carolina Panthers",
+    "american_odds": -260,
+    "model_prob": 0.5338,
+    "fair_prob": 0.6838,
+    "blended_prob": 0.5338,
+    "edge": -0.15,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Josh Jacobs",
+    "game": "Miami Dolphins @ Green Bay Packers",
+    "american_odds": -185,
+    "model_prob": 0.5081,
+    "fair_prob": 0.6063,
+    "blended_prob": 0.5081,
+    "edge": -0.0982,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Bhayshul Tuten",
+    "game": "Jacksonville Jaguars @ Houston Texans",
+    "american_odds": 140,
+    "model_prob": 0.5032,
+    "fair_prob": 0.3913,
+    "blended_prob": 0.5032,
+    "edge": 0.1119,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "D'Andre Swift",
+    "game": "Chicago Bears @ Buffalo Bills",
+    "american_odds": -125,
+    "model_prob": 0.4836,
+    "fair_prob": 0.5131,
+    "blended_prob": 0.4836,
+    "edge": -0.0295,
+    "outcome": null,
+    "actual": null
+   }
+  ],
+  "receivers_rule": "edge",
+  "receivers": [
+   {
+    "player": "Justin Jefferson",
+    "game": "Detroit Lions @ Minnesota Vikings",
+    "position": "WR",
+    "american_odds": -150,
+    "model_prob": 0.2129,
+    "fair_prob": 0.5554,
+    "blended_prob": 0.2129,
+    "edge": -0.3425,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Ja'Marr Chase",
+    "game": "Cincinnati Bengals @ Carolina Panthers",
+    "position": "WR",
+    "american_odds": -165,
+    "model_prob": 0.3295,
+    "fair_prob": 0.5788,
+    "blended_prob": 0.3295,
+    "edge": -0.2493,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Matthew Golden",
+    "game": "Miami Dolphins @ Green Bay Packers",
+    "position": "WR",
+    "american_odds": -130,
+    "model_prob": 0.2939,
+    "fair_prob": 0.5214,
+    "blended_prob": 0.2939,
+    "edge": -0.2275,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Tory Horton",
+    "game": "Seattle Seahawks @ Philadelphia Eagles",
+    "position": "WR",
+    "american_odds": 1600,
+    "model_prob": 0.2365,
+    "fair_prob": 0.0565,
+    "blended_prob": 0.2365,
+    "edge": 0.18,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Efton Chism III",
+    "game": "New England Patriots @ Kansas City Chiefs",
+    "position": "WR",
+    "american_odds": 3300,
+    "model_prob": 0.1959,
+    "fair_prob": 0.0283,
+    "blended_prob": 0.1959,
+    "edge": 0.1677,
+    "outcome": null,
+    "actual": null
+   }
+  ],
+  "wind": [
+   {
+    "game": "NE @ KC",
+    "home_team": "KC",
+    "away_team": "NE",
+    "total_line": 37.5,
+    "wind_mph": 17.8,
+    "expected_adj": -6.92,
+    "gameday": "2026-12-21",
+    "outcome": null,
+    "actual_total": null,
+    "residual": null
+   },
+   {
+    "game": "MIA @ GB",
+    "home_team": "GB",
+    "away_team": "MIA",
+    "total_line": 42.5,
+    "wind_mph": 13.0,
+    "expected_adj": -5.06,
+    "gameday": "2026-12-20",
+    "outcome": null,
+    "actual_total": null,
+    "residual": null
+   },
+   {
+    "game": "BAL @ PIT",
+    "home_team": "PIT",
+    "away_team": "BAL",
+    "total_line": 39.5,
+    "wind_mph": 12.0,
+    "expected_adj": -4.67,
+    "gameday": "2026-12-20",
+    "outcome": null,
+    "actual_total": null,
+    "residual": null
+   }
+  ],
+  "parlay_gate": true,
+  "parlay_rule": "market",
+  "parlay_withheld": [
+   {
+    "player": "Spencer Rattler",
+    "stat_type": "Passing TDs",
+    "line": 1.5,
+    "side": "under",
+    "american_odds": -280,
+    "model_prob": 0.761,
+    "blended_prob": 0.7135,
+    "implied_prob": 0.7135,
+    "team": "",
+    "matchup": {
+     "role": "QB1",
+     "opp": "TB",
+     "allowed": 1.46,
+     "avg": 1.46,
+     "games": 13,
+     "tilt": 0.0
+    },
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "CJ Daniels",
+    "stat_type": "Receptions",
+    "line": 1.5,
+    "side": "under",
+    "american_odds": -235,
+    "model_prob": 0.9258,
+    "blended_prob": 0.6811,
+    "implied_prob": 0.6811,
+    "team": "",
+    "matchup": {
+     "role": "WR3",
+     "opp": "DAL",
+     "allowed": 1.46,
+     "avg": 1.98,
+     "games": 13,
+     "tilt": 0.262
+    },
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Ty Johnson",
+    "stat_type": "Rushing Yards",
+    "line": 1.5,
+    "side": "under",
+    "american_odds": -140,
+    "model_prob": 0.4818,
+    "blended_prob": 0.5732,
+    "implied_prob": 0.5732,
+    "team": "",
+    "matchup": {
+     "role": "RB2",
+     "opp": "CHI",
+     "allowed": 16.08,
+     "avg": 24.45,
+     "games": 13,
+     "tilt": 0.342
+    },
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Audric Estime",
+    "stat_type": "Receiving Yards",
+    "line": 2.5,
+    "side": "under",
+    "american_odds": -132,
+    "model_prob": 0.6447,
+    "blended_prob": 0.5597,
+    "implied_prob": 0.5597,
+    "team": "",
+    "matchup": {
+     "role": "RB2",
+     "opp": "TB",
+     "allowed": 7.15,
+     "avg": 9.57,
+     "games": 13,
+     "tilt": 0.252
+    },
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Joe Milton III",
+    "stat_type": "Passing Yards",
+    "line": 171.5,
+    "side": "under",
+    "american_odds": -113,
+    "model_prob": 0.47,
+    "blended_prob": 0.525,
+    "implied_prob": 0.525,
+    "team": "",
+    "matchup": {
+     "role": "QB1",
+     "opp": "SEA",
+     "allowed": 172.77,
+     "avg": 225.07,
+     "games": 13,
+     "tilt": 0.232
+    },
+    "outcome": null,
+    "actual": null
+   }
+  ],
+  "parlay_withheld_price": {
+   "decimal": 10.988,
+   "american": 999,
+   "model_prob": 0.10285,
+   "blended_prob": 0.08185,
+   "fair_prob": 0.08185,
+   "breakeven_prob": 0.09101
+  },
+  "td_parlay": [
+   "Jahmyr Gibbs",
+   "Jonah Coleman",
+   "Javonte Williams"
+  ],
+  "td_parlay_price": {
+   "decimal": 4.074,
+   "american": 307,
+   "model_prob": 0.18961,
+   "blended_prob": 0.18961,
+   "fair_prob": 0.19755,
+   "breakeven_prob": 0.24545
+  },
+  "td_rule": "model",
+  "form_parlay": {
+   "day": "2026-12-20",
+   "keys": [
+    "jacoby brissett|Passing TDs|1.5|36416010",
+    "shedeur sanders|Passing TDs|1.5|36416019",
+    "spencer rattler|Passing TDs|1.5|36416016"
+   ],
+   "legs": [
+    {
+     "player": "Jacoby Brissett",
+     "stat": "Passing TDs",
+     "line": 1.5,
+     "american_odds": -280,
+     "fair_prob": 0.7135,
+     "med5": 1.0,
+     "game": "BAL @ PIT",
+     "start_time": "2026-12-20T18:01:00.000Z"
+    },
+    {
+     "player": "Shedeur Sanders",
+     "stat": "Passing TDs",
+     "line": 1.5,
+     "american_odds": -275,
+     "fair_prob": 0.7111,
+     "med5": 1.0,
+     "game": "CLE @ NYG",
+     "start_time": "2026-12-20T18:01:00.000Z"
+    },
+    {
+     "player": "Spencer Rattler",
+     "stat": "Passing TDs",
+     "line": 1.5,
+     "american_odds": -275,
+     "fair_prob": 0.7111,
+     "med5": 0.0,
+     "game": "NO @ TB",
+     "start_time": "2026-12-20T18:01:00.000Z"
+    }
+   ],
+   "decimal": 2.524,
+   "american": 152,
+   "fair_prob": 0.3608,
+   "breakeven": 0.3963,
+   "frozen_at": "2026-12-18T16:56:45"
+  }
  }
 }
