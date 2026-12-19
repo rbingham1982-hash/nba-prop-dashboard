@@ -97678,5 +97678,71 @@
   "logged_at": "2026-12-18T20:17:21",
   "outcome": null,
   "actual": null
+ },
+ "derrick henry|Rushing Yards|61.5|36416010": {
+  "player": "Derrick Henry",
+  "stat": "Rushing Yards",
+  "line": 61.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 57.0,
+  "last5": [
+   57.0,
+   10.0,
+   94.0,
+   83.0,
+   26.0
+  ],
+  "game": "BAL @ PIT",
+  "start_time": "2026-12-20T18:01:00.000Z",
+  "game_day": "2026-12-20",
+  "logged_at": "2026-12-18T23:22:05",
+  "outcome": null,
+  "actual": null
+ },
+ "josh allen|Passing Yards|254.5|36416014": {
+  "player": "Josh Allen",
+  "stat": "Passing Yards",
+  "line": 254.5,
+  "side": "under",
+  "american_odds": -113,
+  "fair_prob": 0.525,
+  "med5": 217.0,
+  "last5": [
+   196.0,
+   304.0,
+   81.0,
+   217.0,
+   256.0
+  ],
+  "game": "CHI @ BUF",
+  "start_time": "2026-12-20T01:21:00.000Z",
+  "game_day": "2026-12-19",
+  "logged_at": "2026-12-18T23:22:05",
+  "outcome": null,
+  "actual": null
+ },
+ "keon coleman|Receiving Yards|17.5|36416014": {
+  "player": "Keon Coleman",
+  "stat": "Receiving Yards",
+  "line": 17.5,
+  "side": "under",
+  "american_odds": -113,
+  "fair_prob": 0.525,
+  "med5": 15.0,
+  "last5": [
+   17.0,
+   11.0,
+   17.0,
+   0.0,
+   15.0
+  ],
+  "game": "CHI @ BUF",
+  "start_time": "2026-12-20T01:21:00.000Z",
+  "game_day": "2026-12-19",
+  "logged_at": "2026-12-18T23:22:05",
+  "outcome": null,
+  "actual": null
  }
 }
