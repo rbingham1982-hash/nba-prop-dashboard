@@ -8347,9 +8347,9 @@
     "edge": 9.76,
     "pick": "away",
     "pick_label": "LAL +7.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 106,
+    "away_pts": 114,
     "published": false
    },
    {
@@ -8364,9 +8364,9 @@
     "edge": 1.4,
     "pick": "away",
     "pick_label": "POR -3.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 108,
+    "away_pts": 119,
     "published": false
    },
    {
@@ -8381,9 +8381,9 @@
     "edge": 0.94,
     "pick": "away",
     "pick_label": "CHI +6.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 128,
+    "away_pts": 107,
     "published": false
    },
    {
@@ -8398,9 +8398,9 @@
     "edge": 0.48,
     "pick": "away",
     "pick_label": "ORL +4.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 99,
+    "away_pts": 91,
     "published": false
    }
   ],
@@ -8420,8 +8420,8 @@
     "implied_prob": 0.7003,
     "blended_prob": 0.7003,
     "edge": 0.0554,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 0.0
    },
    {
     "player": "Tristan da Silva",
@@ -8435,8 +8435,8 @@
     "implied_prob": 0.6227,
     "blended_prob": 0.6227,
     "edge": 0.0973,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 4.0
    },
    {
     "player": "Donovan Clingan",
@@ -8450,8 +8450,8 @@
     "implied_prob": 0.6,
     "blended_prob": 0.6,
     "edge": -0.1286,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Josh Giddey",
@@ -8465,8 +8465,8 @@
     "implied_prob": 0.5629,
     "blended_prob": 0.5629,
     "edge": 0.1242,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 2.0
    },
    {
     "player": "Jrue Holiday",
@@ -8480,8 +8480,8 @@
     "implied_prob": 0.5539,
     "blended_prob": 0.5539,
     "edge": -0.3339,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 24.0
    }
   ],
   "parlay_withheld_price": {
@@ -8491,6 +8491,270 @@
    "blended_prob": 0.08158,
    "fair_prob": 0.08158,
    "breakeven_prob": 0.09117
+  }
+ },
+ "2026-12-20": {
+  "date": "2026-12-20",
+  "generated": "2026-12-20T12:15:38",
+  "ats": [
+   {
+    "event": "401910158",
+    "game": "IND @ LAC",
+    "home": "LAC",
+    "away": "IND",
+    "start_time": "2026-12-21T03:00Z",
+    "home_spread": 5.5,
+    "book": "DraftKings",
+    "pred_margin": -0.81,
+    "edge": 4.69,
+    "pick": "home",
+    "pick_label": "LAC +5.5",
+    "outcome": null,
+    "home_pts": null,
+    "away_pts": null,
+    "published": true
+   },
+   {
+    "event": "401910156",
+    "game": "DET @ BOS",
+    "home": "BOS",
+    "away": "DET",
+    "start_time": "2026-12-21T01:00Z",
+    "home_spread": -8.5,
+    "book": "DraftKings",
+    "pred_margin": 5.39,
+    "edge": 3.11,
+    "pick": "away",
+    "pick_label": "DET +8.5",
+    "outcome": null,
+    "home_pts": null,
+    "away_pts": null,
+    "published": true
+   },
+   {
+    "event": "401910150",
+    "game": "HOU @ TOR",
+    "home": "TOR",
+    "away": "HOU",
+    "start_time": "2026-12-20T20:30Z",
+    "home_spread": 8.5,
+    "book": "DraftKings",
+    "pred_margin": -5.45,
+    "edge": 3.05,
+    "pick": "home",
+    "pick_label": "TOR +8.5",
+    "outcome": null,
+    "home_pts": null,
+    "away_pts": null,
+    "published": true
+   },
+   {
+    "event": "401910157",
+    "game": "GSW @ MIL",
+    "home": "MIL",
+    "away": "GSW",
+    "start_time": "2026-12-21T01:00Z",
+    "home_spread": 3.5,
+    "book": "DraftKings",
+    "pred_margin": -6.23,
+    "edge": 2.73,
+    "pick": "away",
+    "pick_label": "GSW -3.5",
+    "outcome": null,
+    "home_pts": null,
+    "away_pts": null,
+    "published": false
+   },
+   {
+    "event": "401910152",
+    "game": "UTA @ CLE",
+    "home": "CLE",
+    "away": "UTA",
+    "start_time": "2026-12-20T23:00Z",
+    "home_spread": -7.5,
+    "book": "DraftKings",
+    "pred_margin": 4.84,
+    "edge": 2.66,
+    "pick": "away",
+    "pick_label": "UTA +7.5",
+    "outcome": null,
+    "home_pts": null,
+    "away_pts": null,
+    "published": false
+   },
+   {
+    "event": "401910154",
+    "game": "OKC @ ATL",
+    "home": "ATL",
+    "away": "OKC",
+    "start_time": "2026-12-21T00:00Z",
+    "home_spread": 1.5,
+    "book": "DraftKings",
+    "pred_margin": 1.13,
+    "edge": 2.63,
+    "pick": "home",
+    "pick_label": "ATL +1.5",
+    "outcome": null,
+    "home_pts": null,
+    "away_pts": null,
+    "published": false
+   },
+   {
+    "event": "401910155",
+    "game": "SAS @ NOP",
+    "home": "NOP",
+    "away": "SAS",
+    "start_time": "2026-12-21T00:00Z",
+    "home_spread": 10.5,
+    "book": "DraftKings",
+    "pred_margin": -12.03,
+    "edge": 1.53,
+    "pick": "away",
+    "pick_label": "SAS -10.5",
+    "outcome": null,
+    "home_pts": null,
+    "away_pts": null,
+    "published": false
+   },
+   {
+    "event": "401910153",
+    "game": "SAC @ MIA",
+    "home": "MIA",
+    "away": "SAC",
+    "start_time": "2026-12-20T23:00Z",
+    "home_spread": -13.5,
+    "book": "DraftKings",
+    "pred_margin": 12.35,
+    "edge": 1.15,
+    "pick": "away",
+    "pick_label": "SAC +13.5",
+    "outcome": null,
+    "home_pts": null,
+    "away_pts": null,
+    "published": false
+   },
+   {
+    "event": "401910149",
+    "game": "WAS @ BKN",
+    "home": "BKN",
+    "away": "WAS",
+    "start_time": "2026-12-20T20:00Z",
+    "home_spread": -2.5,
+    "book": "DraftKings",
+    "pred_margin": 2.12,
+    "edge": 0.38,
+    "pick": "away",
+    "pick_label": "WAS +2.5",
+    "outcome": null,
+    "home_pts": null,
+    "away_pts": null,
+    "published": false
+   },
+   {
+    "event": "401910151",
+    "game": "PHX @ MEM",
+    "home": "MEM",
+    "away": "PHX",
+    "start_time": "2026-12-20T21:00Z",
+    "home_spread": -5.5,
+    "book": "DraftKings",
+    "pred_margin": 5.45,
+    "edge": 0.05,
+    "pick": "away",
+    "pick_label": "PHX +5.5",
+    "outcome": null,
+    "home_pts": null,
+    "away_pts": null,
+    "published": false
+   }
+  ],
+  "ats_rule": "published when the model and the line differ by 2-6 points",
+  "parlay": [],
+  "parlay_rule": "market",
+  "parlay_withheld": [
+   {
+    "player": "Alex Sarr",
+    "stat_type": "3-PT Made",
+    "line": 1.5,
+    "side": "under",
+    "american_odds": -260,
+    "game": "WAS @ BKN",
+    "start_time": "2026-12-20T20:10:00.000Z",
+    "model_prob": 0.6643,
+    "implied_prob": 0.7063,
+    "blended_prob": 0.7063,
+    "edge": -0.042,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Klay Thompson",
+    "stat_type": "Rebounds",
+    "line": 2.5,
+    "side": "under",
+    "american_odds": -220,
+    "game": "SAC @ MIA",
+    "start_time": "2026-12-20T23:10:00.000Z",
+    "model_prob": 0.5229,
+    "implied_prob": 0.668,
+    "blended_prob": 0.668,
+    "edge": -0.1451,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Jared McCain",
+    "stat_type": "Assists",
+    "line": 2.5,
+    "side": "under",
+    "american_odds": -200,
+    "game": "OKC @ ATL",
+    "start_time": "2026-12-21T00:10:00.000Z",
+    "model_prob": 0.7414,
+    "implied_prob": 0.6481,
+    "blended_prob": 0.6481,
+    "edge": 0.0933,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Oso Ighodaro",
+    "stat_type": "Points",
+    "line": 5.5,
+    "side": "under",
+    "american_odds": -136,
+    "game": "PHX @ MEM",
+    "start_time": "2026-12-20T21:10:00.000Z",
+    "model_prob": 0.6086,
+    "implied_prob": 0.5678,
+    "blended_prob": 0.5678,
+    "edge": 0.0408,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Egor Demin",
+    "stat_type": "Pts+Rebs+Asts",
+    "line": 15.5,
+    "side": "under",
+    "american_odds": -128,
+    "game": "WAS @ BKN",
+    "start_time": "2026-12-20T20:10:00.000Z",
+    "model_prob": 0.5286,
+    "implied_prob": 0.5539,
+    "blended_prob": 0.5539,
+    "edge": -0.0253,
+    "outcome": null,
+    "actual": null
+   }
+  ],
+  "parlay_withheld_price": {
+   "decimal": 9.338,
+   "american": 834,
+   "model_prob": 0.08285,
+   "blended_prob": 0.09617,
+   "fair_prob": 0.09617,
+   "breakeven_prob": 0.10709
   }
  }
 }

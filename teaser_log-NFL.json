@@ -1099,10 +1099,13 @@
   "start_time": "2026-12-20T01:21:00.000Z",
   "first_seen": "2026-12-08T22:11:54",
   "first_line": 2.5,
-  "outcome": null,
+  "outcome": "graded",
   "last_line": 3.5,
   "last_odds": -120,
-  "last_seen": "2026-12-19T19:09:25"
+  "last_seen": "2026-12-19T19:09:25",
+  "margin": -6.0,
+  "last_result": "win",
+  "first_result": "win"
  },
  "Cleveland Browns @ New York Giants|2026-12-20T18:01": {
   "dog": "Cleveland Browns",
@@ -1128,7 +1131,7 @@
   "outcome": null,
   "last_line": 4.5,
   "last_odds": -110,
-  "last_seen": "2026-12-19T23:12:11"
+  "last_seen": "2026-12-20T12:15:34"
  },
  "Detroit Lions @ Minnesota Vikings|2026-12-21T01:21": {
   "dog": "Detroit Lions",
@@ -1139,9 +1142,9 @@
   "first_seen": "2026-12-08T22:11:54",
   "first_line": 2.5,
   "outcome": null,
-  "last_line": 4.5,
-  "last_odds": -120,
-  "last_seen": "2026-12-19T23:12:11"
+  "last_line": 3.5,
+  "last_odds": -105,
+  "last_seen": "2026-12-20T12:15:34"
  },
  "Denver Broncos @ Las Vegas Raiders|2026-12-20T21:26": {
   "dog": "Las Vegas Raiders",
@@ -1154,7 +1157,7 @@
   "outcome": null,
   "last_line": 6.5,
   "last_odds": 100,
-  "last_seen": "2026-12-19T23:12:11"
+  "last_seen": "2026-12-20T12:15:34"
  },
  "Dallas Cowboys @ Los Angeles Rams|2026-12-20T21:26": {
   "dog": "Dallas Cowboys",
@@ -1167,7 +1170,7 @@
   "outcome": null,
   "last_line": 3.5,
   "last_odds": -105,
-  "last_seen": "2026-12-19T23:12:11"
+  "last_seen": "2026-12-20T12:15:34"
  },
  "Buffalo Bills @ Denver Broncos|2026-12-25T21:31": {
   "dog": "Denver Broncos",

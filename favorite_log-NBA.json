@@ -12252,7 +12252,7 @@
    "home_odds": 200,
    "away_odds": -310
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "away",
@@ -12276,7 +12276,7 @@
    "home_odds": -290,
    "away_odds": 185
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "home",
@@ -12684,8 +12684,8 @@
    "home_odds": -295,
    "away_odds": 240
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "fav": "home",
    "fav_prob": 0.6806,
@@ -12832,12 +12832,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.837,
-   "odds": -670,
-   "home_odds": -670,
-   "away_odds": 490
+   "fav_prob": 0.8448,
+   "odds": -720,
+   "home_odds": -720,
+   "away_odds": 520
   },
-  "last_seen": "2026-12-19T23:12:11"
+  "last_seen": "2026-12-20T12:15:34"
  },
  "HOU @ TOR|2026-12-20T20:40": {
   "label": "HOU @ TOR",
@@ -12856,12 +12856,12 @@
   "winner": null,
   "last": {
    "fav": "away",
-   "fav_prob": 0.7136,
-   "odds": -290,
-   "home_odds": 235,
-   "away_odds": -290
+   "fav_prob": 0.7369,
+   "odds": -330,
+   "home_odds": 265,
+   "away_odds": -330
   },
-  "last_seen": "2026-12-19T23:12:11"
+  "last_seen": "2026-12-20T12:15:34"
  },
  "CHA @ DEN|2026-12-20T01:31": {
   "label": "CHA @ DEN",
@@ -12904,12 +12904,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.7369,
-   "odds": -330,
-   "home_odds": -330,
-   "away_odds": 265
+   "fav_prob": 0.7136,
+   "odds": -290,
+   "home_odds": -290,
+   "away_odds": 235
   },
-  "last_seen": "2026-12-19T23:12:11"
+  "last_seen": "2026-12-20T12:15:34"
  },
  "SAS @ NOP|2026-12-21T00:10": {
   "label": "SAS @ NOP",
@@ -12928,12 +12928,12 @@
   "winner": null,
   "last": {
    "fav": "away",
-   "fav_prob": 0.7955,
-   "odds": -480,
-   "home_odds": 370,
-   "away_odds": -480
+   "fav_prob": 0.7812,
+   "odds": -430,
+   "home_odds": 340,
+   "away_odds": -430
   },
-  "last_seen": "2026-12-19T23:12:11"
+  "last_seen": "2026-12-20T12:15:34"
  },
  "GSW @ MIL|2026-12-21T01:10": {
   "label": "GSW @ MIL",
@@ -12952,12 +12952,12 @@
   "winner": null,
   "last": {
    "fav": "away",
-   "fav_prob": 0.6515,
-   "odds": -210,
-   "home_odds": 176,
-   "away_odds": -210
+   "fav_prob": 0.5934,
+   "odds": -162,
+   "home_odds": 136,
+   "away_odds": -162
   },
-  "last_seen": "2026-12-19T23:12:11"
+  "last_seen": "2026-12-20T12:15:34"
  },
  "DET @ BOS|2026-12-21T01:10": {
   "label": "DET @ BOS",
@@ -12976,11 +12976,11 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.7175,
-   "odds": -295,
-   "home_odds": -295,
-   "away_odds": 240
+   "fav_prob": 0.7532,
+   "odds": -360,
+   "home_odds": -360,
+   "away_odds": 290
   },
-  "last_seen": "2026-12-19T23:12:11"
+  "last_seen": "2026-12-20T12:15:34"
  }
 }
