@@ -1047,10 +1047,13 @@
   "start_time": "2026-12-20T18:01:00.000Z",
   "first_seen": "2026-12-08T22:11:54",
   "first_line": 2.5,
-  "outcome": null,
+  "outcome": "graded",
   "last_line": 2.5,
   "last_odds": -105,
-  "last_seen": "2026-12-19T23:12:11"
+  "last_seen": "2026-12-19T23:12:11",
+  "margin": -0.0,
+  "last_result": "win",
+  "first_result": "win"
  },
  "Jacksonville Jaguars @ Houston Texans|2026-12-20T18:01": {
   "dog": "Jacksonville Jaguars",
@@ -1060,10 +1063,13 @@
   "start_time": "2026-12-20T18:01:00.000Z",
   "first_seen": "2026-12-08T22:11:54",
   "first_line": 1.5,
-  "outcome": null,
+  "outcome": "graded",
   "last_line": 3.5,
   "last_odds": -105,
-  "last_seen": "2026-12-19T23:12:11"
+  "last_seen": "2026-12-19T23:12:11",
+  "margin": 6.0,
+  "last_result": "win",
+  "first_result": "win"
  },
  "Cincinnati Bengals @ Carolina Panthers|2026-12-20T18:01": {
   "dog": "Carolina Panthers",
@@ -1073,10 +1079,13 @@
   "start_time": "2026-12-20T18:01:00.000Z",
   "first_seen": "2026-12-08T22:11:54",
   "first_line": 3.5,
-  "outcome": null,
+  "outcome": "graded",
   "last_line": 3.5,
   "last_odds": -120,
-  "last_seen": "2026-12-19T23:12:11"
+  "last_seen": "2026-12-19T23:12:11",
+  "margin": 25.0,
+  "last_result": "win",
+  "first_result": "win"
  },
  "Indianapolis Colts @ Tennessee Titans|2026-12-20T18:01": {
   "dog": "Tennessee Titans",
@@ -1086,10 +1095,13 @@
   "start_time": "2026-12-20T18:01:00.000Z",
   "first_seen": "2026-12-08T22:11:54",
   "first_line": 1.5,
-  "outcome": null,
+  "outcome": "graded",
   "last_line": 1.5,
   "last_odds": -120,
-  "last_seen": "2026-12-19T23:12:11"
+  "last_seen": "2026-12-19T23:12:11",
+  "margin": 6.0,
+  "last_result": "win",
+  "first_result": "win"
  },
  "Chicago Bears @ Buffalo Bills|2026-12-20T01:21": {
   "dog": "Chicago Bears",
@@ -1115,10 +1127,13 @@
   "start_time": "2026-12-20T18:01:00.000Z",
   "first_seen": "2026-12-08T22:11:54",
   "first_line": 3.0,
-  "outcome": null,
+  "outcome": "graded",
   "last_line": 3.0,
   "last_odds": -115,
-  "last_seen": "2026-12-19T23:12:11"
+  "last_seen": "2026-12-19T23:12:11",
+  "margin": -8.0,
+  "last_result": "win",
+  "first_result": "win"
  },
  "New York Jets @ Arizona Cardinals|2026-12-20T21:06": {
   "dog": "Arizona Cardinals",
@@ -1144,7 +1159,7 @@
   "outcome": null,
   "last_line": 3.5,
   "last_odds": -105,
-  "last_seen": "2026-12-20T15:52:17"
+  "last_seen": "2026-12-20T16:30:48"
  },
  "Denver Broncos @ Las Vegas Raiders|2026-12-20T21:26": {
   "dog": "Las Vegas Raiders",

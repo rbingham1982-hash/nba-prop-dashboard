@@ -12832,12 +12832,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.8475,
-   "odds": -750,
-   "home_odds": -750,
-   "away_odds": 530
+   "fav_prob": 0.8544,
+   "odds": -800,
+   "home_odds": -800,
+   "away_odds": 560
   },
-  "last_seen": "2026-12-20T15:52:17"
+  "last_seen": "2026-12-20T16:30:47"
  },
  "HOU @ TOR|2026-12-20T20:40": {
   "label": "HOU @ TOR",
@@ -12904,12 +12904,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.7213,
-   "odds": -300,
-   "home_odds": -300,
-   "away_odds": 245
+   "fav_prob": 0.7328,
+   "odds": -320,
+   "home_odds": -320,
+   "away_odds": 260
   },
-  "last_seen": "2026-12-20T15:52:17"
+  "last_seen": "2026-12-20T16:30:47"
  },
  "SAS @ NOP|2026-12-21T00:10": {
   "label": "SAS @ NOP",
@@ -12933,7 +12933,7 @@
    "home_odds": 350,
    "away_odds": -450
   },
-  "last_seen": "2026-12-20T15:52:17"
+  "last_seen": "2026-12-20T16:30:47"
  },
  "GSW @ MIL|2026-12-21T01:10": {
   "label": "GSW @ MIL",
@@ -12957,7 +12957,7 @@
    "home_odds": 136,
    "away_odds": -162
   },
-  "last_seen": "2026-12-20T15:52:17"
+  "last_seen": "2026-12-20T16:30:47"
  },
  "DET @ BOS|2026-12-21T01:10": {
   "label": "DET @ BOS",
@@ -12981,7 +12981,7 @@
    "home_odds": -390,
    "away_odds": 310
   },
-  "last_seen": "2026-12-20T15:52:17"
+  "last_seen": "2026-12-20T16:30:47"
  },
  "LA @ OKC|2026-12-20T19:59": {
   "label": "LA @ OKC",
@@ -13030,5 +13030,29 @@
    "away_odds": -550
   },
   "last_seen": "2026-12-20T15:52:17"
+ },
+ "CHI @ MIA|2026-12-20T22:47": {
+  "label": "CHI @ MIA",
+  "home_name": "MIA Heat",
+  "away_name": "CHI Bulls",
+  "start_time": "2026-12-20T22:47:00.000Z",
+  "first_seen": "2026-12-20T16:30:47",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.7221,
+   "odds": -370,
+   "home_odds": 230,
+   "away_odds": -370
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.7221,
+   "odds": -370,
+   "home_odds": 230,
+   "away_odds": -370
+  },
+  "last_seen": "2026-12-20T16:30:47"
  }
 }
