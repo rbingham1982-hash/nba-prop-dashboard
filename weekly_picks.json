@@ -5766,8 +5766,8 @@
     "edge": 5.8,
     "pick": "home",
     "pick_label": "PHI +11.5",
-    "outcome": null,
-    "result": null
+    "outcome": "win",
+    "result": -8.0
    },
    {
     "game": "DET @ MIN",
@@ -6183,6 +6183,7 @@
    "fair_prob": 0.3608,
    "breakeven": 0.3963,
    "frozen_at": "2026-12-18T16:56:45"
-  }
+  },
+  "graded": false
  }
 }
