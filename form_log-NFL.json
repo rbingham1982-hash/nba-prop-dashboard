@@ -98822,5 +98822,49 @@
   "logged_at": "2026-12-19T19:08:41",
   "outcome": null,
   "actual": null
+ },
+ "jordan mason|Receiving Yards|1.5|36416022": {
+  "player": "Jordan Mason",
+  "stat": "Receiving Yards",
+  "line": 1.5,
+  "side": "under",
+  "american_odds": -113,
+  "fair_prob": 0.525,
+  "med5": 0.0,
+  "last5": [
+   0.0,
+   -1.0,
+   7.0,
+   0.0,
+   2.0
+  ],
+  "game": "DET @ MIN",
+  "start_time": "2026-12-21T01:21:00.000Z",
+  "game_day": "2026-12-20",
+  "logged_at": "2026-12-19T23:11:29",
+  "outcome": null,
+  "actual": null
+ },
+ "jacob saylors|Rushing Yards|2.5|36416022": {
+  "player": "Jacob Saylors",
+  "stat": "Rushing Yards",
+  "line": 2.5,
+  "side": "under",
+  "american_odds": -113,
+  "fair_prob": 0.525,
+  "med5": 0.0,
+  "last5": [
+   9.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "game": "DET @ MIN",
+  "start_time": "2026-12-21T01:21:00.000Z",
+  "game_day": "2026-12-20",
+  "logged_at": "2026-12-19T23:11:29",
+  "outcome": null,
+  "actual": null
  }
 }

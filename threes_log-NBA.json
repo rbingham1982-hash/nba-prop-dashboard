@@ -5947,13 +5947,36 @@
    "away_odds": 144,
    "home_prob": 0.6068
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "home_odds": -166,
    "away_odds": 140,
    "home_prob": 0.5996
   },
   "last_seen": "2026-12-19T16:16:46"
+ },
+ "IND @ LAC|2026-12-21T03:10": {
+  "label": "IND @ LAC",
+  "home_name": "Los Angeles Clippers",
+  "away_name": "Indiana Pacers",
+  "start_time": "2026-12-21T03:10:00.000Z",
+  "luck_home": -1.1,
+  "luck_away": 3.57,
+  "bet": "home",
+  "first_seen": "2026-12-19T23:12:13",
+  "first": {
+   "home_odds": 134,
+   "away_odds": -158,
+   "home_prob": 0.411
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": 134,
+   "away_odds": -158,
+   "home_prob": 0.411
+  },
+  "last_seen": "2026-12-19T23:12:13"
  }
 }
