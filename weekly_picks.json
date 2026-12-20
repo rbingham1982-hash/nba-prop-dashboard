@@ -5754,8 +5754,8 @@
     "edge": -6.47,
     "pick": "away",
     "pick_label": "JAX +3.5",
-    "outcome": null,
-    "result": null
+    "outcome": "win",
+    "result": -6.0
    },
    {
     "game": "SEA @ PHI",
@@ -5991,9 +5991,9 @@
     "wind_mph": 13.0,
     "expected_adj": -5.06,
     "gameday": "2026-12-20",
-    "outcome": null,
-    "actual_total": null,
-    "residual": null
+    "outcome": "under",
+    "actual_total": 35.0,
+    "residual": -7.5
    },
    {
     "game": "BAL @ PIT",
@@ -6003,9 +6003,9 @@
     "wind_mph": 12.0,
     "expected_adj": -4.67,
     "gameday": "2026-12-20",
-    "outcome": null,
-    "actual_total": null,
-    "residual": null
+    "outcome": "under",
+    "actual_total": 26.0,
+    "residual": -13.5
    }
   ],
   "parlay_gate": true,
