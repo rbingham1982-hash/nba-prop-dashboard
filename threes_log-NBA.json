@@ -5978,5 +5978,28 @@
    "home_prob": 0.378
   },
   "last_seen": "2026-12-20T19:36:54"
+ },
+ "IND @ LAL|2026-12-22T03:10": {
+  "label": "IND @ LAL",
+  "home_name": "Los Angeles Lakers",
+  "away_name": "Indiana Pacers",
+  "start_time": "2026-12-22T03:10:00.000Z",
+  "luck_home": -0.21,
+  "luck_away": 2.58,
+  "bet": "home",
+  "first_seen": "2026-12-20T23:49:10",
+  "first": {
+   "home_odds": -405,
+   "away_odds": 320,
+   "home_prob": 0.7711
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -405,
+   "away_odds": 320,
+   "home_prob": 0.7711
+  },
+  "last_seen": "2026-12-20T23:49:10"
  }
 }
