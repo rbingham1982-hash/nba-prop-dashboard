@@ -12324,7 +12324,7 @@
    "home_odds": -255,
    "away_odds": 170
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "home",
@@ -12852,8 +12852,8 @@
    "home_odds": 250,
    "away_odds": -310
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "fav": "away",
    "fav_prob": 0.7502,
@@ -13054,5 +13054,77 @@
    "away_odds": -370
   },
   "last_seen": "2026-12-20T16:30:47"
+ },
+ "DAL @ CHA|2026-12-21T01:51": {
+  "label": "DAL @ CHA",
+  "home_name": "CHA Hornets",
+  "away_name": "DAL Mavericks",
+  "start_time": "2026-12-21T01:51:00.000Z",
+  "first_seen": "2026-12-20T19:36:51",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.6991,
+   "odds": -320,
+   "home_odds": 205,
+   "away_odds": -320
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.6991,
+   "odds": -320,
+   "home_odds": 205,
+   "away_odds": -320
+  },
+  "last_seen": "2026-12-20T19:36:51"
+ },
+ "NYK @ OKC|2026-12-21T01:59": {
+  "label": "NYK @ OKC",
+  "home_name": "OKC Thunder",
+  "away_name": "NY Knicks",
+  "start_time": "2026-12-21T01:59:00.000Z",
+  "first_seen": "2026-12-20T19:36:51",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.694,
+   "odds": -310,
+   "home_odds": -310,
+   "away_odds": 200
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.694,
+   "odds": -310,
+   "home_odds": -310,
+   "away_odds": 200
+  },
+  "last_seen": "2026-12-20T19:36:51"
+ },
+ "OKC @ BOS|2026-12-21T02:31": {
+  "label": "OKC @ BOS",
+  "home_name": "BOS Celtics",
+  "away_name": "OKC Thunder",
+  "start_time": "2026-12-21T02:31:00.000Z",
+  "first_seen": "2026-12-20T19:36:51",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.7647,
+   "odds": -500,
+   "home_odds": -500,
+   "away_odds": 290
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.7647,
+   "odds": -500,
+   "home_odds": -500,
+   "away_odds": 290
+  },
+  "last_seen": "2026-12-20T19:36:51"
  }
 }
