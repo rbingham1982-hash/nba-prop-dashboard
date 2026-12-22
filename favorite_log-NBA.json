@@ -12420,7 +12420,7 @@
    "home_odds": -450,
    "away_odds": 350
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "home",
@@ -12492,7 +12492,7 @@
    "home_odds": -390,
    "away_odds": 310
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "home",
@@ -12516,7 +12516,7 @@
    "home_odds": -360,
    "away_odds": 225
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "home",
@@ -13192,12 +13192,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.7711,
-   "odds": -405,
-   "home_odds": -405,
+   "fav_prob": 0.7723,
+   "odds": -420,
+   "home_odds": -420,
    "away_odds": 320
   },
-  "last_seen": "2026-12-20T23:49:07"
+  "last_seen": "2026-12-21T19:34:19"
  },
  "POR @ BKN|2026-12-22T00:40": {
   "label": "POR @ BKN",
@@ -13240,12 +13240,12 @@
   "winner": null,
   "last": {
    "fav": "away",
-   "fav_prob": 0.7567,
-   "odds": -370,
-   "home_odds": 295,
-   "away_odds": -370
+   "fav_prob": 0.7907,
+   "odds": -460,
+   "home_odds": 360,
+   "away_odds": -460
   },
-  "last_seen": "2026-12-20T23:49:07"
+  "last_seen": "2026-12-21T19:34:19"
  },
  "PHX @ MIN|2026-12-22T01:10": {
   "label": "PHX @ MIN",
@@ -13294,5 +13294,29 @@
    "away_odds": 385
   },
   "last_seen": "2026-12-20T23:49:07"
+ },
+ "CHA @ DAL|2026-12-22T01:51": {
+  "label": "CHA @ DAL",
+  "home_name": "DAL Mavericks",
+  "away_name": "CHA Hornets",
+  "start_time": "2026-12-22T01:51:00.000Z",
+  "first_seen": "2026-12-21T19:34:19",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.6794,
+   "odds": -290,
+   "home_odds": -290,
+   "away_odds": 185
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.6794,
+   "odds": -290,
+   "home_odds": -290,
+   "away_odds": 185
+  },
+  "last_seen": "2026-12-21T19:34:19"
  }
 }

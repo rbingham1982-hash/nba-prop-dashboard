@@ -8509,9 +8509,9 @@
     "edge": 4.69,
     "pick": "home",
     "pick_label": "LAC +5.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 124,
+    "away_pts": 132,
     "published": true
    },
    {
@@ -8526,9 +8526,9 @@
     "edge": 3.11,
     "pick": "away",
     "pick_label": "DET +8.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 118,
+    "away_pts": 115,
     "published": true
    },
    {
@@ -8543,9 +8543,9 @@
     "edge": 3.05,
     "pick": "home",
     "pick_label": "TOR +8.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 108,
+    "away_pts": 106,
     "published": true
    },
    {
@@ -8560,9 +8560,9 @@
     "edge": 2.73,
     "pick": "away",
     "pick_label": "GSW -3.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 101,
+    "away_pts": 116,
     "published": false
    },
    {
@@ -8577,9 +8577,9 @@
     "edge": 2.66,
     "pick": "away",
     "pick_label": "UTA +7.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 119,
+    "away_pts": 115,
     "published": false
    },
    {
@@ -8594,9 +8594,9 @@
     "edge": 2.63,
     "pick": "home",
     "pick_label": "ATL +1.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 110,
+    "away_pts": 120,
     "published": false
    },
    {
@@ -8611,9 +8611,9 @@
     "edge": 1.53,
     "pick": "away",
     "pick_label": "SAS -10.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 96,
+    "away_pts": 109,
     "published": false
    },
    {
@@ -8628,9 +8628,9 @@
     "edge": 1.15,
     "pick": "away",
     "pick_label": "SAC +13.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 119,
+    "away_pts": 107,
     "published": false
    },
    {
@@ -8645,9 +8645,9 @@
     "edge": 0.38,
     "pick": "away",
     "pick_label": "WAS +2.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 105,
+    "away_pts": 102,
     "published": false
    },
    {
@@ -8662,9 +8662,9 @@
     "edge": 0.05,
     "pick": "away",
     "pick_label": "PHX +5.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 96,
+    "away_pts": 105,
     "published": false
    }
   ],
@@ -8684,8 +8684,8 @@
     "implied_prob": 0.7063,
     "blended_prob": 0.7063,
     "edge": -0.042,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 2.0
    },
    {
     "player": "Klay Thompson",
@@ -8699,8 +8699,8 @@
     "implied_prob": 0.668,
     "blended_prob": 0.668,
     "edge": -0.1451,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 2.0
    },
    {
     "player": "Jared McCain",
@@ -8714,8 +8714,8 @@
     "implied_prob": 0.6481,
     "blended_prob": 0.6481,
     "edge": 0.0933,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Oso Ighodaro",
@@ -8729,8 +8729,8 @@
     "implied_prob": 0.5678,
     "blended_prob": 0.5678,
     "edge": 0.0408,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 6.0
    },
    {
     "player": "Egor Demin",
@@ -8744,8 +8744,8 @@
     "implied_prob": 0.5539,
     "blended_prob": 0.5539,
     "edge": -0.0253,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 27.0
    }
   ],
   "parlay_withheld_price": {
@@ -8755,6 +8755,133 @@
    "blended_prob": 0.09617,
    "fair_prob": 0.09617,
    "breakeven_prob": 0.10709
+  }
+ },
+ "2026-12-21": {
+  "date": "2026-12-21",
+  "generated": "2026-12-21T19:34:23",
+  "ats": [
+   {
+    "event": "401910168",
+    "game": "DEN @ LAC",
+    "home": "LAC",
+    "away": "DEN",
+    "start_time": "2026-12-22T03:30Z",
+    "home_spread": 10.5,
+    "book": "DraftKings",
+    "pred_margin": -2.82,
+    "edge": 7.68,
+    "pick": "home",
+    "pick_label": "LAC +10.5",
+    "outcome": null,
+    "home_pts": null,
+    "away_pts": null,
+    "published": false
+   },
+   {
+    "event": "401910167",
+    "game": "IND @ LAL",
+    "home": "LAL",
+    "away": "IND",
+    "start_time": "2026-12-22T03:00Z",
+    "home_spread": -9.5,
+    "book": "DraftKings",
+    "pred_margin": 7.06,
+    "edge": 2.44,
+    "pick": "away",
+    "pick_label": "IND +9.5",
+    "outcome": null,
+    "home_pts": null,
+    "away_pts": null,
+    "published": true
+   }
+  ],
+  "ats_rule": "published when the model and the line differ by 2-6 points",
+  "parlay": [
+   {
+    "player": "Matisse Thybulle",
+    "stat_type": "3-PT Made",
+    "line": 1.5,
+    "side": "under",
+    "american_odds": -192,
+    "game": "IND @ LAL",
+    "start_time": "2026-12-22T03:10:00.000Z",
+    "model_prob": 0.6971,
+    "implied_prob": 0.6449,
+    "blended_prob": 0.6549,
+    "edge": 0.0522,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Kelly Oubre Jr.",
+    "stat_type": "Assists",
+    "line": 1.5,
+    "side": "under",
+    "american_odds": -180,
+    "game": "IND @ LAL",
+    "start_time": "2026-12-22T03:10:00.000Z",
+    "model_prob": 0.6943,
+    "implied_prob": 0.6317,
+    "blended_prob": 0.6437,
+    "edge": 0.0626,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Nikola Jokic",
+    "stat_type": "Rebounds",
+    "line": 11.5,
+    "side": "under",
+    "american_odds": -146,
+    "game": "DEN @ LAC",
+    "start_time": "2026-12-22T03:40:00.000Z",
+    "model_prob": 0.6543,
+    "implied_prob": 0.5845,
+    "blended_prob": 0.5979,
+    "edge": 0.0698,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Max Strus",
+    "stat_type": "Pts+Rebs+Asts",
+    "line": 18.5,
+    "side": "under",
+    "american_odds": -118,
+    "game": "DEN @ LAC",
+    "start_time": "2026-12-22T03:40:00.000Z",
+    "model_prob": 0.7143,
+    "implied_prob": 0.5354,
+    "blended_prob": 0.5697,
+    "edge": 0.1789,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Brandon Ingram",
+    "stat_type": "Points",
+    "line": 19.5,
+    "side": "under",
+    "american_odds": -115,
+    "game": "DEN @ LAC",
+    "start_time": "2026-12-22T03:40:00.000Z",
+    "model_prob": 0.5729,
+    "implied_prob": 0.5292,
+    "blended_prob": 0.5376,
+    "edge": 0.0437,
+    "outcome": null,
+    "actual": null
+   }
+  ],
+  "parlay_rule": "band",
+  "parlay_price": {
+   "decimal": 13.768,
+   "american": 1277,
+   "model_prob": 0.12959,
+   "blended_prob": 0.0772,
+   "fair_prob": 0.06747,
+   "breakeven_prob": 0.07263
   }
  }
 }
