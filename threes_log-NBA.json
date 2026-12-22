@@ -5993,8 +5993,8 @@
    "away_odds": 320,
    "home_prob": 0.7711
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "home_odds": -420,
    "away_odds": 320,
@@ -6023,7 +6023,7 @@
    "away_odds": 184,
    "home_prob": 0.6613
   },
-  "last_seen": "2026-12-22T00:49:29"
+  "last_seen": "2026-12-22T17:55:51"
  },
  "DET @ OKC|2026-12-23T01:10": {
   "label": "DET @ OKC",
@@ -6042,10 +6042,56 @@
   "outcome": null,
   "winner": null,
   "last": {
-   "home_odds": -136,
-   "away_odds": 116,
-   "home_prob": 0.5545
+   "home_odds": -110,
+   "away_odds": -106,
+   "home_prob": 0.5045
   },
-  "last_seen": "2026-12-22T00:49:29"
+  "last_seen": "2026-12-22T17:55:51"
+ },
+ "SAS @ BKN|2026-12-24T00:40": {
+  "label": "SAS @ BKN",
+  "home_name": "Brooklyn Nets",
+  "away_name": "San Antonio Spurs",
+  "start_time": "2026-12-24T00:40:00.000Z",
+  "luck_home": 2.15,
+  "luck_away": -1.3,
+  "bet": "away",
+  "first_seen": "2026-12-22T17:55:51",
+  "first": {
+   "home_odds": 420,
+   "away_odds": -560,
+   "home_prob": 0.1848
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": 420,
+   "away_odds": -560,
+   "home_prob": 0.1848
+  },
+  "last_seen": "2026-12-22T17:55:51"
+ },
+ "POR @ BOS|2026-12-24T00:40": {
+  "label": "POR @ BOS",
+  "home_name": "Boston Celtics",
+  "away_name": "Portland Trail Blazers",
+  "start_time": "2026-12-24T00:40:00.000Z",
+  "luck_home": 3.65,
+  "luck_away": 0.48,
+  "bet": "away",
+  "first_seen": "2026-12-22T17:55:51",
+  "first": {
+   "home_odds": -430,
+   "away_odds": 340,
+   "home_prob": 0.7812
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -430,
+   "away_odds": 340,
+   "home_prob": 0.7812
+  },
+  "last_seen": "2026-12-22T17:55:51"
  }
 }
