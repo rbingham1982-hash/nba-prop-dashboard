@@ -5790,8 +5790,8 @@
     "edge": -5.39,
     "pick": "away",
     "pick_label": "NE +10.5",
-    "outcome": null,
-    "result": null
+    "outcome": "win",
+    "result": -3.0
    }
   ],
   "parlay": [],
@@ -5804,8 +5804,8 @@
     "fair_prob": 0.5998,
     "blended_prob": 0.6303,
     "edge": 0.0306,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 2.0
    },
    {
     "player": "Jonah Coleman",
@@ -5815,8 +5815,8 @@
     "fair_prob": 0.5554,
     "blended_prob": 0.5539,
     "edge": -0.0016,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Javonte Williams",
@@ -5826,8 +5826,8 @@
     "fair_prob": 0.593,
     "blended_prob": 0.5431,
     "edge": -0.0499,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Derrick Henry",
@@ -5837,8 +5837,8 @@
     "fair_prob": 0.5294,
     "blended_prob": 0.5377,
     "edge": 0.0083,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Jonathan Taylor",
@@ -5848,8 +5848,8 @@
     "fair_prob": 0.6126,
     "blended_prob": 0.5377,
     "edge": -0.0749,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "James Cook",
@@ -5859,8 +5859,8 @@
     "fair_prob": 0.6467,
     "blended_prob": 0.5352,
     "edge": -0.1115,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Chuba Hubbard",
@@ -5870,8 +5870,8 @@
     "fair_prob": 0.6838,
     "blended_prob": 0.5338,
     "edge": -0.15,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 2.0
    },
    {
     "player": "Josh Jacobs",
@@ -5881,8 +5881,8 @@
     "fair_prob": 0.6063,
     "blended_prob": 0.5081,
     "edge": -0.0982,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Bhayshul Tuten",
@@ -5892,8 +5892,8 @@
     "fair_prob": 0.3913,
     "blended_prob": 0.5032,
     "edge": 0.1119,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "D'Andre Swift",
@@ -5903,8 +5903,8 @@
     "fair_prob": 0.5131,
     "blended_prob": 0.4836,
     "edge": -0.0295,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    }
   ],
   "receivers_rule": "edge",
@@ -5918,8 +5918,8 @@
     "fair_prob": 0.5554,
     "blended_prob": 0.2129,
     "edge": -0.3425,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Ja'Marr Chase",
@@ -5930,8 +5930,8 @@
     "fair_prob": 0.5788,
     "blended_prob": 0.3295,
     "edge": -0.2493,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Matthew Golden",
@@ -5942,8 +5942,8 @@
     "fair_prob": 0.5214,
     "blended_prob": 0.2939,
     "edge": -0.2275,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Tory Horton",
@@ -5954,8 +5954,8 @@
     "fair_prob": 0.0565,
     "blended_prob": 0.2365,
     "edge": 0.18,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Efton Chism III",
@@ -5966,7 +5966,7 @@
     "fair_prob": 0.0283,
     "blended_prob": 0.1959,
     "edge": 0.1677,
-    "outcome": null,
+    "outcome": "dnp",
     "actual": null
    }
   ],
@@ -5979,9 +5979,9 @@
     "wind_mph": 17.8,
     "expected_adj": -6.92,
     "gameday": "2026-12-21",
-    "outcome": null,
-    "actual_total": null,
-    "residual": null
+    "outcome": "over",
+    "actual_total": 43.0,
+    "residual": 5.5
    },
    {
     "game": "MIA @ GB",
@@ -6029,8 +6029,8 @@
      "games": 13,
      "tilt": 0.0
     },
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "CJ Daniels",
@@ -6050,8 +6050,8 @@
      "games": 13,
      "tilt": 0.262
     },
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Ty Johnson",
@@ -6071,8 +6071,8 @@
      "games": 13,
      "tilt": 0.342
     },
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 0.0
    },
    {
     "player": "Audric Estime",
@@ -6092,8 +6092,8 @@
      "games": 13,
      "tilt": 0.252
     },
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 16.0
    },
    {
     "player": "Joe Milton III",
@@ -6113,8 +6113,8 @@
      "games": 13,
      "tilt": 0.232
     },
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 235.0
    }
   ],
   "parlay_withheld_price": {
@@ -6184,6 +6184,6 @@
    "breakeven": 0.3963,
    "frozen_at": "2026-12-18T16:56:45"
   },
-  "graded": false
+  "graded": true
  }
 }

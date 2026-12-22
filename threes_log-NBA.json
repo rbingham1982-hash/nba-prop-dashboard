@@ -6001,5 +6001,51 @@
    "home_prob": 0.7723
   },
   "last_seen": "2026-12-21T19:34:21"
+ },
+ "MIA @ BOS|2026-12-25T19:30": {
+  "label": "MIA @ BOS",
+  "home_name": "Boston Celtics",
+  "away_name": "Miami Heat",
+  "start_time": "2026-12-25T19:30:00.000Z",
+  "luck_home": 3.65,
+  "luck_away": -0.52,
+  "bet": "away",
+  "first_seen": "2026-12-22T00:49:29",
+  "first": {
+   "home_odds": -220,
+   "away_odds": 184,
+   "home_prob": 0.6613
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -220,
+   "away_odds": 184,
+   "home_prob": 0.6613
+  },
+  "last_seen": "2026-12-22T00:49:29"
+ },
+ "DET @ OKC|2026-12-23T01:10": {
+  "label": "DET @ OKC",
+  "home_name": "Oklahoma City Thunder",
+  "away_name": "Detroit Pistons",
+  "start_time": "2026-12-23T01:10:00.000Z",
+  "luck_home": -0.38,
+  "luck_away": 2.17,
+  "bet": "home",
+  "first_seen": "2026-12-22T00:49:29",
+  "first": {
+   "home_odds": -136,
+   "away_odds": 116,
+   "home_prob": 0.5545
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -136,
+   "away_odds": 116,
+   "home_prob": 0.5545
+  },
+  "last_seen": "2026-12-22T00:49:29"
  }
 }

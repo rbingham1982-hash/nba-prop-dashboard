@@ -8773,9 +8773,9 @@
     "edge": 7.68,
     "pick": "home",
     "pick_label": "LAC +10.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 88,
+    "away_pts": 126,
     "published": false
    },
    {
@@ -8790,9 +8790,9 @@
     "edge": 2.44,
     "pick": "away",
     "pick_label": "IND +9.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 109,
+    "away_pts": 108,
     "published": true
    }
   ],
@@ -8810,8 +8810,8 @@
     "implied_prob": 0.6449,
     "blended_prob": 0.6549,
     "edge": 0.0522,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Kelly Oubre Jr.",
@@ -8825,8 +8825,8 @@
     "implied_prob": 0.6317,
     "blended_prob": 0.6437,
     "edge": 0.0626,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 0.0
    },
    {
     "player": "Nikola Jokic",
@@ -8840,8 +8840,8 @@
     "implied_prob": 0.5845,
     "blended_prob": 0.5979,
     "edge": 0.0698,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 8.0
    },
    {
     "player": "Max Strus",
@@ -8855,8 +8855,8 @@
     "implied_prob": 0.5354,
     "blended_prob": 0.5697,
     "edge": 0.1789,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 10.0
    },
    {
     "player": "Brandon Ingram",
@@ -8870,8 +8870,8 @@
     "implied_prob": 0.5292,
     "blended_prob": 0.5376,
     "edge": 0.0437,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 6.0
    }
   ],
   "parlay_rule": "band",
