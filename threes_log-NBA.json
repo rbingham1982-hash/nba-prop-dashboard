@@ -6020,10 +6020,10 @@
   "winner": null,
   "last": {
    "home_odds": -220,
-   "away_odds": 184,
-   "home_prob": 0.6613
+   "away_odds": 188,
+   "home_prob": 0.6644
   },
-  "last_seen": "2026-12-22T17:55:51"
+  "last_seen": "2026-12-23T00:10:31"
  },
  "DET @ OKC|2026-12-23T01:10": {
   "label": "DET @ OKC",
@@ -6039,8 +6039,8 @@
    "away_odds": 116,
    "home_prob": 0.5545
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "home_odds": -110,
    "away_odds": -106,
@@ -6065,11 +6065,11 @@
   "outcome": null,
   "winner": null,
   "last": {
-   "home_odds": 420,
-   "away_odds": -560,
-   "home_prob": 0.1848
+   "home_odds": 390,
+   "away_odds": -510,
+   "home_prob": 0.1962
   },
-  "last_seen": "2026-12-22T17:55:51"
+  "last_seen": "2026-12-23T00:10:31"
  },
  "POR @ BOS|2026-12-24T00:40": {
   "label": "POR @ BOS",
@@ -6092,6 +6092,75 @@
    "away_odds": 340,
    "home_prob": 0.7812
   },
-  "last_seen": "2026-12-22T17:55:51"
+  "last_seen": "2026-12-23T00:10:31"
+ },
+ "MIN @ MIL|2026-12-24T01:10": {
+  "label": "MIN @ MIL",
+  "home_name": "Milwaukee Bucks",
+  "away_name": "Minnesota Timberwolves",
+  "start_time": "2026-12-24T01:10:00.000Z",
+  "luck_home": -1.29,
+  "luck_away": 1.4,
+  "bet": "home",
+  "first_seen": "2026-12-23T00:10:31",
+  "first": {
+   "home_odds": 360,
+   "away_odds": -460,
+   "home_prob": 0.2093
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": 360,
+   "away_odds": -460,
+   "home_prob": 0.2093
+  },
+  "last_seen": "2026-12-23T00:10:31"
+ },
+ "DET @ ATL|2026-12-24T00:10": {
+  "label": "DET @ ATL",
+  "home_name": "Atlanta Hawks",
+  "away_name": "Detroit Pistons",
+  "start_time": "2026-12-24T00:10:00.000Z",
+  "luck_home": -1.42,
+  "luck_away": 3.14,
+  "bet": "home",
+  "first_seen": "2026-12-23T00:10:31",
+  "first": {
+   "home_odds": -116,
+   "away_odds": -102,
+   "home_prob": 0.5154
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -116,
+   "away_odds": -102,
+   "home_prob": 0.5154
+  },
+  "last_seen": "2026-12-23T00:10:31"
+ },
+ "CLE @ WAS|2026-12-24T00:10": {
+  "label": "CLE @ WAS",
+  "home_name": "Washington Wizards",
+  "away_name": "Cleveland Cavaliers",
+  "start_time": "2026-12-24T00:10:00.000Z",
+  "luck_home": -0.14,
+  "luck_away": 2.9,
+  "bet": "home",
+  "first_seen": "2026-12-23T00:10:31",
+  "first": {
+   "home_odds": 240,
+   "away_odds": -295,
+   "home_prob": 0.2825
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": 240,
+   "away_odds": -295,
+   "home_prob": 0.2825
+  },
+  "last_seen": "2026-12-23T00:10:31"
  }
 }

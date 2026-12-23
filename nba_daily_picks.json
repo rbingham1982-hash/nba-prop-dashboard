@@ -8900,9 +8900,9 @@
     "edge": 3.87,
     "pick": "home",
     "pick_label": "GSW +3.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 118,
+    "away_pts": 128,
     "published": true
    },
    {
@@ -8917,9 +8917,9 @@
     "edge": 3.68,
     "pick": "away",
     "pick_label": "TOR -1.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 109,
+    "away_pts": 102,
     "published": true
    },
    {
@@ -8934,9 +8934,9 @@
     "edge": 1.02,
     "pick": "away",
     "pick_label": "DET +1.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 117,
+    "away_pts": 127,
     "published": false
    }
   ],
@@ -8956,8 +8956,8 @@
     "implied_prob": 0.6876,
     "blended_prob": 0.6876,
     "edge": -0.0376,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 2.0
    },
    {
     "player": "Isaiah Joe",
@@ -8971,8 +8971,8 @@
     "implied_prob": 0.6384,
     "blended_prob": 0.6384,
     "edge": 0.0245,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 0.0
    },
    {
     "player": "Gui Santos",
@@ -8986,8 +8986,8 @@
     "implied_prob": 0.6356,
     "blended_prob": 0.6356,
     "edge": 0.103,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 3.0
    },
    {
     "player": "Bennett Stirtz",
@@ -9001,8 +9001,8 @@
     "implied_prob": 0.5678,
     "blended_prob": 0.5678,
     "edge": 0.0222,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 5.0
    },
    {
     "player": "Kevin Huerter",
@@ -9016,8 +9016,8 @@
     "implied_prob": 0.5539,
     "blended_prob": 0.5539,
     "edge": -0.0739,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 13.0
    }
   ],
   "parlay_withheld_price": {
