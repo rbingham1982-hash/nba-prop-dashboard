@@ -105950,5 +105950,71 @@
   "logged_at": "2026-12-23T17:49:52",
   "outcome": null,
   "actual": null
+ },
+ "xavier hutchinson|Receiving Yards|30.5|35610172": {
+  "player": "Xavier Hutchinson",
+  "stat": "Receiving Yards",
+  "line": 30.5,
+  "side": "under",
+  "american_odds": -113,
+  "fair_prob": 0.525,
+  "med5": 24.0,
+  "last5": [
+   13.0,
+   11.0,
+   83.0,
+   47.0,
+   24.0
+  ],
+  "game": "HOU @ PHI",
+  "start_time": "2026-12-25T01:15:00.000Z",
+  "game_day": "2026-12-24",
+  "logged_at": "2026-12-23T21:45:26",
+  "outcome": null,
+  "actual": null
+ },
+ "justin jefferson|Receiving Yards|79.5|36441767": {
+  "player": "Justin Jefferson",
+  "stat": "Receiving Yards",
+  "line": 79.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 74.0,
+  "last5": [
+   74.0,
+   0.0,
+   219.0,
+   83.0,
+   54.0
+  ],
+  "game": "WAS @ MIN",
+  "start_time": "2026-12-27T01:00:00.000Z",
+  "game_day": "2026-12-26",
+  "logged_at": "2026-12-23T21:45:26",
+  "outcome": null,
+  "actual": null
+ },
+ "chris bell|Receiving Yards|30.5|36441768": {
+  "player": "Chris Bell",
+  "stat": "Receiving Yards",
+  "line": 30.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 24.0,
+  "last5": [
+   8.0,
+   24.0,
+   33.0,
+   36.0,
+   19.0
+  ],
+  "game": "LAC @ MIA",
+  "start_time": "2026-12-27T18:00:00.000Z",
+  "game_day": "2026-12-27",
+  "logged_at": "2026-12-23T21:45:26",
+  "outcome": null,
+  "actual": null
  }
 }
