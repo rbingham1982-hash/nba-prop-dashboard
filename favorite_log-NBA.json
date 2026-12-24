@@ -13341,7 +13341,7 @@
    "home_odds": -225,
    "away_odds": 188
   },
-  "last_seen": "2026-12-23T21:46:10"
+  "last_seen": "2026-12-24T00:16:44"
  },
  "PHI @ LAL|2026-12-25T22:00": {
   "label": "PHI @ LAL",
@@ -13360,12 +13360,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.7002,
-   "odds": -270,
-   "home_odds": -270,
-   "away_odds": 220
+   "fav_prob": 0.5742,
+   "odds": -148,
+   "home_odds": -148,
+   "away_odds": 126
   },
-  "last_seen": "2026-12-23T21:46:10"
+  "last_seen": "2026-12-24T00:16:44"
  },
  "SAS @ BKN|2026-12-24T00:40": {
   "label": "SAS @ BKN",
@@ -13380,8 +13380,8 @@
    "home_odds": 420,
    "away_odds": -560
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "fav": "away",
    "fav_prob": 0.8038,
@@ -13404,8 +13404,8 @@
    "home_odds": -430,
    "away_odds": 340
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "fav": "home",
    "fav_prob": 0.7907,
@@ -13548,8 +13548,8 @@
    "home_odds": -340,
    "away_odds": 275
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "fav": "home",
    "fav_prob": 0.7502,
@@ -13572,8 +13572,8 @@
    "home_odds": -320,
    "away_odds": 260
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "fav": "home",
    "fav_prob": 0.7402,
@@ -13596,8 +13596,8 @@
    "home_odds": 360,
    "away_odds": -460
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "fav": "away",
    "fav_prob": 0.8152,
@@ -13620,8 +13620,8 @@
    "home_odds": 240,
    "away_odds": -295
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "fav": "away",
    "fav_prob": 0.7654,
@@ -13644,8 +13644,8 @@
    "home_odds": -270,
    "away_odds": 220
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "fav": "home",
    "fav_prob": 0.6901,
@@ -13668,8 +13668,8 @@
    "home_odds": 200,
    "away_odds": -245
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "fav": "away",
    "fav_prob": 0.6644,
@@ -13894,5 +13894,29 @@
    "away_odds": 350
   },
   "last_seen": "2026-12-23T21:46:10"
+ },
+ "OKC @ BOS|2026-12-24T06:55": {
+  "label": "OKC @ BOS",
+  "home_name": "BOS Celtics",
+  "away_name": "OKC Thunder",
+  "start_time": "2026-12-24T06:55:00.000Z",
+  "first_seen": "2026-12-24T00:16:44",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.6598,
+   "odds": -255,
+   "home_odds": 170,
+   "away_odds": -255
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.6598,
+   "odds": -255,
+   "home_odds": 170,
+   "away_odds": -255
+  },
+  "last_seen": "2026-12-24T00:16:44"
  }
 }

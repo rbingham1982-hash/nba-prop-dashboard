@@ -9045,9 +9045,9 @@
     "edge": 7.61,
     "pick": "home",
     "pick_label": "WAS +10.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 112,
+    "away_pts": 125,
     "published": false
    },
    {
@@ -9062,9 +9062,9 @@
     "edge": 4.73,
     "pick": "away",
     "pick_label": "OKC -2.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 98,
+    "away_pts": 108,
     "published": true
    },
    {
@@ -9079,9 +9079,9 @@
     "edge": 3.66,
     "pick": "away",
     "pick_label": "POR +10.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 107,
+    "away_pts": 104,
     "published": true
    },
    {
@@ -9096,9 +9096,9 @@
     "edge": 3.16,
     "pick": "away",
     "pick_label": "DET +2.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 129,
+    "away_pts": 102,
     "published": true
    },
    {
@@ -9113,9 +9113,9 @@
     "edge": 2.58,
     "pick": "away",
     "pick_label": "TOR +6.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 141,
+    "away_pts": 104,
     "published": false
    },
    {
@@ -9130,9 +9130,9 @@
     "edge": 2.18,
     "pick": "away",
     "pick_label": "DAL -7.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 111,
+    "away_pts": 117,
     "published": false
    },
    {
@@ -9147,9 +9147,9 @@
     "edge": 1.64,
     "pick": "away",
     "pick_label": "CHI +8.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 110,
+    "away_pts": 143,
     "published": false
    },
    {
@@ -9164,9 +9164,9 @@
     "edge": 1.6,
     "pick": "home",
     "pick_label": "ORL -3.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 114,
+    "away_pts": 129,
     "published": false
    },
    {
@@ -9181,9 +9181,9 @@
     "edge": 1.36,
     "pick": "away",
     "pick_label": "HOU -5.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 97,
+    "away_pts": 124,
     "published": false
    },
    {
@@ -9198,9 +9198,9 @@
     "edge": 1.05,
     "pick": "home",
     "pick_label": "LAC +4.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 114,
+    "away_pts": 109,
     "published": false
    },
    {
@@ -9215,9 +9215,9 @@
     "edge": 1.02,
     "pick": "home",
     "pick_label": "PHX -1.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 82,
+    "away_pts": 111,
     "published": false
    },
    {
@@ -9232,9 +9232,9 @@
     "edge": 0.77,
     "pick": "home",
     "pick_label": "LAL -3.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 110,
+    "away_pts": 132,
     "published": false
    },
    {
@@ -9249,9 +9249,9 @@
     "edge": 0.73,
     "pick": "home",
     "pick_label": "BKN +11.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 90,
+    "away_pts": 94,
     "published": false
    },
    {
@@ -9266,9 +9266,9 @@
     "edge": 0.22,
     "pick": "away",
     "pick_label": "MIN -11.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 96,
+    "away_pts": 104,
     "published": false
    },
    {
@@ -9283,9 +9283,9 @@
     "edge": 0.14,
     "pick": "away",
     "pick_label": "UTA +8.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 114,
+    "away_pts": 127,
     "published": false
    }
   ],
@@ -9305,8 +9305,8 @@
     "implied_prob": 0.6994,
     "blended_prob": 0.6994,
     "edge": -0.0094,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Kobe Sanders",
@@ -9320,8 +9320,8 @@
     "implied_prob": 0.6646,
     "blended_prob": 0.6646,
     "edge": 0.2468,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 0.0
    },
    {
     "player": "Bilal Coulibaly",
@@ -9335,8 +9335,8 @@
     "implied_prob": 0.6297,
     "blended_prob": 0.6297,
     "edge": 0.2032,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 6.0
    },
    {
     "player": "Sam Hauser",
@@ -9350,8 +9350,8 @@
     "implied_prob": 0.5678,
     "blended_prob": 0.5678,
     "edge": -0.1107,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 0.0
    },
    {
     "player": "Carter Bryant",
@@ -9365,8 +9365,8 @@
     "implied_prob": 0.5581,
     "blended_prob": 0.5581,
     "edge": 0.0005,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 9.0
    }
   ],
   "parlay_withheld_price": {
