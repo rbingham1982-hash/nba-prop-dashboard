@@ -9377,5 +9377,133 @@
    "fair_prob": 0.09275,
    "breakeven_prob": 0.10132
   }
+ },
+ "2026-12-25": {
+  "date": "2026-12-25",
+  "generated": "2026-12-25T17:30:44",
+  "ats": [
+   {
+    "event": "401909101",
+    "game": "DEN @ GSW",
+    "home": "GSW",
+    "away": "DEN",
+    "start_time": "2026-12-26T03:30Z",
+    "home_spread": 4.5,
+    "book": "DraftKings",
+    "pred_margin": -0.98,
+    "edge": 3.52,
+    "pick": "home",
+    "pick_label": "GSW +4.5",
+    "outcome": null,
+    "home_pts": null,
+    "away_pts": null,
+    "published": true
+   },
+   {
+    "event": "401909100",
+    "game": "OKC @ MIN",
+    "home": "MIN",
+    "away": "OKC",
+    "start_time": "2026-12-26T01:00Z",
+    "home_spread": -4.5,
+    "book": "DraftKings",
+    "pred_margin": 3.59,
+    "edge": 0.91,
+    "pick": "away",
+    "pick_label": "OKC +4.5",
+    "outcome": null,
+    "home_pts": null,
+    "away_pts": null,
+    "published": false
+   }
+  ],
+  "ats_rule": "published when the model and the line differ by 2-6 points",
+  "parlay": [],
+  "parlay_rule": "market",
+  "parlay_withheld": [
+   {
+    "player": "Gui Santos",
+    "stat_type": "3-PT Made",
+    "line": 0.5,
+    "side": "over",
+    "american_odds": -230,
+    "game": "DEN @ GSW",
+    "start_time": "2026-12-26T03:40:00.000Z",
+    "model_prob": 0.6386,
+    "implied_prob": 0.6263,
+    "blended_prob": 0.6263,
+    "edge": 0.0123,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Jaden McDaniels",
+    "stat_type": "Assists",
+    "line": 4.5,
+    "side": "under",
+    "american_odds": -172,
+    "game": "OKC @ MIN",
+    "start_time": "2026-12-26T01:10:00.000Z",
+    "model_prob": 0.66,
+    "implied_prob": 0.6217,
+    "blended_prob": 0.6217,
+    "edge": 0.0383,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Shai Gilgeous-Alexander",
+    "stat_type": "Rebounds",
+    "line": 4.5,
+    "side": "under",
+    "american_odds": -170,
+    "game": "OKC @ MIN",
+    "start_time": "2026-12-26T01:10:00.000Z",
+    "model_prob": 0.5171,
+    "implied_prob": 0.6186,
+    "blended_prob": 0.6186,
+    "edge": -0.1015,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Kris Dunn",
+    "stat_type": "Points",
+    "line": 6.5,
+    "side": "under",
+    "american_odds": -136,
+    "game": "DEN @ GSW",
+    "start_time": "2026-12-26T03:40:00.000Z",
+    "model_prob": 0.6929,
+    "implied_prob": 0.5629,
+    "blended_prob": 0.5629,
+    "edge": 0.13,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Brandin Podziemski",
+    "stat_type": "Pts+Rebs+Asts",
+    "line": 25.5,
+    "side": "under",
+    "american_odds": -125,
+    "game": "DEN @ GSW",
+    "start_time": "2026-12-26T03:40:00.000Z",
+    "model_prob": 0.4171,
+    "implied_prob": 0.5442,
+    "blended_prob": 0.5442,
+    "edge": -0.1271,
+    "outcome": null,
+    "actual": null
+   }
+  ],
+  "parlay_withheld_price": {
+   "decimal": 11.256,
+   "american": 1026,
+   "model_prob": 0.06299,
+   "blended_prob": 0.07378,
+   "fair_prob": 0.07378,
+   "breakeven_prob": 0.08884
+  }
  }
 }

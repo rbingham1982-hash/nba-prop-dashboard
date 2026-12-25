@@ -6437,9 +6437,9 @@
     "wind_mph": 14.4,
     "expected_adj": -5.6,
     "gameday": "2026-12-25",
-    "outcome": null,
-    "actual_total": null,
-    "residual": null
+    "outcome": "under",
+    "actual_total": 40.0,
+    "residual": -7.5
    },
    {
     "game": "TB @ ATL",
@@ -6646,6 +6646,7 @@
    "fair_prob": 0.3,
    "breakeven": 0.3252,
    "frozen_at": "2026-12-25T00:17:04"
-  }
+  },
+  "graded": false
  }
 }
