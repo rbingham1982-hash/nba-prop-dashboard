@@ -13308,7 +13308,7 @@
    "home_odds": -290,
    "away_odds": 185
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "home",
@@ -13341,7 +13341,7 @@
    "home_odds": -240,
    "away_odds": 198
   },
-  "last_seen": "2026-12-24T17:35:21"
+  "last_seen": "2026-12-24T21:27:06"
  },
  "PHI @ LAL|2026-12-25T22:00": {
   "label": "PHI @ LAL",
@@ -13359,13 +13359,13 @@
   "outcome": null,
   "winner": null,
   "last": {
-   "fav": "home",
-   "fav_prob": 0.5824,
-   "odds": -154,
-   "home_odds": -154,
-   "away_odds": 130
+   "fav": "away",
+   "fav_prob": 0.5089,
+   "odds": -112,
+   "home_odds": -104,
+   "away_odds": -112
   },
-  "last_seen": "2026-12-24T17:35:21"
+  "last_seen": "2026-12-24T21:27:06"
  },
  "SAS @ BKN|2026-12-24T00:40": {
   "label": "SAS @ BKN",
@@ -13941,7 +13941,7 @@
    "home_odds": -210,
    "away_odds": 176
   },
-  "last_seen": "2026-12-24T17:35:21"
+  "last_seen": "2026-12-24T21:27:06"
  },
  "MIA @ TOR|2026-12-24T23:47": {
   "label": "MIA @ TOR",
@@ -13966,5 +13966,29 @@
    "away_odds": -550
   },
   "last_seen": "2026-12-24T17:35:21"
+ },
+ "CHA @ DEN|2026-12-25T03:31": {
+  "label": "CHA @ DEN",
+  "home_name": "DEN Nuggets",
+  "away_name": "CHA Hornets",
+  "start_time": "2026-12-25T03:31:00.000Z",
+  "first_seen": "2026-12-24T21:27:06",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.7719,
+   "odds": -550,
+   "home_odds": -550,
+   "away_odds": 300
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.7719,
+   "odds": -550,
+   "home_odds": -550,
+   "away_odds": 300
+  },
+  "last_seen": "2026-12-24T21:27:06"
  }
 }
