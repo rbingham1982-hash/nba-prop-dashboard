@@ -1,129 +1,500 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "season": "2026-27",
  "prev": "2025-26",
- "updated": "2026-12-25T21:26",
+ "updated": "2026-12-26T00:03",
  "players": [
   {
-   "player": "Jalen Brunson",
-   "team": "NYK",
-   "opp": "SAS",
-   "game": "SAS @ NYK",
-   "start_time": "2026-12-25T17:00:00.000Z",
-   "games_cur": 29,
-   "games_prev": 74,
+   "player": "Deni Avdija",
+   "team": "POR",
+   "opp": "WAS",
+   "game": "POR @ WAS",
+   "start_time": "2026-12-26T18:10:00.000Z",
+   "games_cur": 28,
+   "games_prev": 66,
    "props": [
     {
      "stat": "Points",
-     "line": 24.5,
-     "over": -128,
-     "under": -104
+     "line": 23.5,
+     "over": -130,
+     "under": -102
     },
     {
      "stat": "Rebounds",
-     "line": 3.5,
-     "over": 140,
-     "under": -188
+     "line": 7.5,
+     "over": -136,
+     "under": 102
+    },
+    {
+     "stat": "Assists",
+     "line": 6.5,
+     "over": -106,
+     "under": -125
+    },
+    {
+     "stat": "3-PT Made",
+     "line": 1.5,
+     "over": -160,
+     "under": 120
+    },
+    {
+     "stat": "Pts+Rebs+Asts",
+     "line": 38.5,
+     "over": -120,
+     "under": -110
+    }
+   ],
+   "text": [
+    "Deni Avdija (POR) visits WAS tonight. This season (2026-27): 23.4 pts, 7.5 reb, 6.4 ast in 33.6 min over 28 games. Last season (2025-26): 24.2 pts, 6.9 reb, 6.7 ast over 66 games.",
+    "Points 23.5 (FanDuel over -130, under -102): over in 16 of 28 this season (latest first: 27, 12, 16, 22, 25); 38 of 66 last season (58%, avg 24.2).",
+    "Rebounds 7.5 (FanDuel over -136, under +102): over in 14 of 28 this season (latest first: 12, 6, 12, 10, 3); 23 of 66 last season (35%, avg 6.9).",
+    "Assists 6.5 (FanDuel over -106, under -125): over in 14 of 28 this season (latest first: 9, 6, 9, 7, 6); 35 of 66 last season (53%, avg 6.7).",
+    "3-PT Made 1.5 (FanDuel over -160, under +120): over in 17 of 28 this season (latest first: 1, 0, 2, 1, 1); 38 of 66 last season (58%, avg 1.9).",
+    "Pts+Rebs+Asts 38.5 (FanDuel over -120, under -110): over in 15 of 28 this season (latest first: 48, 24, 37, 39, 34); 32 of 66 last season (48%, avg 37.8).",
+    "Against WAS \u2014 this season (2026-27): none; last season (2025-26): 2 games, 18.5 pts (Jan 27: 17, Mar 29: 20)."
+   ]
+  },
+  {
+   "player": "Ja Morant",
+   "team": "POR",
+   "opp": "WAS",
+   "game": "POR @ WAS",
+   "start_time": "2026-12-26T18:10:00.000Z",
+   "games_cur": 14,
+   "games_prev": 20,
+   "props": [
+    {
+     "stat": "Points",
+     "line": 19.5,
+     "over": -112,
+     "under": -118
+    },
+    {
+     "stat": "Rebounds",
+     "line": 2.5,
+     "over": -174,
+     "under": 130
     },
     {
      "stat": "Assists",
      "line": 5.5,
+     "over": -130,
+     "under": -102
+    },
+    {
+     "stat": "3-PT Made",
+     "line": 1.5,
+     "over": 114,
+     "under": -152
+    },
+    {
+     "stat": "Pts+Rebs+Asts",
+     "line": 28.5,
+     "over": -114,
+     "under": -114
+    }
+   ],
+   "text": [
+    "Ja Morant (POR) visits WAS tonight. This season (2026-27): 18.2 pts, 2.9 reb, 5.4 ast in 29.8 min over 14 games. Last season (2025-26, with MEM): 19.4 pts, 3.2 reb, 8.1 ast over 20 games.",
+    "Points 19.5 (FanDuel over -112, under -118): over in 7 of 14 this season (latest first: 11, 31, 21, 21, 20); 9 of 20 last season (45%, avg 19.4).",
+    "Rebounds 2.5 (FanDuel over -174, under +130): over in 9 of 14 this season (latest first: 1, 3, 5, 7, 1); 14 of 20 last season (70%, avg 3.2).",
+    "Assists 5.5 (FanDuel over -130, under -102): over in 6 of 14 this season (latest first: 5, 7, 13, 4, 7); 16 of 20 last season (80%, avg 8.1).",
+    "3-PT Made 1.5 (FanDuel over +114, under -152): over in 7 of 14 this season (latest first: 1, 4, 1, 1, 2); 7 of 20 last season (35%, avg 1.0).",
+    "Pts+Rebs+Asts 28.5 (FanDuel over -114, under -114): over in 5 of 14 this season (latest first: 17, 41, 39, 32, 28); 14 of 20 last season (70%, avg 30.8).",
+    "Against WAS \u2014 this season (2026-27): none; last season (2025-26): 1 game, 21.0 pts (Dec 28: 21)."
+   ]
+  },
+  {
+   "player": "Toumani Camara",
+   "team": "POR",
+   "opp": "WAS",
+   "game": "POR @ WAS",
+   "start_time": "2026-12-26T18:10:00.000Z",
+   "games_cur": 30,
+   "games_prev": 82,
+   "props": [
+    {
+     "stat": "Points",
+     "line": 13.5,
+     "over": -104,
+     "under": -128
+    },
+    {
+     "stat": "Rebounds",
+     "line": 4.5,
+     "over": -122,
+     "under": -108
+    },
+    {
+     "stat": "Assists",
+     "line": 1.5,
      "over": -152,
      "under": 114
     },
     {
      "stat": "3-PT Made",
      "line": 2.5,
-     "over": 140,
-     "under": -188
+     "over": -158,
+     "under": 118
     },
     {
      "stat": "Pts+Rebs+Asts",
-     "line": 34.5,
-     "over": -112,
-     "under": -118
+     "line": 19.5,
+     "over": -128,
+     "under": -104
     }
    ],
    "text": [
-    "Jalen Brunson (NYK) hosts SAS tonight. This season (2026-27): 25.5 pts, 2.8 reb, 6.1 ast in 35.3 min over 29 games. Last season (2025-26): 26.0 pts, 3.3 reb, 6.8 ast over 74 games.",
-    "Points 24.5 (FanDuel over -128, under -104): over in 15 of 29 this season (latest first: 29, 28, 25, 17, 24); 47 of 74 last season (64%, avg 26.0).",
-    "Rebounds 3.5 (FanDuel over +140, under -188): over in 7 of 29 this season (latest first: 2, 1, 1, 3, 3); 31 of 74 last season (42%, avg 3.3).",
-    "Assists 5.5 (FanDuel over -152, under +114): over in 16 of 29 this season (latest first: 7, 4, 12, 3, 6); 44 of 74 last season (59%, avg 6.8).",
-    "3-PT Made 2.5 (FanDuel over +140, under -188): over in 12 of 29 this season (latest first: 2, 2, 1, 1, 2); 35 of 74 last season (47%, avg 2.6).",
-    "Pts+Rebs+Asts 34.5 (FanDuel over -112, under -118): over in 15 of 29 this season (latest first: 38, 33, 38, 23, 33); 46 of 74 last season (62%, avg 36.2).",
-    "Against SAS \u2014 this season (2026-27): none; last season (2025-26): 2 games, 26.5 pts (Dec 31: 29, Mar 1: 24)."
+    "Toumani Camara (POR) visits WAS tonight. This season (2026-27): 13.7 pts, 4.4 reb, 1.5 ast in 32.2 min over 30 games. Last season (2025-26): 13.4 pts, 5.1 reb, 2.5 ast over 82 games.",
+    "Points 13.5 (FanDuel over -104, under -128): over in 15 of 30 this season (latest first: 25, 13, 23, 18, 13); 41 of 82 last season (50%, avg 13.4).",
+    "Rebounds 4.5 (FanDuel over -122, under -108): over in 14 of 30 this season (latest first: 7, 5, 3, 6, 4); 45 of 82 last season (55%, avg 5.1).",
+    "Assists 1.5 (FanDuel over -152, under +114): over in 14 of 30 this season (latest first: 2, 1, 2, 0, 2); 59 of 82 last season (72%, avg 2.5).",
+    "3-PT Made 2.5 (FanDuel over -158, under +118): over in 18 of 30 this season (latest first: 6, 3, 7, 6, 3); 42 of 82 last season (51%, avg 2.7).",
+    "Pts+Rebs+Asts 19.5 (FanDuel over -128, under -104): over in 13 of 30 this season (latest first: 34, 19, 28, 24, 19); 51 of 82 last season (62%, avg 21.0).",
+    "Against WAS \u2014 this season (2026-27): none; last season (2025-26): 2 games, 19.5 pts (Jan 27: 16, Mar 29: 23)."
    ]
   },
   {
-   "player": "Karl-Anthony Towns",
-   "team": "NYK",
-   "opp": "SAS",
-   "game": "SAS @ NYK",
-   "start_time": "2026-12-25T17:00:00.000Z",
-   "games_cur": 28,
-   "games_prev": 75,
+   "player": "Jrue Holiday",
+   "team": "POR",
+   "opp": "WAS",
+   "game": "POR @ WAS",
+   "start_time": "2026-12-26T18:10:00.000Z",
+   "games_cur": 25,
+   "games_prev": 53,
    "props": [
     {
      "stat": "Points",
-     "line": 18.5,
-     "over": -122,
-     "under": -110
+     "line": 12.5,
+     "over": -130,
+     "under": -102
     },
     {
      "stat": "Rebounds",
-     "line": 12.5,
-     "over": -120,
-     "under": -110
+     "line": 3.5,
+     "over": -138,
+     "under": 104
     },
     {
      "stat": "Assists",
-     "line": 3.5,
-     "over": -125,
-     "under": -106
+     "line": 4.5,
+     "over": 102,
+     "under": -136
     },
     {
      "stat": "3-PT Made",
      "line": 1.5,
-     "over": 104,
-     "under": -138
+     "over": -182,
+     "under": 136
     },
     {
      "stat": "Pts+Rebs+Asts",
-     "line": 35.5,
+     "line": 21.5,
+     "over": -114,
+     "under": -114
+    }
+   ],
+   "text": [
+    "Jrue Holiday (POR) visits WAS tonight. This season (2026-27): 13.7 pts, 3.9 reb, 4.7 ast in 28.6 min over 25 games. Last season (2025-26): 16.3 pts, 4.6 reb, 6.1 ast over 53 games. That is 2.6 points a game down from last season, on 25 games.",
+    "Points 12.5 (FanDuel over -130, under -102): over in 12 of 25 this season (latest first: 15, 14, 9, 12, 10); 34 of 53 last season (64%, avg 16.3).",
+    "Rebounds 3.5 (FanDuel over -138, under +104): over in 14 of 25 this season (latest first: 2, 3, 9, 5, 3); 34 of 53 last season (64%, avg 4.6).",
+    "Assists 4.5 (FanDuel over +102, under -136): over in 15 of 25 this season (latest first: 5, 6, 6, 3, 8); 32 of 53 last season (60%, avg 6.1).",
+    "3-PT Made 1.5 (FanDuel over -182, under +136): over in 19 of 25 this season (latest first: 2, 3, 1, 2, 1); 35 of 53 last season (66%, avg 2.6).",
+    "Pts+Rebs+Asts 21.5 (FanDuel over -114, under -114): over in 13 of 25 this season (latest first: 22, 23, 24, 20, 21); 39 of 53 last season (74%, avg 27.0).",
+    "Against WAS \u2014 this season (2026-27): none; last season (2025-26): 2 games, 8.0 pts (Jan 27: 5, Mar 29: 11)."
+   ]
+  },
+  {
+   "player": "Scoot Henderson",
+   "team": "POR",
+   "opp": "WAS",
+   "game": "POR @ WAS",
+   "start_time": "2026-12-26T18:10:00.000Z",
+   "games_cur": 30,
+   "games_prev": 30,
+   "props": [
+    {
+     "stat": "Points",
+     "line": 12.5,
+     "over": -112,
+     "under": -118
+    },
+    {
+     "stat": "Rebounds",
+     "line": 2.5,
+     "over": -160,
+     "under": 120
+    },
+    {
+     "stat": "Assists",
+     "line": 2.5,
+     "over": -104,
+     "under": -128
+    },
+    {
+     "stat": "3-PT Made",
+     "line": 1.5,
+     "over": -138,
+     "under": 104
+    },
+    {
+     "stat": "Pts+Rebs+Asts",
+     "line": 18.5,
+     "over": -108,
+     "under": -122
+    }
+   ],
+   "text": [
+    "Scoot Henderson (POR) visits WAS tonight. This season (2026-27): 11.7 pts, 2.7 reb, 2.1 ast in 25.8 min over 30 games. Last season (2025-26): 14.2 pts, 2.7 reb, 3.7 ast over 30 games. That is 2.6 points a game down from last season, on 30 games.",
+    "Points 12.5 (FanDuel over -112, under -118): over in 11 of 30 this season (latest first: 7, 11, 18, 6, 11); 16 of 30 last season (53%, avg 14.2).",
+    "Rebounds 2.5 (FanDuel over -160, under +120): over in 16 of 30 this season (latest first: 4, 3, 3, 1, 4); 18 of 30 last season (60%, avg 2.7).",
+    "Assists 2.5 (FanDuel over -104, under -128): over in 11 of 30 this season (latest first: 4, 0, 3, 4, 2); 22 of 30 last season (73%, avg 3.7).",
+    "3-PT Made 1.5 (FanDuel over -138, under +104): over in 14 of 30 this season (latest first: 1, 3, 2, 2, 2); 16 of 30 last season (53%, avg 1.9).",
+    "Pts+Rebs+Asts 18.5 (FanDuel over -108, under -122): over in 8 of 30 this season (latest first: 15, 14, 24, 11, 17); 18 of 30 last season (60%, avg 20.6).",
+    "Against WAS \u2014 this season (2026-27): none; last season (2025-26): 1 game, 21.0 pts (Mar 29: 21)."
+   ]
+  },
+  {
+   "player": "Donovan Clingan",
+   "team": "POR",
+   "opp": "WAS",
+   "game": "POR @ WAS",
+   "start_time": "2026-12-26T18:10:00.000Z",
+   "games_cur": 30,
+   "games_prev": 77,
+   "props": [
+    {
+     "stat": "Points",
+     "line": 10.5,
+     "over": 102,
+     "under": -136
+    },
+    {
+     "stat": "Rebounds",
+     "line": 10.5,
+     "over": -140,
+     "under": 106
+    },
+    {
+     "stat": "Assists",
+     "line": 1.5,
+     "over": -192,
+     "under": 142
+    },
+    {
+     "stat": "Pts+Rebs+Asts",
+     "line": 23.5,
+     "over": -108,
+     "under": -122
+    }
+   ],
+   "text": [
+    "Donovan Clingan (POR) visits WAS tonight. This season (2026-27): 11.0 pts, 10.7 reb, 2.1 ast in 27.5 min over 30 games. Last season (2025-26): 12.1 pts, 11.6 reb, 2.1 ast over 77 games.",
+    "Points 10.5 (FanDuel over +102, under -136): over in 15 of 30 this season (latest first: 9, 13, 4, 9, 13); 43 of 77 last season (56%, avg 12.1).",
+    "Rebounds 10.5 (FanDuel over -140, under +106): over in 15 of 30 this season (latest first: 6, 8, 10, 9, 8); 46 of 77 last season (60%, avg 11.6).",
+    "Assists 1.5 (FanDuel over -192, under +142): over in 19 of 30 this season (latest first: 1, 0, 1, 3, 3); 45 of 77 last season (58%, avg 2.1).",
+    "Pts+Rebs+Asts 23.5 (FanDuel over -108, under -122): over in 13 of 30 this season (latest first: 16, 21, 15, 21, 24); 43 of 77 last season (56%, avg 25.8).",
+    "Against WAS \u2014 this season (2026-27): none; last season (2025-26): 2 games, 10.0 pts (Jan 27: 14, Mar 29: 6)."
+   ]
+  },
+  {
+   "player": "Sidy Cissoko",
+   "team": "POR",
+   "opp": "WAS",
+   "game": "POR @ WAS",
+   "start_time": "2026-12-26T18:10:00.000Z",
+   "games_cur": 30,
+   "games_prev": 75,
+   "props": [
+    {
+     "stat": "Points",
+     "line": 5.5,
+     "over": -136,
+     "under": 102
+    },
+    {
+     "stat": "Rebounds",
+     "line": 3.5,
+     "over": 140,
+     "under": -188
+    }
+   ],
+   "text": [
+    "Sidy Cissoko (POR) visits WAS tonight. This season (2026-27): 7.6 pts, 3.6 reb, 1.8 ast in 25.3 min over 30 games. Last season (2025-26): 5.1 pts, 2.2 reb, 1.5 ast over 75 games. That is 2.5 points a game up on last season, on 30 games.",
+    "Points 5.5 (FanDuel over -136, under +102): over in 16 of 30 this season (latest first: 11, 1, 2, 8, 9); 27 of 75 last season (36%, avg 5.1).",
+    "Rebounds 3.5 (FanDuel over +140, under -188): over in 16 of 30 this season (latest first: 1, 1, 2, 4, 5); 17 of 75 last season (23%, avg 2.2).",
+    "Against WAS \u2014 this season (2026-27): none; last season (2025-26): 2 games, 0.5 pts (Jan 27: 0, Mar 29: 1)."
+   ]
+  },
+  {
+   "player": "Anthony Davis",
+   "team": "WAS",
+   "opp": "POR",
+   "game": "POR @ WAS",
+   "start_time": "2026-12-26T18:10:00.000Z",
+   "games_cur": 26,
+   "games_prev": 20,
+   "props": [
+    {
+     "stat": "Points",
+     "line": 23.5,
+     "over": -114,
+     "under": -114
+    },
+    {
+     "stat": "Rebounds",
+     "line": 10.5,
+     "over": -146,
+     "under": 110
+    },
+    {
+     "stat": "Assists",
+     "line": 2.5,
+     "over": 102,
+     "under": -136
+    },
+    {
+     "stat": "Pts+Rebs+Asts",
+     "line": 37.5,
+     "over": -110,
+     "under": -120
+    }
+   ],
+   "text": [
+    "Anthony Davis (WAS) hosts POR tonight. This season (2026-27): 24.3 pts, 11.3 reb, 2.5 ast in 34.6 min over 26 games. Last season (2025-26, with DAL): 20.4 pts, 11.1 reb, 2.8 ast over 20 games. That is 4.0 points a game up on last season, on 26 games.",
+    "Points 23.5 (FanDuel over -114, under -114): over in 13 of 26 this season (latest first: 15, 23, 31, 25, 12); 10 of 20 last season (50%, avg 20.4).",
+    "Rebounds 10.5 (FanDuel over -146, under +110): over in 15 of 26 this season (latest first: 16, 9, 19, 13, 11); 12 of 20 last season (60%, avg 11.1).",
+    "Assists 2.5 (FanDuel over +102, under -136): over in 13 of 26 this season (latest first: 1, 3, 3, 1, 2); 11 of 20 last season (55%, avg 2.8).",
+    "Pts+Rebs+Asts 37.5 (FanDuel over -110, under -120): over in 12 of 26 this season (latest first: 32, 35, 53, 39, 25); 11 of 20 last season (55%, avg 34.2).",
+    "Against POR \u2014 this season (2026-27): none; last season (2025-26): none."
+   ]
+  },
+  {
+   "player": "AJ Dybantsa",
+   "team": "WAS",
+   "opp": "POR",
+   "game": "POR @ WAS",
+   "start_time": "2026-12-26T18:10:00.000Z",
+   "games_cur": 27,
+   "games_prev": 0,
+   "props": [
+    {
+     "stat": "Points",
+     "line": 17.5,
+     "over": -125,
+     "under": -106
+    },
+    {
+     "stat": "Rebounds",
+     "line": 6.5,
+     "over": -114,
+     "under": -114
+    },
+    {
+     "stat": "Assists",
+     "line": 3.5,
+     "over": 122,
+     "under": -162
+    },
+    {
+     "stat": "3-PT Made",
+     "line": 1.5,
+     "over": 194,
+     "under": -270
+    },
+    {
+     "stat": "Pts+Rebs+Asts",
+     "line": 27.5,
+     "over": -128,
+     "under": -104
+    }
+   ],
+   "text": [
+    "AJ Dybantsa (WAS) hosts POR tonight. This season (2026-27): 17.1 pts, 7.3 reb, 3.2 ast in 34.5 min over 27 games. No 2025-26 NBA games to compare against.",
+    "Points 17.5 (FanDuel over -125, under -106): over in 14 of 27 this season (latest first: 18, 23, 10, 18, 19).",
+    "Rebounds 6.5 (FanDuel over -114, under -114): over in 14 of 27 this season (latest first: 5, 6, 9, 6, 5).",
+    "Assists 3.5 (FanDuel over +122, under -162): over in 10 of 27 this season (latest first: 4, 5, 6, 2, 4).",
+    "3-PT Made 1.5 (FanDuel over +194, under -270): over in 8 of 27 this season (latest first: 1, 1, 0, 3, 1).",
+    "Pts+Rebs+Asts 27.5 (FanDuel over -128, under -104): over in 13 of 27 this season (latest first: 27, 34, 25, 26, 28).",
+    "Against POR \u2014 this season (2026-27): none; last season (2025-26): none."
+   ]
+  },
+  {
+   "player": "Trae Young",
+   "team": "WAS",
+   "opp": "POR",
+   "game": "POR @ WAS",
+   "start_time": "2026-12-26T18:10:00.000Z",
+   "games_cur": 31,
+   "games_prev": 15,
+   "props": [
+    {
+     "stat": "Points",
+     "line": 16.5,
+     "over": -130,
+     "under": -102
+    },
+    {
+     "stat": "Rebounds",
+     "line": 2.5,
+     "over": -102,
+     "under": -130
+    },
+    {
+     "stat": "Assists",
+     "line": 7.5,
+     "over": -104,
+     "under": -128
+    },
+    {
+     "stat": "3-PT Made",
+     "line": 1.5,
+     "over": -182,
+     "under": 136
+    },
+    {
+     "stat": "Pts+Rebs+Asts",
+     "line": 27.5,
      "over": -112,
      "under": -118
     }
    ],
    "text": [
-    "Karl-Anthony Towns (NYK) hosts SAS tonight. This season (2026-27): 21.4 pts, 13.5 reb, 4.1 ast in 33.0 min over 28 games. Last season (2025-26): 20.1 pts, 11.9 reb, 3.0 ast over 75 games.",
-    "Points 18.5 (FanDuel over -122, under -110): over in 21 of 28 this season (latest first: 22, 22, 23, 16, 17); 44 of 75 last season (59%, avg 20.1).",
-    "Rebounds 12.5 (FanDuel over -120, under -110): over in 17 of 28 this season (latest first: 15, 19, 15, 11, 13); 29 of 75 last season (39%, avg 11.9).",
-    "Assists 3.5 (FanDuel over -125, under -106): over in 16 of 28 this season (latest first: 3, 6, 4, 4, 2); 27 of 75 last season (36%, avg 3.0).",
-    "3-PT Made 1.5 (FanDuel over +104, under -138): over in 17 of 28 this season (latest first: 0, 2, 2, 1, 0); 32 of 75 last season (43%, avg 1.5).",
-    "Pts+Rebs+Asts 35.5 (FanDuel over -112, under -118): over in 18 of 28 this season (latest first: 40, 47, 42, 31, 32); 36 of 75 last season (48%, avg 34.9).",
-    "Against SAS \u2014 this season (2026-27): none; last season (2025-26): 2 games, 16.0 pts (Dec 31: 20, Mar 1: 12)."
+    "Trae Young (WAS) hosts POR tonight. This season (2026-27): 17.3 pts, 2.6 reb, 8.9 ast in 34.1 min over 31 games. Last season (2025-26): 17.9 pts, 2.0 reb, 8.0 ast over 15 games.",
+    "Points 16.5 (FanDuel over -130, under -102): over in 17 of 31 this season (latest first: 19, 12, 21, 13, 17); 8 of 15 last season (53%, avg 17.9).",
+    "Rebounds 2.5 (FanDuel over -102, under -130): over in 14 of 31 this season (latest first: 3, 4, 3, 2, 2); 5 of 15 last season (33%, avg 2.0).",
+    "Assists 7.5 (FanDuel over -104, under -128): over in 21 of 31 this season (latest first: 6, 11, 9, 10, 12); 7 of 15 last season (47%, avg 8.0).",
+    "3-PT Made 1.5 (FanDuel over -182, under +136): over in 21 of 31 this season (latest first: 2, 1, 5, 2, 0); 6 of 15 last season (40%, avg 1.8).",
+    "Pts+Rebs+Asts 27.5 (FanDuel over -112, under -118): over in 16 of 31 this season (latest first: 28, 27, 33, 25, 31); 9 of 15 last season (60%, avg 27.9).",
+    "Against POR \u2014 this season (2026-27): none; last season (2025-26): none."
    ]
   },
   {
-   "player": "OG Anunoby",
-   "team": "NYK",
-   "opp": "SAS",
-   "game": "SAS @ NYK",
-   "start_time": "2026-12-25T17:00:00.000Z",
-   "games_cur": 24,
-   "games_prev": 67,
+   "player": "Kyshawn George",
+   "team": "WAS",
+   "opp": "POR",
+   "game": "POR @ WAS",
+   "start_time": "2026-12-26T18:10:00.000Z",
+   "games_cur": 31,
+   "games_prev": 48,
    "props": [
     {
      "stat": "Points",
-     "line": 15.5,
-     "over": 100,
-     "under": -132
+     "line": 14.5,
+     "over": -114,
+     "under": -114
     },
     {
      "stat": "Rebounds",
-     "line": 5.5,
-     "over": 130,
-     "under": -174
+     "line": 4.5,
+     "over": -106,
+     "under": -125
+    },
+    {
+     "stat": "Assists",
+     "line": 3.5,
+     "over": -136,
+     "under": 102
     },
     {
      "stat": "3-PT Made",
@@ -133,140 +504,134 @@
     },
     {
      "stat": "Pts+Rebs+Asts",
-     "line": 22.5,
-     "over": -118,
-     "under": -112
+     "line": 23.5,
+     "over": -102,
+     "under": -130
     }
    ],
    "text": [
-    "OG Anunoby (NYK) hosts SAS tonight. This season (2026-27): 16.1 pts, 5.5 reb, 2.2 ast in 33.5 min over 24 games. Last season (2025-26): 16.7 pts, 5.2 reb, 2.2 ast over 67 games.",
-    "Points 15.5 (FanDuel over +100, under -132): over in 13 of 24 this season (latest first: 12, 15, 10, 20, 17); 38 of 67 last season (57%, avg 16.7).",
-    "Rebounds 5.5 (FanDuel over +130, under -174): over in 10 of 24 this season (latest first: 4, 5, 2, 10, 5); 31 of 67 last season (46%, avg 5.2).",
-    "3-PT Made 1.5 (FanDuel over -192, under +142): over in 15 of 24 this season (latest first: 2, 3, 1, 2, 4); 44 of 67 last season (66%, avg 2.3).",
-    "Pts+Rebs+Asts 22.5 (FanDuel over -118, under -112): over in 14 of 24 this season (latest first: 19, 23, 14, 32, 25); 37 of 67 last season (55%, avg 24.1).",
-    "Against SAS \u2014 this season (2026-27): none; last season (2025-26): 2 games, 10.5 pts (Dec 31: 9, Mar 1: 12)."
+    "Kyshawn George (WAS) hosts POR tonight. This season (2026-27): 17.6 pts, 4.7 reb, 4.3 ast in 33.8 min over 31 games. Last season (2025-26): 14.8 pts, 5.1 reb, 4.5 ast over 48 games. That is 2.8 points a game up on last season, on 31 games.",
+    "Points 14.5 (FanDuel over -114, under -114): over in 18 of 31 this season (latest first: 26, 23, 18, 18, 9); 25 of 48 last season (52%, avg 14.8).",
+    "Rebounds 4.5 (FanDuel over -106, under -125): over in 14 of 31 this season (latest first: 2, 5, 3, 6, 2); 26 of 48 last season (54%, avg 5.1).",
+    "Assists 3.5 (FanDuel over -136, under +102): over in 19 of 31 this season (latest first: 5, 3, 1, 6, 1); 29 of 48 last season (60%, avg 4.5).",
+    "3-PT Made 1.5 (FanDuel over -192, under +142): over in 21 of 31 this season (latest first: 3, 2, 3, 2, 0); 30 of 48 last season (62%, avg 2.1).",
+    "Pts+Rebs+Asts 23.5 (FanDuel over -102, under -130): over in 19 of 31 this season (latest first: 33, 31, 22, 30, 12); 26 of 48 last season (54%, avg 24.4).",
+    "Against POR \u2014 this season (2026-27): none; last season (2025-26): 1 game, 19.0 pts (Jan 27: 19)."
    ]
   },
   {
-   "player": "Mikal Bridges",
-   "team": "NYK",
-   "opp": "SAS",
-   "game": "SAS @ NYK",
-   "start_time": "2026-12-25T17:00:00.000Z",
+   "player": "Alex Sarr",
+   "team": "WAS",
+   "opp": "POR",
+   "game": "POR @ WAS",
+   "start_time": "2026-12-26T18:10:00.000Z",
    "games_cur": 30,
-   "games_prev": 82,
+   "games_prev": 48,
    "props": [
     {
      "stat": "Points",
-     "line": 13.5,
-     "over": 102,
-     "under": -136
-    },
-    {
-     "stat": "Rebounds",
-     "line": 3.5,
-     "over": -136,
-     "under": 102
-    },
-    {
-     "stat": "Assists",
-     "line": 3.5,
-     "over": -104,
-     "under": -128
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": -158,
-     "under": 118
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 20.5,
+     "line": 9.5,
      "over": -114,
      "under": -114
-    }
-   ],
-   "text": [
-    "Mikal Bridges (NYK) hosts SAS tonight. This season (2026-27): 11.8 pts, 3.7 reb, 2.9 ast in 30.2 min over 30 games. Last season (2025-26): 14.4 pts, 3.8 reb, 3.7 ast over 82 games. That is 2.6 points a game down from last season, on 30 games.",
-    "Points 13.5 (FanDuel over +102, under -136): over in 12 of 30 this season (latest first: 27, 14, 18, 5, 30); 45 of 82 last season (55%, avg 14.4).",
-    "Rebounds 3.5 (FanDuel over -136, under +102): over in 14 of 30 this season (latest first: 1, 6, 5, 1, 3); 44 of 82 last season (54%, avg 3.8).",
-    "Assists 3.5 (FanDuel over -104, under -128): over in 11 of 30 this season (latest first: 4, 5, 4, 3, 3); 46 of 82 last season (56%, avg 3.7).",
-    "3-PT Made 1.5 (FanDuel over -158, under +118): over in 15 of 30 this season (latest first: 7, 2, 4, 1, 6); 47 of 82 last season (57%, avg 1.9).",
-    "Pts+Rebs+Asts 20.5 (FanDuel over -114, under -114): over in 13 of 30 this season (latest first: 32, 25, 27, 9, 36); 43 of 82 last season (52%, avg 21.9).",
-    "Against SAS \u2014 this season (2026-27): none; last season (2025-26): 2 games, 19.0 pts (Dec 31: 13, Mar 1: 25)."
-   ]
-  },
-  {
-   "player": "Josh Hart",
-   "team": "NYK",
-   "opp": "SAS",
-   "game": "SAS @ NYK",
-   "start_time": "2026-12-25T17:00:00.000Z",
-   "games_cur": 25,
-   "games_prev": 66,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 8.5,
-     "over": -118,
-     "under": -114
     },
     {
      "stat": "Rebounds",
-     "line": 7.5,
-     "over": 112,
-     "under": -148
+     "line": 5.5,
+     "over": -128,
+     "under": -104
     },
     {
      "stat": "Assists",
-     "line": 4.5,
-     "over": -122,
-     "under": -108
-    },
-    {
-     "stat": "3-PT Made",
      "line": 1.5,
-     "over": 122,
-     "under": -162
+     "over": -114,
+     "under": -114
     },
     {
      "stat": "Pts+Rebs+Asts",
-     "line": 20.5,
+     "line": 17.5,
+     "over": -108,
+     "under": -122
+    }
+   ],
+   "text": [
+    "Alex Sarr (WAS) hosts POR tonight. This season (2026-27): 10.4 pts, 6.1 reb, 1.6 ast in 26.5 min over 30 games. Last season (2025-26): 16.3 pts, 7.4 reb, 2.7 ast over 48 games. That is 5.9 points a game down from last season, on 30 games.",
+    "Points 9.5 (FanDuel over -114, under -114): over in 15 of 30 this season (latest first: 9, 12, 11, 18, 5); 39 of 48 last season (81%, avg 16.3).",
+    "Rebounds 5.5 (FanDuel over -128, under -104): over in 14 of 30 this season (latest first: 4, 5, 9, 5, 8); 31 of 48 last season (65%, avg 7.4).",
+    "Assists 1.5 (FanDuel over -114, under -114): over in 17 of 30 this season (latest first: 2, 1, 2, 2, 1); 34 of 48 last season (71%, avg 2.7).",
+    "Pts+Rebs+Asts 17.5 (FanDuel over -108, under -122): over in 14 of 30 this season (latest first: 15, 18, 22, 25, 14); 41 of 48 last season (85%, avg 26.4).",
+    "Against POR \u2014 this season (2026-27): none; last season (2025-26): 1 game, 29.0 pts (Jan 27: 29)."
+   ]
+  },
+  {
+   "player": "Nickeil Alexander-Walker",
+   "team": "ATL",
+   "opp": "CHA",
+   "game": "CHA @ ATL",
+   "start_time": "2026-12-26T20:40:00.000Z",
+   "games_cur": 29,
+   "games_prev": 78,
+   "props": [
+    {
+     "stat": "Points",
+     "line": 22.5,
+     "over": -110,
+     "under": -120
+    },
+    {
+     "stat": "Rebounds",
+     "line": 3.5,
+     "over": 116,
+     "under": -154
+    },
+    {
+     "stat": "Assists",
+     "line": 3.5,
+     "over": 146,
+     "under": -198
+    },
+    {
+     "stat": "3-PT Made",
+     "line": 3.5,
+     "over": 146,
+     "under": -198
+    },
+    {
+     "stat": "Pts+Rebs+Asts",
+     "line": 28.5,
      "over": -125,
      "under": -106
     }
    ],
    "text": [
-    "Josh Hart (NYK) hosts SAS tonight. This season (2026-27): 8.2 pts, 6.5 reb, 4.8 ast in 31.8 min over 25 games. Last season (2025-26): 12.0 pts, 7.4 reb, 4.8 ast over 66 games. That is 3.8 points a game down from last season, on 25 games.",
-    "Points 8.5 (FanDuel over -118, under -114): over in 12 of 25 this season (latest first: 11, 9, 5, 18, 4); 45 of 66 last season (68%, avg 12.0).",
-    "Rebounds 7.5 (FanDuel over +112, under -148): over in 8 of 25 this season (latest first: 7, 8, 7, 4, 7); 25 of 66 last season (38%, avg 7.4).",
-    "Assists 4.5 (FanDuel over -122, under -108): over in 10 of 25 this season (latest first: 9, 4, 8, 2, 9); 34 of 66 last season (52%, avg 4.8).",
-    "3-PT Made 1.5 (FanDuel over +122, under -162): over in 11 of 25 this season (latest first: 1, 2, 1, 5, 0); 25 of 66 last season (38%, avg 1.5).",
-    "Pts+Rebs+Asts 20.5 (FanDuel over -125, under -106): over in 12 of 25 this season (latest first: 27, 21, 20, 24, 20); 43 of 66 last season (65%, avg 24.2).",
-    "Against SAS \u2014 this season (2026-27): none; last season (2025-26): 1 game, 10.0 pts (Mar 1: 10)."
+    "Nickeil Alexander-Walker (ATL) hosts CHA tonight. This season (2026-27): 20.8 pts, 3.4 reb, 3.0 ast in 31.9 min over 29 games. Last season (2025-26): 20.8 pts, 3.4 reb, 3.7 ast over 78 games.",
+    "Points 22.5 (FanDuel over -110, under -120): over in 10 of 29 this season (latest first: 19, 22, 24, 32, 15); 28 of 78 last season (36%, avg 20.8).",
+    "Rebounds 3.5 (FanDuel over +116, under -154): over in 13 of 29 this season (latest first: 2, 3, 7, 4, 1); 33 of 78 last season (42%, avg 3.4).",
+    "Assists 3.5 (FanDuel over +146, under -198): over in 10 of 29 this season (latest first: 5, 2, 6, 4, 3); 37 of 78 last season (47%, avg 3.7).",
+    "3-PT Made 3.5 (FanDuel over +146, under -198): over in 10 of 29 this season (latest first: 1, 3, 3, 5, 3); 29 of 78 last season (37%, avg 3.2).",
+    "Pts+Rebs+Asts 28.5 (FanDuel over -125, under -106): over in 12 of 29 this season (latest first: 26, 27, 37, 40, 19); 32 of 78 last season (41%, avg 27.9).",
+    "Against CHA \u2014 this season (2026-27): 2 games, 15.5 pts (Oct 23: 14, Nov 20: 17); last season (2025-26): 4 games, 18.5 pts (Nov 23: 23, Dec 18: 28, Feb 7: 13, Feb 11: 10)."
    ]
   },
   {
-   "player": "Victor Wembanyama",
-   "team": "SAS",
-   "opp": "NYK",
-   "game": "SAS @ NYK",
-   "start_time": "2026-12-25T17:00:00.000Z",
-   "games_cur": 30,
-   "games_prev": 64,
+   "player": "Onyeka Okongwu",
+   "team": "ATL",
+   "opp": "CHA",
+   "game": "CHA @ ATL",
+   "start_time": "2026-12-26T20:40:00.000Z",
+   "games_cur": 29,
+   "games_prev": 74,
    "props": [
     {
      "stat": "Points",
-     "line": 30.5,
-     "over": -112,
-     "under": -118
+     "line": 15.5,
+     "over": 104,
+     "under": -138
     },
     {
      "stat": "Rebounds",
-     "line": 11.5,
-     "over": -140,
-     "under": 106
+     "line": 7.5,
+     "over": 100,
+     "under": -132
     },
     {
      "stat": "Assists",
@@ -276,256 +641,191 @@
     },
     {
      "stat": "3-PT Made",
-     "line": 1.5,
-     "over": -200,
-     "under": 148
+     "line": 2.5,
+     "over": 154,
+     "under": -210
     },
     {
      "stat": "Pts+Rebs+Asts",
-     "line": 45.5,
-     "over": -112,
-     "under": -118
+     "line": 25.5,
+     "over": -106,
+     "under": -125
     }
    ],
    "text": [
-    "Victor Wembanyama (SAS) visits NYK tonight. This season (2026-27): 31.6 pts, 12.7 reb, 2.9 ast in 32.0 min over 30 games. Last season (2025-26): 25.0 pts, 11.5 reb, 3.1 ast over 64 games. That is 6.6 points a game up on last season, on 30 games.",
-    "Points 30.5 (FanDuel over -112, under -118): over in 14 of 30 this season (latest first: 25, 27, 28, 26, 39); 17 of 64 last season (27%, avg 25.0).",
-    "Rebounds 11.5 (FanDuel over -140, under +106): over in 18 of 30 this season (latest first: 16, 12, 13, 16, 12); 32 of 64 last season (50%, avg 11.5).",
-    "Assists 2.5 (FanDuel over -112, under -118): over in 16 of 30 this season (latest first: 0, 1, 3, 3, 1); 38 of 64 last season (59%, avg 3.1).",
-    "3-PT Made 1.5 (FanDuel over -200, under +148): over in 21 of 30 this season (latest first: 1, 0, 3, 2, 2); 32 of 64 last season (50%, avg 1.9).",
-    "Pts+Rebs+Asts 45.5 (FanDuel over -112, under -118): over in 15 of 30 this season (latest first: 41, 40, 44, 45, 52); 18 of 64 last season (28%, avg 39.6).",
-    "Against NYK \u2014 this season (2026-27): none; last season (2025-26): 2 games, 28.0 pts (Dec 31: 31, Mar 1: 25)."
+    "Onyeka Okongwu (ATL) hosts CHA tonight. This season (2026-27): 14.9 pts, 7.9 reb, 2.7 ast in 30.5 min over 29 games. Last season (2025-26): 15.2 pts, 7.6 reb, 3.1 ast over 74 games.",
+    "Points 15.5 (FanDuel over +104, under -138): over in 14 of 29 this season (latest first: 21, 28, 9, 17, 18); 35 of 74 last season (47%, avg 15.2).",
+    "Rebounds 7.5 (FanDuel over +100, under -132): over in 17 of 29 this season (latest first: 5, 10, 8, 8, 5); 37 of 74 last season (50%, avg 7.6).",
+    "Assists 2.5 (FanDuel over -112, under -118): over in 11 of 29 this season (latest first: 2, 5, 3, 2, 2); 45 of 74 last season (61%, avg 3.1).",
+    "3-PT Made 2.5 (FanDuel over +154, under -210): over in 8 of 29 this season (latest first: 3, 6, 1, 3, 4); 25 of 74 last season (34%, avg 1.9).",
+    "Pts+Rebs+Asts 25.5 (FanDuel over -106, under -125): over in 13 of 29 this season (latest first: 28, 43, 20, 27, 25); 34 of 74 last season (46%, avg 25.9).",
+    "Against CHA \u2014 this season (2026-27): 2 games, 13.0 pts (Oct 23: 10, Nov 20: 16); last season (2025-26): 4 games, 16.5 pts (Nov 23: 20, Dec 18: 12, Feb 7: 16, Feb 11: 18)."
    ]
   },
   {
-   "player": "Dylan Harper",
-   "team": "SAS",
-   "opp": "NYK",
-   "game": "SAS @ NYK",
-   "start_time": "2026-12-25T17:00:00.000Z",
-   "games_cur": 26,
-   "games_prev": 69,
+   "player": "Corey Kispert",
+   "team": "ATL",
+   "opp": "CHA",
+   "game": "CHA @ ATL",
+   "start_time": "2026-12-26T20:40:00.000Z",
+   "games_cur": 22,
+   "games_prev": 58,
    "props": [
     {
      "stat": "Points",
-     "line": 18.5,
-     "over": -110,
-     "under": -120
-    },
-    {
-     "stat": "Rebounds",
-     "line": 5.5,
-     "over": 110,
-     "under": -146
-    },
-    {
-     "stat": "Assists",
-     "line": 4.5,
-     "over": -160,
-     "under": 120
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": 140,
-     "under": -192
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 29.5,
+     "line": 13.5,
      "over": -104,
      "under": -128
-    }
-   ],
-   "text": [
-    "Dylan Harper (SAS) visits NYK tonight. This season (2026-27): 19.0 pts, 5.0 reb, 4.6 ast in 30.7 min over 26 games. Last season (2025-26): 11.8 pts, 3.4 reb, 3.9 ast over 69 games. That is 7.3 points a game up on last season, on 26 games.",
-    "Points 18.5 (FanDuel over -110, under -120): over in 13 of 26 this season (latest first: 21, 30, 13, 25, 17); 10 of 69 last season (14%, avg 11.8).",
-    "Rebounds 5.5 (FanDuel over +110, under -146): over in 9 of 26 this season (latest first: 8, 5, 7, 3, 4); 8 of 69 last season (12%, avg 3.4).",
-    "Assists 4.5 (FanDuel over -160, under +120): over in 11 of 26 this season (latest first: 2, 7, 7, 4, 7); 28 of 69 last season (41%, avg 3.9).",
-    "3-PT Made 1.5 (FanDuel over +140, under -192): over in 8 of 26 this season (latest first: 1, 2, 0, 1, 1); 15 of 69 last season (22%, avg 0.9).",
-    "Pts+Rebs+Asts 29.5 (FanDuel over -104, under -128): over in 11 of 26 this season (latest first: 31, 42, 27, 32, 28); 5 of 69 last season (7%, avg 19.0).",
-    "Against NYK \u2014 this season (2026-27): none; last season (2025-26): 2 games, 5.0 pts (Dec 31: 2, Mar 1: 8)."
-   ]
-  },
-  {
-   "player": "Stephon Castle",
-   "team": "SAS",
-   "opp": "NYK",
-   "game": "SAS @ NYK",
-   "start_time": "2026-12-25T17:00:00.000Z",
-   "games_cur": 32,
-   "games_prev": 68,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 15.5,
-     "over": -118,
-     "under": -112
-    },
-    {
-     "stat": "Rebounds",
-     "line": 4.5,
-     "over": -146,
-     "under": 110
-    },
-    {
-     "stat": "Assists",
-     "line": 7.5,
-     "over": 102,
-     "under": -136
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": -172,
-     "under": 128
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 28.5,
-     "over": -112,
-     "under": -118
-    }
-   ],
-   "text": [
-    "Stephon Castle (SAS) visits NYK tonight. This season (2026-27): 17.8 pts, 5.1 reb, 6.8 ast in 31.7 min over 32 games. Last season (2025-26): 16.7 pts, 5.3 reb, 7.4 ast over 68 games.",
-    "Points 15.5 (FanDuel over -118, under -112): over in 20 of 32 this season (latest first: 14, 25, 16, 15, 21); 42 of 68 last season (62%, avg 16.7).",
-    "Rebounds 4.5 (FanDuel over -146, under +110): over in 18 of 32 this season (latest first: 1, 3, 4, 4, 2); 42 of 68 last season (62%, avg 5.3).",
-    "Assists 7.5 (FanDuel over +102, under -136): over in 13 of 32 this season (latest first: 7, 6, 9, 10, 8); 33 of 68 last season (49%, avg 7.4).",
-    "3-PT Made 1.5 (FanDuel over -172, under +128): over in 24 of 32 this season (latest first: 3, 4, 2, 2, 0); 22 of 68 last season (32%, avg 1.2).",
-    "Pts+Rebs+Asts 28.5 (FanDuel over -112, under -118): over in 18 of 32 this season (latest first: 22, 34, 29, 29, 31); 38 of 68 last season (56%, avg 29.4).",
-    "Against NYK \u2014 this season (2026-27): none; last season (2025-26): 2 games, 9.0 pts (Dec 31: 5, Mar 1: 13)."
-   ]
-  },
-  {
-   "player": "Devin Vassell",
-   "team": "SAS",
-   "opp": "NYK",
-   "game": "SAS @ NYK",
-   "start_time": "2026-12-25T17:00:00.000Z",
-   "games_cur": 30,
-   "games_prev": 67,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 11.5,
-     "over": -122,
-     "under": -108
     },
     {
      "stat": "Rebounds",
      "line": 3.5,
-     "over": -120,
-     "under": -110
+     "over": 106,
+     "under": -140
+    },
+    {
+     "stat": "Assists",
+     "line": 1.5,
+     "over": -162,
+     "under": 122
     },
     {
      "stat": "3-PT Made",
-     "line": 1.5,
-     "over": -160,
-     "under": 120
+     "line": 2.5,
+     "over": 154,
+     "under": -210
     },
     {
      "stat": "Pts+Rebs+Asts",
      "line": 18.5,
-     "over": -106,
-     "under": -125
+     "over": -122,
+     "under": -108
     }
    ],
    "text": [
-    "Devin Vassell (SAS) visits NYK tonight. This season (2026-27): 12.0 pts, 3.7 reb, 3.0 ast in 31.6 min over 30 games. Last season (2025-26): 13.9 pts, 4.0 reb, 2.5 ast over 67 games.",
-    "Points 11.5 (FanDuel over -122, under -108): over in 16 of 30 this season (latest first: 5, 21, 8, 13, 16); 43 of 67 last season (64%, avg 13.9).",
-    "Rebounds 3.5 (FanDuel over -120, under -110): over in 15 of 30 this season (latest first: 2, 6, 3, 2, 2); 35 of 67 last season (52%, avg 4.0).",
-    "3-PT Made 1.5 (FanDuel over -160, under +120): over in 17 of 30 this season (latest first: 1, 3, 0, 2, 2); 44 of 67 last season (66%, avg 2.5).",
-    "Pts+Rebs+Asts 18.5 (FanDuel over -106, under -125): over in 14 of 30 this season (latest first: 10, 32, 13, 18, 18); 37 of 67 last season (55%, avg 20.4).",
-    "Against NYK \u2014 this season (2026-27): none; last season (2025-26): 1 game, 18.0 pts (Mar 1: 18)."
+    "Corey Kispert (ATL) hosts CHA tonight. This season (2026-27): 10.0 pts, 3.0 reb, 1.2 ast in 17.0 min over 22 games. Last season (2025-26): 9.2 pts, 2.3 reb, 1.6 ast over 58 games.",
+    "Points 13.5 (FanDuel over -104, under -128): over in 7 of 22 this season (latest first: 16, 9, 15, 16, 7); 10 of 58 last season (17%, avg 9.2).",
+    "Rebounds 3.5 (FanDuel over +106, under -140): over in 7 of 22 this season (latest first: 5, 2, 3, 4, 2); 11 of 58 last season (19%, avg 2.3).",
+    "Assists 1.5 (FanDuel over -162, under +122): over in 6 of 22 this season (latest first: 0, 2, 5, 2, 1); 24 of 58 last season (41%, avg 1.6).",
+    "3-PT Made 2.5 (FanDuel over +154, under -210): over in 6 of 22 this season (latest first: 4, 1, 2, 2, 1); 10 of 58 last season (17%, avg 1.5).",
+    "Pts+Rebs+Asts 18.5 (FanDuel over -122, under -108): over in 7 of 22 this season (latest first: 21, 13, 23, 22, 10); 13 of 58 last season (22%, avg 13.0).",
+    "Against CHA \u2014 this season (2026-27): 2 games, 9.0 pts (Oct 23: 11, Nov 20: 7); last season (2025-26): 4 games, 4.8 pts (Oct 26: 0, Dec 23: 9, Feb 7: 8, Feb 11: 2)."
    ]
   },
   {
-   "player": "Julian Champagnie",
-   "team": "SAS",
-   "opp": "NYK",
-   "game": "SAS @ NYK",
-   "start_time": "2026-12-25T17:00:00.000Z",
-   "games_cur": 33,
-   "games_prev": 82,
+   "player": "Kingston Flemings",
+   "team": "ATL",
+   "opp": "CHA",
+   "game": "CHA @ ATL",
+   "start_time": "2026-12-26T20:40:00.000Z",
+   "games_cur": 25,
+   "games_prev": 0,
    "props": [
     {
      "stat": "Points",
-     "line": 10.5,
-     "over": -106,
-     "under": -125
+     "line": 12.5,
+     "over": -104,
+     "under": -128
     },
     {
      "stat": "Rebounds",
-     "line": 5.5,
+     "line": 3.5,
+     "over": -130,
+     "under": -102
+    },
+    {
+     "stat": "Assists",
+     "line": 6.5,
      "over": 116,
      "under": -154
     },
     {
      "stat": "3-PT Made",
+     "line": 0.5,
+     "over": -166,
+     "under": 124
+    },
+    {
+     "stat": "Pts+Rebs+Asts",
+     "line": 22.5,
+     "over": -112,
+     "under": -118
+    }
+   ],
+   "text": [
+    "Kingston Flemings (ATL) hosts CHA tonight. This season (2026-27): 8.8 pts, 3.1 reb, 5.1 ast in 25.8 min over 25 games. No 2025-26 NBA games to compare against.",
+    "Points 12.5 (FanDuel over -104, under -128): over in 6 of 25 this season (latest first: 11, 14, 12, 19, 18).",
+    "Rebounds 3.5 (FanDuel over -130, under -102): over in 10 of 25 this season (latest first: 2, 6, 2, 6, 2).",
+    "Assists 6.5 (FanDuel over +116, under -154): over in 5 of 25 this season (latest first: 5, 8, 6, 3, 6).",
+    "3-PT Made 0.5 (FanDuel over -166, under +124): over in 10 of 25 this season (latest first: 0, 0, 2, 2, 0).",
+    "Pts+Rebs+Asts 22.5 (FanDuel over -112, under -118): over in 5 of 25 this season (latest first: 18, 28, 20, 28, 26).",
+    "Against CHA \u2014 this season (2026-27): 1 game, 5.0 pts (Oct 23: 5); last season (2025-26): none."
+   ]
+  },
+  {
+   "player": "Luguentz Dort",
+   "team": "ATL",
+   "opp": "CHA",
+   "game": "CHA @ ATL",
+   "start_time": "2026-12-26T20:40:00.000Z",
+   "games_cur": 27,
+   "games_prev": 69,
+   "props": [
+    {
+     "stat": "Points",
+     "line": 11.5,
+     "over": -130,
+     "under": -102
+    },
+    {
+     "stat": "Rebounds",
+     "line": 3.5,
+     "over": -172,
+     "under": 128
+    },
+    {
+     "stat": "Assists",
+     "line": 1.5,
+     "over": -144,
+     "under": 108
+    },
+    {
+     "stat": "3-PT Made",
      "line": 2.5,
-     "over": -125,
-     "under": -106
+     "over": 162,
+     "under": -220
     },
     {
      "stat": "Pts+Rebs+Asts",
      "line": 17.5,
-     "over": -106,
-     "under": -125
+     "over": -130,
+     "under": -102
     }
    ],
    "text": [
-    "Julian Champagnie (SAS) visits NYK tonight. This season (2026-27): 10.5 pts, 4.9 reb, 1.7 ast in 28.6 min over 33 games. Last season (2025-26): 11.1 pts, 5.8 reb, 1.5 ast over 82 games.",
-    "Points 10.5 (FanDuel over -106, under -125): over in 15 of 33 this season (latest first: 11, 8, 24, 14, 6); 43 of 82 last season (52%, avg 11.1).",
-    "Rebounds 5.5 (FanDuel over +116, under -154): over in 12 of 33 this season (latest first: 7, 7, 9, 5, 7); 41 of 82 last season (50%, avg 5.8).",
-    "3-PT Made 2.5 (FanDuel over -125, under -106): over in 13 of 33 this season (latest first: 2, 2, 4, 4, 2); 33 of 82 last season (40%, avg 2.4).",
-    "Pts+Rebs+Asts 17.5 (FanDuel over -106, under -125): over in 13 of 33 this season (latest first: 20, 19, 34, 19, 15); 45 of 82 last season (55%, avg 18.4).",
-    "Against NYK \u2014 this season (2026-27): none; last season (2025-26): 2 games, 19.5 pts (Dec 31: 36, Mar 1: 3)."
+    "Luguentz Dort (ATL) hosts CHA tonight. This season (2026-27): 10.4 pts, 3.4 reb, 1.4 ast in 25.6 min over 27 games. Last season (2025-26, with OKC): 8.3 pts, 3.6 reb, 1.2 ast over 69 games. That is 2.0 points a game up on last season, on 27 games.",
+    "Points 11.5 (FanDuel over -130, under -102): over in 9 of 27 this season (latest first: 27, 15, 6, 11, 5); 22 of 69 last season (32%, avg 8.3).",
+    "Rebounds 3.5 (FanDuel over -172, under +128): over in 11 of 27 this season (latest first: 9, 5, 4, 5, 3); 38 of 69 last season (55%, avg 3.6).",
+    "Assists 1.5 (FanDuel over -144, under +108): over in 11 of 27 this season (latest first: 4, 2, 0, 4, 1); 22 of 69 last season (32%, avg 1.2).",
+    "3-PT Made 2.5 (FanDuel over +162, under -220): over in 6 of 27 this season (latest first: 4, 3, 2, 0, 1); 21 of 69 last season (30%, avg 1.9).",
+    "Pts+Rebs+Asts 17.5 (FanDuel over -130, under -102): over in 8 of 27 this season (latest first: 40, 22, 10, 20, 9); 14 of 69 last season (20%, avg 13.1).",
+    "Against CHA \u2014 this season (2026-27): 2 games, 5.5 pts (Oct 23: 9, Nov 20: 2); last season (2025-26): 2 games, 4.0 pts (Nov 15: 3, Jan 5: 5)."
    ]
   },
   {
-   "player": "Tobias Harris",
-   "team": "SAS",
-   "opp": "NYK",
-   "game": "SAS @ NYK",
-   "start_time": "2026-12-25T17:00:00.000Z",
-   "games_cur": 5,
-   "games_prev": 63,
+   "player": "Dyson Daniels",
+   "team": "ATL",
+   "opp": "CHA",
+   "game": "CHA @ ATL",
+   "start_time": "2026-12-26T20:40:00.000Z",
+   "games_cur": 29,
+   "games_prev": 76,
    "props": [
     {
      "stat": "Points",
      "line": 9.5,
-     "over": -118,
-     "under": -112
-    },
-    {
-     "stat": "Rebounds",
-     "line": 4.5,
-     "over": 114,
-     "under": -152
-    }
-   ],
-   "text": [
-    "Tobias Harris (SAS) visits NYK tonight. This season (2026-27): 9.6 pts, 6.6 reb, 2.0 ast in 21.8 min over 5 games. Last season (2025-26, with DET): 13.3 pts, 5.1 reb, 2.5 ast over 63 games. That is 3.7 points a game down from last season, on 5 games.",
-    "Points 9.5 (FanDuel over -118, under -112): over in 3 of 5 this season (latest first: 5, 16, 10, 11, 6); 48 of 63 last season (76%, avg 13.3).",
-    "Rebounds 4.5 (FanDuel over +114, under -152): over in 3 of 5 this season (latest first: 8, 3, 12, 6, 4); 39 of 63 last season (62%, avg 5.1).",
-    "Against NYK \u2014 this season (2026-27): none; last season (2025-26): 2 games, 13.0 pts (Feb 6: 15, Feb 19: 11)."
-   ]
-  },
-  {
-   "player": "Jayson Tatum",
-   "team": "BOS",
-   "opp": "MIA",
-   "game": "MIA @ BOS",
-   "start_time": "2026-12-25T19:30:00.000Z",
-   "games_cur": 28,
-   "games_prev": 16,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 28.5,
-     "over": -102,
-     "under": -130
+     "over": -106,
+     "under": -125
     },
     {
      "stat": "Rebounds",
@@ -536,46 +836,39 @@
     {
      "stat": "Assists",
      "line": 6.5,
-     "over": -144,
-     "under": 108
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 3.5,
-     "over": 142,
-     "under": -192
+     "over": -112,
+     "under": -118
     },
     {
      "stat": "Pts+Rebs+Asts",
-     "line": 43.5,
-     "over": -114,
-     "under": -114
+     "line": 24.5,
+     "over": -112,
+     "under": -118
     }
    ],
    "text": [
-    "Jayson Tatum (BOS) hosts MIA tonight. This season (2026-27): 27.2 pts, 7.5 reb, 6.8 ast in 35.4 min over 28 games. Last season (2025-26): 21.8 pts, 10.0 reb, 5.3 ast over 16 games. That is 5.4 points a game up on last season, on 28 games.",
-    "Points 28.5 (FanDuel over -102, under -130): over in 11 of 28 this season (latest first: 26, 35, 35, 36, 36); 1 of 16 last season (6%, avg 21.8).",
-    "Rebounds 8.5 (FanDuel over +114, under -152): over in 8 of 28 this season (latest first: 6, 9, 6, 7, 6); 11 of 16 last season (69%, avg 10.0).",
-    "Assists 6.5 (FanDuel over -144, under +108): over in 15 of 28 this season (latest first: 4, 4, 11, 6, 11); 8 of 16 last season (50%, avg 5.3).",
-    "3-PT Made 3.5 (FanDuel over +142, under -192): over in 11 of 28 this season (latest first: 2, 4, 7, 4, 5); 5 of 16 last season (31%, avg 2.9).",
-    "Pts+Rebs+Asts 43.5 (FanDuel over -114, under -114): over in 10 of 28 this season (latest first: 36, 48, 52, 49, 53); 3 of 16 last season (19%, avg 37.1).",
-    "Against MIA \u2014 this season (2026-27): none; last season (2025-26): 1 game, 25.0 pts (Apr 1: 25)."
+    "Dyson Daniels (ATL) hosts CHA tonight. This season (2026-27): 9.0 pts, 8.2 reb, 5.9 ast in 32.4 min over 29 games. Last season (2025-26): 11.9 pts, 6.8 reb, 5.9 ast over 76 games. That is 2.8 points a game down from last season, on 29 games.",
+    "Points 9.5 (FanDuel over -106, under -125): over in 12 of 29 this season (latest first: 2, 6, 8, 12, 7); 52 of 76 last season (68%, avg 11.9).",
+    "Rebounds 8.5 (FanDuel over +114, under -152): over in 16 of 29 this season (latest first: 6, 6, 9, 11, 15); 19 of 76 last season (25%, avg 6.8).",
+    "Assists 6.5 (FanDuel over -112, under -118): over in 11 of 29 this season (latest first: 6, 7, 7, 8, 11); 30 of 76 last season (39%, avg 5.9).",
+    "Pts+Rebs+Asts 24.5 (FanDuel over -112, under -118): over in 13 of 29 this season (latest first: 14, 19, 24, 31, 33); 42 of 76 last season (55%, avg 24.6).",
+    "Against CHA \u2014 this season (2026-27): 2 games, 11.0 pts (Oct 23: 11, Nov 20: 11); last season (2025-26): 4 games, 17.0 pts (Nov 23: 22, Dec 18: 14, Feb 7: 11, Feb 11: 21)."
    ]
   },
   {
-   "player": "Paul George",
-   "team": "BOS",
-   "opp": "MIA",
-   "game": "MIA @ BOS",
-   "start_time": "2026-12-25T19:30:00.000Z",
-   "games_cur": 25,
-   "games_prev": 37,
+   "player": "Brandon Miller",
+   "team": "CHA",
+   "opp": "ATL",
+   "game": "CHA @ ATL",
+   "start_time": "2026-12-26T20:40:00.000Z",
+   "games_cur": 27,
+   "games_prev": 65,
    "props": [
     {
      "stat": "Points",
-     "line": 19.5,
-     "over": -102,
-     "under": -130
+     "line": 21.5,
+     "over": -128,
+     "under": -104
     },
     {
      "stat": "Rebounds",
@@ -586,2201 +879,588 @@
     {
      "stat": "Assists",
      "line": 3.5,
-     "over": -166,
-     "under": 124
+     "over": -104,
+     "under": -128
     },
     {
      "stat": "3-PT Made",
      "line": 2.5,
-     "over": -166,
-     "under": 124
+     "over": -174,
+     "under": 132
     },
     {
      "stat": "Pts+Rebs+Asts",
-     "line": 28.5,
-     "over": -112,
-     "under": -118
+     "line": 30.5,
+     "over": -120,
+     "under": -110
     }
    ],
    "text": [
-    "Paul George (BOS) hosts MIA tonight. This season (2026-27): 19.1 pts, 4.9 reb, 3.7 ast in 30.8 min over 25 games. Last season (2025-26, with PHI): 17.3 pts, 5.3 reb, 3.6 ast over 37 games.",
-    "Points 19.5 (FanDuel over -102, under -130): over in 12 of 25 this season (latest first: 21, 30, 23, 10, 22); 12 of 37 last season (32%, avg 17.3).",
-    "Rebounds 4.5 (FanDuel over -158, under +118): over in 14 of 25 this season (latest first: 3, 4, 1, 3, 6); 22 of 37 last season (59%, avg 5.3).",
-    "Assists 3.5 (FanDuel over -166, under +124): over in 11 of 25 this season (latest first: 1, 2, 1, 6, 5); 19 of 37 last season (51%, avg 3.6).",
-    "3-PT Made 2.5 (FanDuel over -166, under +124): over in 14 of 25 this season (latest first: 3, 6, 5, 2, 4); 18 of 37 last season (49%, avg 2.7).",
-    "Pts+Rebs+Asts 28.5 (FanDuel over -112, under -118): over in 13 of 25 this season (latest first: 25, 36, 25, 19, 33); 14 of 37 last season (38%, avg 26.2).",
-    "Against MIA \u2014 this season (2026-27): none; last season (2025-26): 2 games, 14.5 pts (Nov 23: 10, Mar 30: 19)."
+    "Brandon Miller (CHA) visits ATL tonight. This season (2026-27): 19.5 pts, 4.6 reb, 3.0 ast in 31.7 min over 27 games. Last season (2025-26): 20.2 pts, 4.9 reb, 3.3 ast over 65 games.",
+    "Points 21.5 (FanDuel over -128, under -104): over in 11 of 27 this season (latest first: 35, 14, 18, 7, 23); 30 of 65 last season (46%, avg 20.2).",
+    "Rebounds 4.5 (FanDuel over -158, under +118): over in 11 of 27 this season (latest first: 3, 5, 2, 5, 13); 34 of 65 last season (52%, avg 4.9).",
+    "Assists 3.5 (FanDuel over -104, under -128): over in 11 of 27 this season (latest first: 3, 3, 4, 4, 6); 28 of 65 last season (43%, avg 3.3).",
+    "3-PT Made 2.5 (FanDuel over -174, under +132): over in 14 of 27 this season (latest first: 4, 2, 2, 1, 1); 39 of 65 last season (60%, avg 3.1).",
+    "Pts+Rebs+Asts 30.5 (FanDuel over -120, under -110): over in 11 of 27 this season (latest first: 41, 22, 24, 16, 42); 24 of 65 last season (37%, avg 28.4).",
+    "Against ATL \u2014 this season (2026-27): 2 games, 12.5 pts (Oct 23: 6, Nov 20: 19); last season (2025-26): 3 games, 24.3 pts (Dec 18: 26, Feb 7: 16, Feb 11: 31)."
    ]
   },
   {
-   "player": "Derrick White",
-   "team": "BOS",
-   "opp": "MIA",
-   "game": "MIA @ BOS",
-   "start_time": "2026-12-25T19:30:00.000Z",
+   "player": "Naz Reid",
+   "team": "CHA",
+   "opp": "ATL",
+   "game": "CHA @ ATL",
+   "start_time": "2026-12-26T20:40:00.000Z",
    "games_cur": 29,
    "games_prev": 77,
    "props": [
     {
      "stat": "Points",
-     "line": 15.5,
-     "over": 100,
-     "under": -132
+     "line": 18.5,
+     "over": -118,
+     "under": -112
     },
     {
      "stat": "Rebounds",
-     "line": 3.5,
-     "over": -102,
-     "under": -130
+     "line": 9.5,
+     "over": 102,
+     "under": -136
     },
     {
      "stat": "Assists",
-     "line": 5.5,
-     "over": 100,
-     "under": -132
+     "line": 2.5,
+     "over": -174,
+     "under": 130
     },
     {
      "stat": "3-PT Made",
      "line": 2.5,
-     "over": -102,
-     "under": -130
+     "over": -106,
+     "under": -125
     },
     {
      "stat": "Pts+Rebs+Asts",
-     "line": 24.5,
-     "over": -106,
-     "under": -125
+     "line": 30.5,
+     "over": -128,
+     "under": -104
     }
    ],
    "text": [
-    "Derrick White (BOS) hosts MIA tonight. This season (2026-27): 13.8 pts, 3.5 reb, 5.1 ast in 30.8 min over 29 games. Last season (2025-26): 16.5 pts, 4.4 reb, 5.4 ast over 77 games. That is 2.6 points a game down from last season, on 29 games.",
-    "Points 15.5 (FanDuel over +100, under -132): over in 12 of 29 this season (latest first: 15, 16, 11, 23, 22); 39 of 77 last season (51%, avg 16.5).",
-    "Rebounds 3.5 (FanDuel over -102, under -130): over in 14 of 29 this season (latest first: 9, 5, 6, 4, 0); 53 of 77 last season (69%, avg 4.4).",
-    "Assists 5.5 (FanDuel over +100, under -132): over in 12 of 29 this season (latest first: 6, 7, 5, 9, 4); 31 of 77 last season (40%, avg 5.4).",
-    "3-PT Made 2.5 (FanDuel over -102, under -130): over in 10 of 29 this season (latest first: 1, 3, 3, 3, 3); 40 of 77 last season (52%, avg 2.7).",
-    "Pts+Rebs+Asts 24.5 (FanDuel over -106, under -125): over in 11 of 29 this season (latest first: 30, 28, 22, 36, 26); 41 of 77 last season (53%, avg 26.2).",
-    "Against MIA \u2014 this season (2026-27): none; last season (2025-26): 4 games, 17.0 pts (Dec 19: 33, Jan 15: 8, Feb 6: 21, Apr 1: 6)."
+    "Naz Reid (CHA) visits ATL tonight. This season (2026-27): 17.2 pts, 8.6 reb, 2.6 ast in 33.2 min over 29 games. Last season (2025-26, with MIN): 13.6 pts, 6.2 reb, 2.2 ast over 77 games. That is 3.7 points a game up on last season, on 29 games.",
+    "Points 18.5 (FanDuel over -118, under -112): over in 11 of 29 this season (latest first: 23, 17, 28, 14, 7); 17 of 77 last season (22%, avg 13.6).",
+    "Rebounds 9.5 (FanDuel over +102, under -136): over in 10 of 29 this season (latest first: 9, 16, 8, 8, 6); 8 of 77 last season (10%, avg 6.2).",
+    "Assists 2.5 (FanDuel over -174, under +130): over in 14 of 29 this season (latest first: 4, 3, 3, 6, 3); 30 of 77 last season (39%, avg 2.2).",
+    "3-PT Made 2.5 (FanDuel over -106, under -125): over in 11 of 29 this season (latest first: 6, 2, 2, 3, 1); 29 of 77 last season (38%, avg 2.1).",
+    "Pts+Rebs+Asts 30.5 (FanDuel over -128, under -104): over in 13 of 29 this season (latest first: 36, 36, 39, 28, 16); 13 of 77 last season (17%, avg 22.0).",
+    "Against ATL \u2014 this season (2026-27): 2 games, 14.5 pts (Oct 23: 17, Nov 20: 12); last season (2025-26): 2 games, 6.5 pts (Dec 31: 6, Feb 9: 7)."
    ]
   },
   {
-   "player": "Payton Pritchard",
-   "team": "BOS",
-   "opp": "MIA",
-   "game": "MIA @ BOS",
-   "start_time": "2026-12-25T19:30:00.000Z",
-   "games_cur": 28,
-   "games_prev": 79,
+   "player": "Grayson Allen",
+   "team": "CHA",
+   "opp": "ATL",
+   "game": "CHA @ ATL",
+   "start_time": "2026-12-26T20:40:00.000Z",
+   "games_cur": 25,
+   "games_prev": 51,
    "props": [
     {
      "stat": "Points",
      "line": 14.5,
-     "over": -130,
-     "under": -102
-    },
-    {
-     "stat": "Rebounds",
-     "line": 2.5,
-     "over": -154,
-     "under": 116
-    },
-    {
-     "stat": "Assists",
-     "line": 4.5,
-     "over": -106,
-     "under": -125
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 2.5,
-     "over": -108,
-     "under": -122
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 22.5,
-     "over": -118,
-     "under": -112
-    }
-   ],
-   "text": [
-    "Payton Pritchard (BOS) hosts MIA tonight. This season (2026-27): 13.4 pts, 2.8 reb, 4.1 ast in 28.5 min over 28 games. Last season (2025-26): 17.0 pts, 3.9 reb, 5.2 ast over 79 games. That is 3.6 points a game down from last season, on 28 games.",
-    "Points 14.5 (FanDuel over -130, under -102): over in 11 of 28 this season (latest first: 11, 12, 16, 7, 20); 48 of 79 last season (61%, avg 17.0).",
-    "Rebounds 2.5 (FanDuel over -154, under +116): over in 13 of 28 this season (latest first: 4, 2, 2, 1, 2); 64 of 79 last season (81%, avg 3.9).",
-    "Assists 4.5 (FanDuel over -106, under -125): over in 12 of 28 this season (latest first: 2, 4, 6, 2, 5); 46 of 79 last season (58%, avg 5.2).",
-    "3-PT Made 2.5 (FanDuel over -108, under -122): over in 10 of 28 this season (latest first: 1, 2, 2, 1, 2); 39 of 79 last season (49%, avg 2.7).",
-    "Pts+Rebs+Asts 22.5 (FanDuel over -118, under -112): over in 10 of 28 this season (latest first: 17, 18, 24, 10, 27); 49 of 79 last season (62%, avg 26.1).",
-    "Against MIA \u2014 this season (2026-27): none; last season (2025-26): 4 games, 12.2 pts (Dec 19: 9, Jan 15: 2, Feb 6: 24, Apr 1: 14)."
-   ]
-  },
-  {
-   "player": "Neemias Queta",
-   "team": "BOS",
-   "opp": "MIA",
-   "game": "MIA @ BOS",
-   "start_time": "2026-12-25T19:30:00.000Z",
-   "games_cur": 28,
-   "games_prev": 76,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 10.5,
      "over": -110,
      "under": -120
     },
     {
      "stat": "Rebounds",
-     "line": 7.5,
-     "over": 100,
-     "under": -132
-    }
-   ],
-   "text": [
-    "Neemias Queta (BOS) hosts MIA tonight. This season (2026-27): 10.8 pts, 7.6 reb, 2.2 ast in 23.5 min over 28 games. Last season (2025-26): 10.2 pts, 8.4 reb, 1.7 ast over 76 games.",
-    "Points 10.5 (FanDuel over -110, under -120): over in 15 of 28 this season (latest first: 17, 2, 18, 17, 7); 28 of 76 last season (37%, avg 10.2).",
-    "Rebounds 7.5 (FanDuel over +100, under -132): over in 9 of 28 this season (latest first: 16, 5, 11, 7, 5); 43 of 76 last season (57%, avg 8.4).",
-    "Against MIA \u2014 this season (2026-27): none; last season (2025-26): 4 games, 9.2 pts (Dec 19: 10, Jan 15: 9, Feb 6: 2, Apr 1: 16)."
-   ]
-  },
-  {
-   "player": "Baylor Scheierman",
-   "team": "BOS",
-   "opp": "MIA",
-   "game": "MIA @ BOS",
-   "start_time": "2026-12-25T19:30:00.000Z",
-   "games_cur": 30,
-   "games_prev": 77,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 6.5,
-     "over": -102,
-     "under": -130
-    },
-    {
-     "stat": "Rebounds",
      "line": 3.5,
-     "over": -152,
-     "under": 114
-    }
-   ],
-   "text": [
-    "Baylor Scheierman (BOS) hosts MIA tonight. This season (2026-27): 7.1 pts, 4.5 reb, 1.6 ast in 20.1 min over 30 games. Last season (2025-26): 5.5 pts, 3.5 reb, 1.5 ast over 77 games.",
-    "Points 6.5 (FanDuel over -102, under -130): over in 14 of 30 this season (latest first: 6, 2, 14, 25, 12); 24 of 77 last season (31%, avg 5.5).",
-    "Rebounds 3.5 (FanDuel over -152, under +114): over in 16 of 30 this season (latest first: 4, 9, 7, 14, 5); 33 of 77 last season (43%, avg 3.5).",
-    "Against MIA \u2014 this season (2026-27): none; last season (2025-26): 4 games, 3.2 pts (Dec 19: 0, Jan 15: 0, Feb 6: 5, Apr 1: 8)."
-   ]
-  },
-  {
-   "player": "Mitchell Robinson",
-   "team": "BOS",
-   "opp": "MIA",
-   "game": "MIA @ BOS",
-   "start_time": "2026-12-25T19:30:00.000Z",
-   "games_cur": 24,
-   "games_prev": 60,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 5.5,
-     "over": -125,
-     "under": -104
-    },
-    {
-     "stat": "Rebounds",
-     "line": 7.5,
-     "over": 100,
-     "under": -132
-    }
-   ],
-   "text": [
-    "Mitchell Robinson (BOS) hosts MIA tonight. This season (2026-27): 5.5 pts, 6.5 reb, 0.8 ast in 19.5 min over 24 games. Last season (2025-26, with NYK): 5.7 pts, 8.8 reb, 0.9 ast over 60 games.",
-    "Points 5.5 (FanDuel over -125, under -104): over in 11 of 24 this season (latest first: 4, 12, 4, 9, 7); 29 of 60 last season (48%, avg 5.7).",
-    "Rebounds 7.5 (FanDuel over +100, under -132): over in 5 of 24 this season (latest first: 11, 11, 7, 5, 7); 35 of 60 last season (58%, avg 8.8).",
-    "Against MIA \u2014 this season (2026-27): none; last season (2025-26): 3 games, 4.7 pts (Nov 14: 0, Nov 17: 5, Dec 21: 9)."
-   ]
-  },
-  {
-   "player": "Giannis Antetokounmpo",
-   "team": "MIA",
-   "opp": "BOS",
-   "game": "MIA @ BOS",
-   "start_time": "2026-12-25T19:30:00.000Z",
-   "games_cur": 28,
-   "games_prev": 36,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 26.5,
-     "over": -108,
-     "under": -122
-    },
-    {
-     "stat": "Rebounds",
-     "line": 12.5,
-     "over": 100,
-     "under": -132
+     "over": 104,
+     "under": -138
     },
     {
      "stat": "Assists",
-     "line": 5.5,
-     "over": 128,
-     "under": -172
+     "line": 3.5,
+     "over": 122,
+     "under": -162
     },
     {
      "stat": "3-PT Made",
-     "line": 0.5,
-     "over": 108,
-     "under": -144
+     "line": 2.5,
+     "over": -114,
+     "under": -114
     },
     {
      "stat": "Pts+Rebs+Asts",
-     "line": 44.5,
-     "over": -106,
-     "under": -125
+     "line": 21.5,
+     "over": -108,
+     "under": -122
     }
    ],
    "text": [
-    "Giannis Antetokounmpo (MIA) visits BOS tonight. This season (2026-27): 27.4 pts, 12.6 reb, 5.2 ast in 32.0 min over 28 games. Last season (2025-26, with MIL): 27.6 pts, 9.8 reb, 5.4 ast over 36 games.",
-    "Points 26.5 (FanDuel over -108, under -122): over in 19 of 28 this season (latest first: 28, 24, 33, 30, 12); 20 of 36 last season (56%, avg 27.6).",
-    "Rebounds 12.5 (FanDuel over +100, under -132): over in 16 of 28 this season (latest first: 9, 9, 10, 14, 20); 11 of 36 last season (31%, avg 9.8).",
-    "Assists 5.5 (FanDuel over +128, under -172): over in 12 of 28 this season (latest first: 3, 4, 6, 6, 3); 15 of 36 last season (42%, avg 5.4).",
-    "3-PT Made 0.5 (FanDuel over +108, under -144): over in 13 of 28 this season (latest first: 2, 1, 1, 0, 0); 13 of 36 last season (36%, avg 0.4).",
-    "Pts+Rebs+Asts 44.5 (FanDuel over -106, under -125): over in 19 of 28 this season (latest first: 40, 37, 49, 50, 35); 17 of 36 last season (47%, avg 42.8).",
-    "Against BOS \u2014 this season (2026-27): none; last season (2025-26): 1 game, 19.0 pts (Mar 2: 19)."
+    "Grayson Allen (CHA) visits ATL tonight. This season (2026-27): 14.0 pts, 3.2 reb, 3.0 ast in 28.2 min over 25 games. Last season (2025-26, with PHX): 16.5 pts, 3.0 reb, 3.8 ast over 51 games. That is 2.5 points a game down from last season, on 25 games.",
+    "Points 14.5 (FanDuel over -110, under -120): over in 11 of 25 this season (latest first: 0, 22, 8, 28, 7); 27 of 51 last season (53%, avg 16.5).",
+    "Rebounds 3.5 (FanDuel over +104, under -138): over in 10 of 25 this season (latest first: 1, 6, 4, 1, 3); 17 of 51 last season (33%, avg 3.0).",
+    "Assists 3.5 (FanDuel over +122, under -162): over in 9 of 25 this season (latest first: 1, 4, 2, 4, 5); 26 of 51 last season (51%, avg 3.8).",
+    "3-PT Made 2.5 (FanDuel over -114, under -114): over in 12 of 25 this season (latest first: 0, 5, 0, 5, 1); 27 of 51 last season (53%, avg 3.1).",
+    "Pts+Rebs+Asts 21.5 (FanDuel over -108, under -122): over in 9 of 25 this season (latest first: 2, 32, 14, 33, 15); 30 of 51 last season (59%, avg 23.4).",
+    "Against ATL \u2014 this season (2026-27): 1 game, 11.0 pts (Oct 23: 11); last season (2025-26): 1 game, 16.0 pts (Jan 23: 16)."
    ]
   },
   {
-   "player": "Bam Adebayo",
-   "team": "MIA",
-   "opp": "BOS",
-   "game": "MIA @ BOS",
-   "start_time": "2026-12-25T19:30:00.000Z",
-   "games_cur": 30,
-   "games_prev": 73,
+   "player": "Ryan Kalkbrenner",
+   "team": "CHA",
+   "opp": "ATL",
+   "game": "CHA @ ATL",
+   "start_time": "2026-12-26T20:40:00.000Z",
+   "games_cur": 28,
+   "games_prev": 69,
    "props": [
     {
      "stat": "Points",
+     "line": 7.5,
+     "over": -130,
+     "under": -102
+    },
+    {
+     "stat": "Rebounds",
+     "line": 7.5,
+     "over": -118,
+     "under": -112
+    },
+    {
+     "stat": "Assists",
+     "line": 1.5,
+     "over": -138,
+     "under": 104
+    },
+    {
+     "stat": "Pts+Rebs+Asts",
      "line": 17.5,
+     "over": -122,
+     "under": -108
+    }
+   ],
+   "text": [
+    "Ryan Kalkbrenner (CHA) visits ATL tonight. This season (2026-27): 5.1 pts, 5.5 reb, 1.5 ast in 18.5 min over 28 games. Last season (2025-26): 7.6 pts, 5.5 reb, 0.8 ast over 69 games. That is 2.4 points a game down from last season, on 28 games.",
+    "Points 7.5 (FanDuel over -130, under -102): over in 4 of 28 this season (latest first: 7, 10, 4, 16, 7); 33 of 69 last season (48%, avg 7.6).",
+    "Rebounds 7.5 (FanDuel over -118, under -112): over in 4 of 28 this season (latest first: 9, 7, 6, 13, 10); 12 of 69 last season (17%, avg 5.5).",
+    "Assists 1.5 (FanDuel over -138, under +104): over in 11 of 28 this season (latest first: 6, 2, 0, 1, 0); 13 of 69 last season (19%, avg 0.8).",
+    "Pts+Rebs+Asts 17.5 (FanDuel over -122, under -108): over in 4 of 28 this season (latest first: 22, 19, 10, 30, 17); 19 of 69 last season (28%, avg 13.8).",
+    "Against ATL \u2014 this season (2026-27): 2 games, 6.0 pts (Oct 23: 6, Nov 20: 6); last season (2025-26): 3 games, 6.3 pts (Dec 18: 8, Feb 7: 6, Feb 11: 5)."
+   ]
+  },
+  {
+   "player": "Cooper Flagg",
+   "team": "DAL",
+   "opp": "PHX",
+   "game": "PHX @ DAL",
+   "start_time": "2026-12-27T01:10:00.000Z",
+   "games_cur": 28,
+   "games_prev": 70,
+   "props": [
+    {
+     "stat": "Points",
+     "line": 29.5,
      "over": -120,
      "under": -110
     },
     {
      "stat": "Rebounds",
-     "line": 8.5,
-     "over": -138,
-     "under": 104
-    },
-    {
-     "stat": "Assists",
-     "line": 3.5,
-     "over": 118,
-     "under": -158
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": 136,
-     "under": -182
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 30.5,
-     "over": -112,
-     "under": -118
-    }
-   ],
-   "text": [
-    "Bam Adebayo (MIA) visits BOS tonight. This season (2026-27): 19.5 pts, 8.6 reb, 3.4 ast in 33.3 min over 30 games. Last season (2025-26): 20.1 pts, 10.0 reb, 3.2 ast over 73 games.",
-    "Points 17.5 (FanDuel over -120, under -110): over in 20 of 30 this season (latest first: 4, 24, 30, 18, 30); 45 of 73 last season (62%, avg 20.1).",
-    "Rebounds 8.5 (FanDuel over -138, under +104): over in 15 of 30 this season (latest first: 6, 8, 15, 10, 5); 51 of 73 last season (70%, avg 10.0).",
-    "Assists 3.5 (FanDuel over +118, under -158): over in 13 of 30 this season (latest first: 7, 0, 2, 4, 1); 28 of 73 last season (38%, avg 3.2).",
-    "3-PT Made 1.5 (FanDuel over +136, under -182): over in 10 of 30 this season (latest first: 0, 0, 2, 2, 2); 33 of 73 last season (45%, avg 1.7).",
-    "Pts+Rebs+Asts 30.5 (FanDuel over -112, under -118): over in 17 of 30 this season (latest first: 17, 32, 47, 32, 36); 39 of 73 last season (53%, avg 33.3).",
-    "Against BOS \u2014 this season (2026-27): none; last season (2025-26): 4 games, 20.8 pts (Dec 19: 16, Jan 15: 22, Feb 6: 16, Apr 1: 29)."
-   ]
-  },
-  {
-   "player": "Klay Thompson",
-   "team": "MIA",
-   "opp": "BOS",
-   "game": "MIA @ BOS",
-   "start_time": "2026-12-25T19:30:00.000Z",
-   "games_cur": 29,
-   "games_prev": 69,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 13.5,
-     "over": -112,
-     "under": -118
-    },
-    {
-     "stat": "Rebounds",
-     "line": 2.5,
-     "over": 138,
-     "under": -186
-    },
-    {
-     "stat": "Assists",
-     "line": 1.5,
-     "over": -136,
-     "under": 102
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 3.5,
-     "over": -102,
-     "under": -130
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 17.5,
-     "over": -114,
-     "under": -114
-    }
-   ],
-   "text": [
-    "Klay Thompson (MIA) visits BOS tonight. This season (2026-27): 14.2 pts, 2.0 reb, 2.1 ast in 24.8 min over 29 games. Last season (2025-26, with DAL): 11.7 pts, 2.1 reb, 1.4 ast over 69 games. That is 2.5 points a game up on last season, on 29 games.",
-    "Points 13.5 (FanDuel over -112, under -118): over in 15 of 29 this season (latest first: 14, 18, 11, 14, 11); 23 of 69 last season (33%, avg 11.7).",
-    "Rebounds 2.5 (FanDuel over +138, under -186): over in 10 of 29 this season (latest first: 3, 1, 2, 4, 2); 24 of 69 last season (35%, avg 2.1).",
-    "Assists 1.5 (FanDuel over -136, under +102): over in 16 of 29 this season (latest first: 1, 2, 1, 1, 2); 27 of 69 last season (39%, avg 1.4).",
-    "3-PT Made 3.5 (FanDuel over -102, under -130): over in 13 of 29 this season (latest first: 3, 4, 3, 4, 3); 25 of 69 last season (36%, avg 2.9).",
-    "Pts+Rebs+Asts 17.5 (FanDuel over -114, under -114): over in 15 of 29 this season (latest first: 18, 21, 14, 19, 15); 22 of 69 last season (32%, avg 15.2).",
-    "Against BOS \u2014 this season (2026-27): none; last season (2025-26): 2 games, 11.5 pts (Feb 3: 4, Mar 6: 19)."
-   ]
-  },
-  {
-   "player": "Davion Mitchell",
-   "team": "MIA",
-   "opp": "BOS",
-   "game": "MIA @ BOS",
-   "start_time": "2026-12-25T19:30:00.000Z",
-   "games_cur": 29,
-   "games_prev": 70,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 12.5,
-     "over": -102,
-     "under": -130
-    },
-    {
-     "stat": "Rebounds",
-     "line": 2.5,
-     "over": -128,
-     "under": -104
-    },
-    {
-     "stat": "Assists",
      "line": 7.5,
-     "over": -136,
-     "under": 102
+     "over": 114,
+     "under": -152
+    },
+    {
+     "stat": "Assists",
+     "line": 8.5,
+     "over": -130,
+     "under": -102
     },
     {
      "stat": "3-PT Made",
      "line": 1.5,
-     "over": -128,
-     "under": -104
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 23.5,
-     "over": -104,
-     "under": -128
-    }
-   ],
-   "text": [
-    "Davion Mitchell (MIA) visits BOS tonight. This season (2026-27): 15.3 pts, 2.6 reb, 8.9 ast in 35.1 min over 29 games. Last season (2025-26): 9.3 pts, 2.7 reb, 6.5 ast over 70 games. That is 6.0 points a game up on last season, on 29 games.",
-    "Points 12.5 (FanDuel over -102, under -130): over in 20 of 29 this season (latest first: 12, 14, 9, 16, 10); 17 of 70 last season (24%, avg 9.3).",
-    "Rebounds 2.5 (FanDuel over -128, under -104): over in 13 of 29 this season (latest first: 2, 3, 3, 6, 4); 33 of 70 last season (47%, avg 2.7).",
-    "Assists 7.5 (FanDuel over -136, under +102): over in 22 of 29 this season (latest first: 9, 9, 9, 10, 14); 24 of 70 last season (34%, avg 6.5).",
-    "3-PT Made 1.5 (FanDuel over -128, under -104): over in 15 of 29 this season (latest first: 1, 1, 0, 1, 2); 29 of 70 last season (41%, avg 1.3).",
-    "Pts+Rebs+Asts 23.5 (FanDuel over -104, under -128): over in 17 of 29 this season (latest first: 23, 26, 21, 32, 28); 11 of 70 last season (16%, avg 18.5).",
-    "Against BOS \u2014 this season (2026-27): none; last season (2025-26): 2 games, 17.0 pts (Feb 6: 13, Apr 1: 21)."
-   ]
-  },
-  {
-   "player": "Pelle Larsson",
-   "team": "MIA",
-   "opp": "BOS",
-   "game": "MIA @ BOS",
-   "start_time": "2026-12-25T19:30:00.000Z",
-   "games_cur": 26,
-   "games_prev": 70,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 10.5,
-     "over": -102,
-     "under": -130
-    },
-    {
-     "stat": "Rebounds",
-     "line": 3.5,
-     "over": 102,
-     "under": -136
-    }
-   ],
-   "text": [
-    "Pelle Larsson (MIA) visits BOS tonight. This season (2026-27): 11.2 pts, 3.2 reb, 3.1 ast in 28.0 min over 26 games. Last season (2025-26): 11.4 pts, 3.5 reb, 3.4 ast over 70 games.",
-    "Points 10.5 (FanDuel over -102, under -130): over in 15 of 26 this season (latest first: 11, 20, 8, 18, 8); 33 of 70 last season (47%, avg 11.4).",
-    "Rebounds 3.5 (FanDuel over +102, under -136): over in 9 of 26 this season (latest first: 0, 10, 4, 3, 4); 30 of 70 last season (43%, avg 3.5).",
-    "Against BOS \u2014 this season (2026-27): none; last season (2025-26): 3 games, 8.3 pts (Jan 15: 7, Feb 6: 0, Apr 1: 18)."
-   ]
-  },
-  {
-   "player": "Austin Reaves",
-   "team": "LAL",
-   "opp": "PHI",
-   "game": "PHI @ LAL",
-   "start_time": "2026-12-25T22:00:00.000Z",
-   "games_cur": 24,
-   "games_prev": 51,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 28.5,
-     "over": -114,
-     "under": -114
-    },
-    {
-     "stat": "Rebounds",
-     "line": 4.5,
-     "over": -106,
-     "under": -125
-    },
-    {
-     "stat": "Assists",
-     "line": 6.5,
-     "over": -108,
-     "under": -122
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 2.5,
      "over": -130,
      "under": -102
     },
     {
      "stat": "Pts+Rebs+Asts",
-     "line": 39.5,
-     "over": -122,
-     "under": -108
+     "line": 46.5,
+     "over": -110,
+     "under": -120
     }
    ],
    "text": [
-    "Austin Reaves (LAL) hosts PHI tonight. This season (2026-27): 25.1 pts, 4.0 reb, 5.2 ast in 35.9 min over 24 games. Last season (2025-26): 23.3 pts, 4.7 reb, 5.5 ast over 51 games.",
-    "Points 28.5 (FanDuel over -114, under -114): over in 6 of 24 this season (latest first: 18, 16, 27, 35, 35); 13 of 51 last season (25%, avg 23.3).",
-    "Rebounds 4.5 (FanDuel over -106, under -125): over in 7 of 24 this season (latest first: 3, 2, 4, 6, 10); 26 of 51 last season (51%, avg 4.7).",
-    "Assists 6.5 (FanDuel over -108, under -122): over in 6 of 24 this season (latest first: 4, 6, 8, 8, 4); 20 of 51 last season (39%, avg 5.5).",
-    "3-PT Made 2.5 (FanDuel over -130, under -102): over in 11 of 24 this season (latest first: 1, 0, 4, 6, 5); 17 of 51 last season (33%, avg 2.3).",
-    "Pts+Rebs+Asts 39.5 (FanDuel over -122, under -108): over in 6 of 24 this season (latest first: 25, 24, 39, 49, 49); 16 of 51 last season (31%, avg 33.5).",
-    "Against PHI \u2014 this season (2026-27): none; last season (2025-26): 2 games, 23.0 pts (Dec 7: 11, Feb 5: 35)."
+    "Cooper Flagg (DAL) hosts PHX tonight. This season (2026-27): 27.1 pts, 6.9 reb, 7.9 ast in 35.1 min over 28 games. Last season (2025-26): 21.0 pts, 6.7 reb, 4.5 ast over 70 games. That is 6.1 points a game up on last season, on 28 games.",
+    "Points 29.5 (FanDuel over -120, under -110): over in 10 of 28 this season (latest first: 39, 29, 48, 19, 35); 11 of 70 last season (16%, avg 21.0).",
+    "Rebounds 7.5 (FanDuel over +114, under -152): over in 9 of 28 this season (latest first: 7, 8, 7, 13, 7); 25 of 70 last season (36%, avg 6.7).",
+    "Assists 8.5 (FanDuel over -130, under -102): over in 10 of 28 this season (latest first: 15, 7, 8, 13, 13); 5 of 70 last season (7%, avg 4.5).",
+    "3-PT Made 1.5 (FanDuel over -130, under -102): over in 15 of 28 this season (latest first: 2, 3, 2, 1, 1); 19 of 70 last season (27%, avg 1.0).",
+    "Pts+Rebs+Asts 46.5 (FanDuel over -110, under -120): over in 9 of 28 this season (latest first: 61, 44, 63, 45, 55); 7 of 70 last season (10%, avg 32.2).",
+    "Against PHX \u2014 this season (2026-27): 1 game, 34.0 pts (Nov 27: 34); last season (2025-26): 3 games, 18.0 pts (Nov 12: 16, Feb 10: 27, Apr 8: 11)."
    ]
   },
   {
-   "player": "Quentin Grimes",
-   "team": "LAL",
-   "opp": "PHI",
-   "game": "PHI @ LAL",
-   "start_time": "2026-12-25T22:00:00.000Z",
-   "games_cur": 28,
-   "games_prev": 75,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 17.5,
-     "over": -122,
-     "under": -108
-    },
-    {
-     "stat": "Rebounds",
-     "line": 3.5,
-     "over": -132,
-     "under": 100
-    },
-    {
-     "stat": "Assists",
-     "line": 3.5,
-     "over": -146,
-     "under": 110
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 2.5,
-     "over": 142,
-     "under": -192
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 25.5,
-     "over": -118,
-     "under": -112
-    }
-   ],
-   "text": [
-    "Quentin Grimes (LAL) hosts PHI tonight. This season (2026-27): 12.4 pts, 3.1 reb, 3.0 ast in 29.0 min over 28 games. Last season (2025-26, with PHI): 13.4 pts, 3.6 reb, 3.3 ast over 75 games.",
-    "Points 17.5 (FanDuel over -122, under -108): over in 7 of 28 this season (latest first: 4, 3, 25, 9, 14); 20 of 75 last season (27%, avg 13.4).",
-    "Rebounds 3.5 (FanDuel over -132, under +100): over in 10 of 28 this season (latest first: 4, 3, 3, 2, 4); 34 of 75 last season (45%, avg 3.6).",
-    "Assists 3.5 (FanDuel over -146, under +110): over in 12 of 28 this season (latest first: 2, 0, 7, 3, 1); 29 of 75 last season (39%, avg 3.3).",
-    "3-PT Made 2.5 (FanDuel over +142, under -192): over in 7 of 28 this season (latest first: 0, 0, 2, 3, 3); 20 of 75 last season (27%, avg 1.7).",
-    "Pts+Rebs+Asts 25.5 (FanDuel over -118, under -112): over in 7 of 28 this season (latest first: 10, 6, 35, 14, 19); 17 of 75 last season (23%, avg 20.3).",
-    "Against PHI \u2014 this season (2026-27): none; last season (2025-26): none."
-   ]
-  },
-  {
-   "player": "Collin Sexton",
-   "team": "LAL",
-   "opp": "PHI",
-   "game": "PHI @ LAL",
-   "start_time": "2026-12-25T22:00:00.000Z",
+   "player": "Daniel Gafford",
+   "team": "DAL",
+   "opp": "PHX",
+   "game": "PHX @ DAL",
+   "start_time": "2026-12-27T01:10:00.000Z",
    "games_cur": 29,
-   "games_prev": 68,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 13.5,
-     "over": -136,
-     "under": 102
-    },
-    {
-     "stat": "Rebounds",
-     "line": 2.5,
-     "over": 152,
-     "under": -205
-    },
-    {
-     "stat": "Assists",
-     "line": 2.5,
-     "over": -140,
-     "under": 106
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": 104,
-     "under": -138
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 19.5,
-     "over": -114,
-     "under": -118
-    }
-   ],
-   "text": [
-    "Collin Sexton (LAL) hosts PHI tonight. This season (2026-27): 10.1 pts, 1.8 reb, 2.2 ast in 17.2 min over 29 games. Last season (2025-26, with CHI): 15.4 pts, 2.3 reb, 3.3 ast over 68 games. That is 5.4 points a game down from last season, on 29 games.",
-    "Points 13.5 (FanDuel over -136, under +102): over in 7 of 29 this season (latest first: 10, 10, 14, 8, 6); 43 of 68 last season (63%, avg 15.4).",
-    "Rebounds 2.5 (FanDuel over +152, under -205): over in 8 of 29 this season (latest first: 0, 1, 2, 3, 1); 26 of 68 last season (38%, avg 2.3).",
-    "Assists 2.5 (FanDuel over -140, under +106): over in 11 of 29 this season (latest first: 1, 1, 4, 2, 1); 40 of 68 last season (59%, avg 3.3).",
-    "3-PT Made 1.5 (FanDuel over +104, under -138): over in 7 of 29 this season (latest first: 2, 2, 0, 1, 0); 31 of 68 last season (46%, avg 1.6).",
-    "Pts+Rebs+Asts 19.5 (FanDuel over -114, under -118): over in 6 of 29 this season (latest first: 11, 12, 20, 13, 8); 41 of 68 last season (60%, avg 21.0).",
-    "Against PHI \u2014 this season (2026-27): none; last season (2025-26): 3 games, 15.7 pts (Oct 25: 21, Jan 26: 10, Mar 25: 16)."
-   ]
-  },
-  {
-   "player": "Walker Kessler",
-   "team": "LAL",
-   "opp": "PHI",
-   "game": "PHI @ LAL",
-   "start_time": "2026-12-25T22:00:00.000Z",
-   "games_cur": 29,
-   "games_prev": 5,
+   "games_prev": 55,
    "props": [
     {
      "stat": "Points",
      "line": 12.5,
-     "over": -128,
-     "under": -104
+     "over": -130,
+     "under": -102
     },
     {
      "stat": "Rebounds",
-     "line": 11.5,
-     "over": -114,
-     "under": -114
-    }
-   ],
-   "text": [
-    "Walker Kessler (LAL) hosts PHI tonight. This season (2026-27): 12.4 pts, 11.2 reb, 2.0 ast in 31.8 min over 29 games. Last season (2025-26, with UTA): 14.4 pts, 10.8 reb, 3.0 ast over 5 games.",
-    "Points 12.5 (FanDuel over -128, under -104): over in 11 of 29 this season (latest first: 5, 17, 12, 12, 7); 3 of 5 last season (60%, avg 14.4).",
-    "Rebounds 11.5 (FanDuel over -114, under -114): over in 14 of 29 this season (latest first: 4, 20, 13, 8, 12); 2 of 5 last season (40%, avg 10.8).",
-    "Against PHI \u2014 this season (2026-27): none; last season (2025-26): none."
-   ]
-  },
-  {
-   "player": "Ziaire Williams",
-   "team": "LAL",
-   "opp": "PHI",
-   "game": "PHI @ LAL",
-   "start_time": "2026-12-25T22:00:00.000Z",
-   "games_cur": 27,
-   "games_prev": 56,
-   "props": [
-    {
-     "stat": "Points",
      "line": 8.5,
-     "over": 100,
-     "under": -132
-    },
-    {
-     "stat": "Rebounds",
-     "line": 2.5,
-     "over": -158,
-     "under": 118
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": 120,
-     "under": -160
-    }
-   ],
-   "text": [
-    "Ziaire Williams (LAL) hosts PHI tonight. This season (2026-27): 8.7 pts, 2.7 reb, 1.4 ast in 22.1 min over 27 games. Last season (2025-26, with BKN): 10.2 pts, 2.4 reb, 1.1 ast over 56 games.",
-    "Points 8.5 (FanDuel over +100, under -132): over in 14 of 27 this season (latest first: 16, 5, 14, 3, 3); 34 of 56 last season (61%, avg 10.2).",
-    "Rebounds 2.5 (FanDuel over -158, under +118): over in 13 of 27 this season (latest first: 1, 3, 6, 1, 3); 23 of 56 last season (41%, avg 2.4).",
-    "3-PT Made 1.5 (FanDuel over +120, under -160): over in 11 of 27 this season (latest first: 2, 1, 3, 1, 1); 24 of 56 last season (43%, avg 1.5).",
-    "Against PHI \u2014 this season (2026-27): none; last season (2025-26): 4 games, 10.2 pts (Nov 2: 13, Nov 28: 10, Dec 23: 9, Mar 14: 9)."
-   ]
-  },
-  {
-   "player": "Jake Laravia",
-   "team": "LAL",
-   "opp": "PHI",
-   "game": "PHI @ LAL",
-   "start_time": "2026-12-25T22:00:00.000Z",
-   "games_cur": 29,
-   "games_prev": 82,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 7.5,
-     "over": -114,
-     "under": -114
-    },
-    {
-     "stat": "Rebounds",
-     "line": 4.5,
-     "over": -144,
-     "under": 108
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": 152,
-     "under": -205
-    }
-   ],
-   "text": [
-    "Jake Laravia (LAL) hosts PHI tonight. This season (2026-27): 6.9 pts, 4.3 reb, 1.9 ast in 26.5 min over 29 games. Last season (2025-26): 8.2 pts, 4.0 reb, 1.8 ast over 82 games.",
-    "Points 7.5 (FanDuel over -114, under -114): over in 12 of 29 this season (latest first: 4, 9, 13, 11, 6); 35 of 82 last season (43%, avg 8.2).",
-    "Rebounds 4.5 (FanDuel over -144, under +108): over in 10 of 29 this season (latest first: 3, 5, 2, 2, 4); 37 of 82 last season (45%, avg 4.0).",
-    "3-PT Made 1.5 (FanDuel over +152, under -205): over in 11 of 29 this season (latest first: 1, 1, 2, 2, 0); 22 of 82 last season (27%, avg 1.0).",
-    "Against PHI \u2014 this season (2026-27): none; last season (2025-26): 2 games, 9.0 pts (Dec 7: 4, Feb 5: 14)."
-   ]
-  },
-  {
-   "player": "Matisse Thybulle",
-   "team": "LAL",
-   "opp": "PHI",
-   "game": "PHI @ LAL",
-   "start_time": "2026-12-25T22:00:00.000Z",
-   "games_cur": 29,
-   "games_prev": 30,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 6.5,
-     "over": 100,
-     "under": -132
-    },
-    {
-     "stat": "Rebounds",
-     "line": 2.5,
-     "over": -118,
-     "under": -112
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": 120,
-     "under": -160
-    }
-   ],
-   "text": [
-    "Matisse Thybulle (LAL) hosts PHI tonight. This season (2026-27): 6.4 pts, 2.4 reb, 1.0 ast in 23.2 min over 29 games. Last season (2025-26, with POR): 5.8 pts, 2.0 reb, 0.9 ast over 30 games.",
-    "Points 6.5 (FanDuel over +100, under -132): over in 12 of 29 this season (latest first: 0, 3, 0, 0, 9); 8 of 30 last season (27%, avg 5.8).",
-    "Rebounds 2.5 (FanDuel over -118, under -112): over in 11 of 29 this season (latest first: 4, 1, 0, 4, 2); 10 of 30 last season (33%, avg 2.0).",
-    "3-PT Made 1.5 (FanDuel over +120, under -160): over in 12 of 29 this season (latest first: 0, 1, 0, 0, 1); 8 of 30 last season (27%, avg 1.2).",
-    "Against PHI \u2014 this season (2026-27): none; last season (2025-26): 1 game, 5.0 pts (Mar 15: 5)."
-   ]
-  },
-  {
-   "player": "Tyrese Maxey",
-   "team": "PHI",
-   "opp": "LAL",
-   "game": "PHI @ LAL",
-   "start_time": "2026-12-25T22:00:00.000Z",
-   "games_cur": 29,
-   "games_prev": 70,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 25.5,
      "over": -104,
      "under": -128
     },
     {
-     "stat": "Rebounds",
-     "line": 3.5,
-     "over": 100,
-     "under": -132
-    },
-    {
      "stat": "Assists",
-     "line": 4.5,
-     "over": -136,
-     "under": 102
-    },
-    {
-     "stat": "3-PT Made",
      "line": 2.5,
-     "over": 118,
-     "under": -158
+     "over": -102,
+     "under": -130
     },
     {
      "stat": "Pts+Rebs+Asts",
-     "line": 33.5,
-     "over": -114,
-     "under": -114
+     "line": 24.5,
+     "over": -110,
+     "under": -120
     }
    ],
    "text": [
-    "Tyrese Maxey (PHI) visits LAL tonight. This season (2026-27): 24.0 pts, 3.3 reb, 5.1 ast in 35.0 min over 29 games. Last season (2025-26): 28.3 pts, 4.1 reb, 6.6 ast over 70 games. That is 4.3 points a game down from last season, on 29 games.",
-    "Points 25.5 (FanDuel over -104, under -128): over in 16 of 29 this season (latest first: 17, 18, 31, 15, 29); 47 of 70 last season (67%, avg 28.3).",
-    "Rebounds 3.5 (FanDuel over +100, under -132): over in 15 of 29 this season (latest first: 6, 1, 2, 3, 1); 37 of 70 last season (53%, avg 4.1).",
-    "Assists 4.5 (FanDuel over -136, under +102): over in 13 of 29 this season (latest first: 2, 3, 4, 2, 2); 53 of 70 last season (76%, avg 6.6).",
-    "3-PT Made 2.5 (FanDuel over +118, under -158): over in 11 of 29 this season (latest first: 0, 1, 5, 1, 0); 40 of 70 last season (57%, avg 3.1).",
-    "Pts+Rebs+Asts 33.5 (FanDuel over -114, under -114): over in 16 of 29 this season (latest first: 25, 22, 37, 20, 32); 53 of 70 last season (76%, avg 39.0).",
-    "Against LAL \u2014 this season (2026-27): none; last season (2025-26): 2 games, 27.0 pts (Dec 7: 28, Feb 5: 26)."
+    "Daniel Gafford (DAL) hosts PHX tonight. This season (2026-27): 10.5 pts, 6.4 reb, 2.2 ast in 24.6 min over 29 games. Last season (2025-26): 9.5 pts, 6.9 reb, 1.1 ast over 55 games.",
+    "Points 12.5 (FanDuel over -130, under -102): over in 9 of 29 this season (latest first: 12, 13, 7, 18, 9); 15 of 55 last season (27%, avg 9.5).",
+    "Rebounds 8.5 (FanDuel over -104, under -128): over in 8 of 29 this season (latest first: 7, 13, 5, 8, 7); 13 of 55 last season (24%, avg 6.9).",
+    "Assists 2.5 (FanDuel over -102, under -130): over in 11 of 29 this season (latest first: 5, 6, 0, 0, 3); 7 of 55 last season (13%, avg 1.1).",
+    "Pts+Rebs+Asts 24.5 (FanDuel over -110, under -120): over in 8 of 29 this season (latest first: 24, 32, 12, 26, 19); 11 of 55 last season (20%, avg 17.5).",
+    "Against PHX \u2014 this season (2026-27): 1 game, 8.0 pts (Nov 27: 8); last season (2025-26): 2 games, 9.5 pts (Nov 12: 15, Feb 10: 4)."
    ]
   },
   {
-   "player": "Jaylen Brown",
-   "team": "PHI",
-   "opp": "LAL",
-   "game": "PHI @ LAL",
-   "start_time": "2026-12-25T22:00:00.000Z",
-   "games_cur": 19,
-   "games_prev": 71,
+   "player": "Morez Johnson Jr.",
+   "team": "DAL",
+   "opp": "PHX",
+   "game": "PHX @ DAL",
+   "start_time": "2026-12-27T01:10:00.000Z",
+   "games_cur": 28,
+   "games_prev": 0,
    "props": [
     {
      "stat": "Points",
-     "line": 22.5,
+     "line": 12.5,
      "over": -102,
      "under": -130
     },
     {
      "stat": "Rebounds",
-     "line": 5.5,
-     "over": -114,
-     "under": -114
+     "line": 7.5,
+     "over": -102,
+     "under": -130
     },
     {
      "stat": "Assists",
-     "line": 3.5,
-     "over": 120,
-     "under": -160
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
+     "line": 2.5,
      "over": 108,
      "under": -144
     },
     {
      "stat": "Pts+Rebs+Asts",
-     "line": 31.5,
-     "over": -110,
-     "under": -120
-    }
-   ],
-   "text": [
-    "Jaylen Brown (PHI) visits LAL tonight. This season (2026-27): 20.7 pts, 5.6 reb, 3.4 ast in 32.6 min over 19 games. Last season (2025-26, with BOS): 28.7 pts, 6.9 reb, 5.1 ast over 71 games. That is 8.0 points a game down from last season, on 19 games.",
-    "Points 22.5 (FanDuel over -102, under -130): over in 7 of 19 this season (latest first: 20, 25, 6, 6, 20); 61 of 71 last season (86%, avg 28.7).",
-    "Rebounds 5.5 (FanDuel over -114, under -114): over in 8 of 19 this season (latest first: 5, 3, 3, 1, 2); 51 of 71 last season (72%, avg 6.9).",
-    "Assists 3.5 (FanDuel over +120, under -160): over in 11 of 19 this season (latest first: 6, 2, 2, 1, 4); 53 of 71 last season (75%, avg 5.1).",
-    "3-PT Made 1.5 (FanDuel over +108, under -144): over in 10 of 19 this season (latest first: 2, 1, 0, 0, 1); 42 of 71 last season (59%, avg 2.0).",
-    "Pts+Rebs+Asts 31.5 (FanDuel over -110, under -120): over in 9 of 19 this season (latest first: 31, 30, 11, 8, 26); 62 of 71 last season (87%, avg 40.8).",
-    "Against LAL \u2014 this season (2026-27): none; last season (2025-26): 2 games, 31.0 pts (Dec 5: 30, Feb 22: 32)."
-   ]
-  },
-  {
-   "player": "LeBron James",
-   "team": "PHI",
-   "opp": "LAL",
-   "game": "PHI @ LAL",
-   "start_time": "2026-12-25T22:00:00.000Z",
-   "games_cur": 23,
-   "games_prev": 60,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 19.5,
-     "over": -114,
-     "under": -114
-    },
-    {
-     "stat": "Rebounds",
-     "line": 6.5,
+     "line": 22.5,
      "over": -112,
      "under": -118
-    },
-    {
-     "stat": "Assists",
-     "line": 6.5,
-     "over": -128,
-     "under": -104
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": -146,
-     "under": 110
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 33.5,
-     "over": -110,
-     "under": -120
     }
    ],
    "text": [
-    "LeBron James (PHI) visits LAL tonight. This season (2026-27): 17.8 pts, 6.4 reb, 6.5 ast in 32.9 min over 23 games. Last season (2025-26, with LAL): 20.9 pts, 6.1 reb, 7.2 ast over 60 games. That is 3.1 points a game down from last season, on 23 games.",
-    "Points 19.5 (FanDuel over -114, under -114): over in 11 of 23 this season (latest first: 21, 21, 14, 16, 12); 35 of 60 last season (58%, avg 20.9).",
-    "Rebounds 6.5 (FanDuel over -112, under -118): over in 13 of 23 this season (latest first: 5, 7, 1, 4, 8); 23 of 60 last season (38%, avg 6.1).",
-    "Assists 6.5 (FanDuel over -128, under -104): over in 9 of 23 this season (latest first: 9, 6, 6, 5, 4); 31 of 60 last season (52%, avg 7.2).",
-    "3-PT Made 1.5 (FanDuel over -146, under +110): over in 12 of 23 this season (latest first: 5, 3, 2, 3, 1); 23 of 60 last season (38%, avg 1.3).",
-    "Pts+Rebs+Asts 33.5 (FanDuel over -110, under -120): over in 7 of 23 this season (latest first: 35, 34, 21, 25, 24); 28 of 60 last season (47%, avg 34.2).",
-    "Against LAL \u2014 this season (2026-27): none; last season (2025-26): none."
+    "Morez Johnson Jr. (DAL) hosts PHX tonight. This season (2026-27): 7.4 pts, 5.2 reb, 1.6 ast in 19.7 min over 28 games. No 2025-26 NBA games to compare against.",
+    "Points 12.5 (FanDuel over -102, under -130): over in 5 of 28 this season (latest first: 14, 16, 14, 3, 12).",
+    "Rebounds 7.5 (FanDuel over -102, under -130): over in 7 of 28 this season (latest first: 5, 13, 9, 2, 9).",
+    "Assists 2.5 (FanDuel over +108, under -144): over in 4 of 28 this season (latest first: 2, 2, 5, 1, 1).",
+    "Pts+Rebs+Asts 22.5 (FanDuel over -112, under -118): over in 3 of 28 this season (latest first: 21, 31, 28, 6, 22).",
+    "Against PHX \u2014 this season (2026-27): 1 game, 4.0 pts (Nov 27: 4); last season (2025-26): none."
    ]
   },
   {
-   "player": "VJ Edgecombe",
-   "team": "PHI",
-   "opp": "LAL",
-   "game": "PHI @ LAL",
-   "start_time": "2026-12-25T22:00:00.000Z",
+   "player": "Zaccharie Risacher",
+   "team": "DAL",
+   "opp": "PHX",
+   "game": "PHX @ DAL",
+   "start_time": "2026-12-27T01:10:00.000Z",
    "games_cur": 29,
-   "games_prev": 75,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 12.5,
-     "over": -130,
-     "under": -102
-    },
-    {
-     "stat": "Rebounds",
-     "line": 5.5,
-     "over": -112,
-     "under": -118
-    },
-    {
-     "stat": "Assists",
-     "line": 3.5,
-     "over": -162,
-     "under": 122
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": -106,
-     "under": -125
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 22.5,
-     "over": -122,
-     "under": -108
-    }
-   ],
-   "text": [
-    "VJ Edgecombe (PHI) visits LAL tonight. This season (2026-27): 13.0 pts, 5.6 reb, 4.5 ast in 34.2 min over 29 games. Last season (2025-26): 16.0 pts, 5.6 reb, 4.2 ast over 75 games. That is 3.0 points a game down from last season, on 29 games.",
-    "Points 12.5 (FanDuel over -130, under -102): over in 14 of 29 this season (latest first: 7, 9, 16, 5, 9); 47 of 75 last season (63%, avg 16.0).",
-    "Rebounds 5.5 (FanDuel over -112, under -118): over in 15 of 29 this season (latest first: 1, 7, 5, 3, 5); 41 of 75 last season (55%, avg 5.6).",
-    "Assists 3.5 (FanDuel over -162, under +122): over in 19 of 29 this season (latest first: 3, 5, 4, 4, 6); 44 of 75 last season (59%, avg 4.2).",
-    "3-PT Made 1.5 (FanDuel over -106, under -125): over in 10 of 29 this season (latest first: 1, 0, 3, 1, 0); 42 of 75 last season (56%, avg 2.0).",
-    "Pts+Rebs+Asts 22.5 (FanDuel over -122, under -108): over in 16 of 29 this season (latest first: 11, 21, 25, 12, 20); 45 of 75 last season (60%, avg 25.8).",
-    "Against LAL \u2014 this season (2026-27): none; last season (2025-26): 2 games, 17.0 pts (Dec 7: 15, Feb 5: 19)."
-   ]
-  },
-  {
-   "player": "Anfernee Simons",
-   "team": "PHI",
-   "opp": "LAL",
-   "game": "PHI @ LAL",
-   "start_time": "2026-12-25T22:00:00.000Z",
-   "games_cur": 30,
-   "games_prev": 55,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 6.5,
-     "over": -108,
-     "under": -122
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": 112,
-     "under": -148
-    }
-   ],
-   "text": [
-    "Anfernee Simons (PHI) visits LAL tonight. This season (2026-27): 9.4 pts, 1.5 reb, 1.1 ast in 21.7 min over 30 games. Last season (2025-26, with CHI): 14.3 pts, 2.5 reb, 2.4 ast over 55 games. That is 4.9 points a game down from last season, on 30 games.",
-    "Points 6.5 (FanDuel over -108, under -122): over in 16 of 30 this season (latest first: 12, 5, 2, 8, 9); 48 of 55 last season (87%, avg 14.3).",
-    "3-PT Made 1.5 (FanDuel over +112, under -148): over in 15 of 30 this season (latest first: 2, 1, 0, 2, 3); 40 of 55 last season (73%, avg 2.7).",
-    "Against LAL \u2014 this season (2026-27): none; last season (2025-26): 1 game, 8.0 pts (Dec 5: 8)."
-   ]
-  },
-  {
-   "player": "Adem Bona",
-   "team": "PHI",
-   "opp": "LAL",
-   "game": "PHI @ LAL",
-   "start_time": "2026-12-25T22:00:00.000Z",
-   "games_cur": 22,
-   "games_prev": 71,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 5.5,
-     "over": -128,
-     "under": -104
-    },
-    {
-     "stat": "Rebounds",
-     "line": 5.5,
-     "over": -114,
-     "under": -114
-    }
-   ],
-   "text": [
-    "Adem Bona (PHI) visits LAL tonight. This season (2026-27): 3.0 pts, 4.3 reb, 0.6 ast in 14.5 min over 22 games. Last season (2025-26): 4.8 pts, 4.3 reb, 0.5 ast over 71 games.",
-    "Points 5.5 (FanDuel over -128, under -104): over in 5 of 22 this season (latest first: 8, 4, 0, 2, 2); 26 of 71 last season (37%, avg 4.8).",
-    "Rebounds 5.5 (FanDuel over -114, under -114): over in 6 of 22 this season (latest first: 5, 3, 0, 3, 6); 21 of 71 last season (30%, avg 4.3).",
-    "Against LAL \u2014 this season (2026-27): none; last season (2025-26): 1 game, 2.0 pts (Feb 5: 2)."
-   ]
-  },
-  {
-   "player": "Dean Wade",
-   "team": "PHI",
-   "opp": "LAL",
-   "game": "PHI @ LAL",
-   "start_time": "2026-12-25T22:00:00.000Z",
-   "games_cur": 18,
-   "games_prev": 59,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 3.5,
-     "over": -136,
-     "under": 102
-    },
-    {
-     "stat": "Rebounds",
-     "line": 3.5,
-     "over": -132,
-     "under": 100
-    }
-   ],
-   "text": [
-    "Dean Wade (PHI) visits LAL tonight. This season (2026-27): 4.7 pts, 4.3 reb, 1.8 ast in 26.0 min over 18 games. Last season (2025-26, with CLE): 5.8 pts, 4.2 reb, 1.5 ast over 59 games.",
-    "Points 3.5 (FanDuel over -136, under +102): over in 11 of 18 this season (latest first: 6, 6, 3, 5, 2); 40 of 59 last season (68%, avg 5.8).",
-    "Rebounds 3.5 (FanDuel over -132, under +100): over in 11 of 18 this season (latest first: 5, 1, 5, 4, 2); 33 of 59 last season (56%, avg 4.2).",
-    "Against LAL \u2014 this season (2026-27): none; last season (2025-26): 1 game, 11.0 pts (Jan 28: 11)."
-   ]
-  },
-  {
-   "player": "LaMelo Ball",
-   "team": "MIN",
-   "opp": "OKC",
-   "game": "OKC @ MIN",
-   "start_time": "2026-12-26T01:10:00.000Z",
-   "games_cur": 24,
-   "games_prev": 72,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 22.5,
-     "over": -111,
-     "under": -115
-    },
-    {
-     "stat": "Rebounds",
-     "line": 4.5,
-     "over": -136,
-     "under": 106
-    },
-    {
-     "stat": "Assists",
-     "line": 7.5,
-     "over": -106,
-     "under": -120
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 3.5,
-     "over": -140,
-     "under": 112
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 35.5,
-     "over": -108,
-     "under": -118
-    }
-   ],
-   "text": [
-    "LaMelo Ball (MIN) hosts OKC tonight. This season (2026-27): 19.1 pts, 4.3 reb, 6.5 ast in 29.5 min over 24 games. Last season (2025-26, with CHA): 20.1 pts, 4.8 reb, 7.1 ast over 72 games.",
-    "Points 22.5 (FanDuel over -111, under -115): over in 6 of 24 this season (latest first: 11, 39, 28, 22, 29); 20 of 72 last season (28%, avg 20.1).",
-    "Rebounds 4.5 (FanDuel over -136, under +106): over in 11 of 24 this season (latest first: 5, 4, 3, 5, 4); 38 of 72 last season (53%, avg 4.8).",
-    "Assists 7.5 (FanDuel over -106, under -120): over in 9 of 24 this season (latest first: 8, 7, 8, 17, 7); 33 of 72 last season (46%, avg 7.1).",
-    "3-PT Made 3.5 (FanDuel over -140, under +112): over in 12 of 24 this season (latest first: 1, 6, 2, 5, 7); 39 of 72 last season (54%, avg 3.8).",
-    "Pts+Rebs+Asts 35.5 (FanDuel over -108, under -118): over in 5 of 24 this season (latest first: 24, 50, 39, 44, 40); 19 of 72 last season (26%, avg 32.0).",
-    "Against OKC \u2014 this season (2026-27): 1 game, 19.0 pts (Nov 25: 19); last season (2025-26): 1 game, 16.0 pts (Jan 5: 16)."
-   ]
-  },
-  {
-   "player": "Jaden McDaniels",
-   "team": "MIN",
-   "opp": "OKC",
-   "game": "OKC @ MIN",
-   "start_time": "2026-12-26T01:10:00.000Z",
-   "games_cur": 30,
-   "games_prev": 73,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 19.5,
-     "over": -102,
-     "under": -125
-    },
-    {
-     "stat": "Rebounds",
-     "line": 5.5,
-     "over": -140,
-     "under": 110
-    },
-    {
-     "stat": "Assists",
-     "line": 4.5,
-     "over": 134,
-     "under": -172
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": -115,
-     "under": -111
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 29.5,
-     "over": -113,
-     "under": -113
-    }
-   ],
-   "text": [
-    "Jaden McDaniels (MIN) hosts OKC tonight. This season (2026-27): 17.0 pts, 6.6 reb, 3.8 ast in 34.3 min over 30 games. Last season (2025-26): 14.8 pts, 4.2 reb, 2.7 ast over 73 games. That is 2.2 points a game up on last season, on 30 games.",
-    "Points 19.5 (FanDuel over -102, under -125): over in 8 of 30 this season (latest first: 9, 13, 24, 15, 21); 17 of 73 last season (23%, avg 14.8).",
-    "Rebounds 5.5 (FanDuel over -140, under +110): over in 20 of 30 this season (latest first: 6, 4, 8, 5, 13); 21 of 73 last season (29%, avg 4.2).",
-    "Assists 4.5 (FanDuel over +134, under -172): over in 8 of 30 this season (latest first: 2, 0, 4, 4, 7); 11 of 73 last season (15%, avg 2.7).",
-    "3-PT Made 1.5 (FanDuel over -115, under -111): over in 14 of 30 this season (latest first: 0, 1, 2, 1, 2); 28 of 73 last season (38%, avg 1.4).",
-    "Pts+Rebs+Asts 29.5 (FanDuel over -113, under -113): over in 10 of 30 this season (latest first: 17, 17, 36, 24, 41); 9 of 73 last season (12%, avg 21.8).",
-    "Against OKC \u2014 this season (2026-27): 1 game, 32.0 pts (Nov 25: 32); last season (2025-26): 4 games, 11.5 pts (Nov 26: 10, Dec 19: 13, Jan 29: 21, Mar 15: 2)."
-   ]
-  },
-  {
-   "player": "Ayo Dosunmu",
-   "team": "MIN",
-   "opp": "OKC",
-   "game": "OKC @ MIN",
-   "start_time": "2026-12-26T01:10:00.000Z",
-   "games_cur": 31,
-   "games_prev": 69,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 18.5,
-     "over": -115,
-     "under": -111
-    },
-    {
-     "stat": "Rebounds",
-     "line": 4.5,
-     "over": 114,
-     "under": -146
-    },
-    {
-     "stat": "Assists",
-     "line": 3.5,
-     "over": -125,
-     "under": -102
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": -174,
-     "under": 136
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 26.5,
-     "over": -122,
-     "under": -104
-    }
-   ],
-   "text": [
-    "Ayo Dosunmu (MIN) hosts OKC tonight. This season (2026-27): 18.0 pts, 4.1 reb, 3.6 ast in 33.2 min over 31 games. Last season (2025-26): 14.8 pts, 3.4 reb, 3.6 ast over 69 games. That is 3.2 points a game up on last season, on 31 games.",
-    "Points 18.5 (FanDuel over -115, under -111): over in 14 of 31 this season (latest first: 14, 7, 16, 28, 18); 19 of 69 last season (28%, avg 14.8).",
-    "Rebounds 4.5 (FanDuel over +114, under -146): over in 9 of 31 this season (latest first: 2, 2, 4, 10, 4); 16 of 69 last season (23%, avg 3.4).",
-    "Assists 3.5 (FanDuel over -125, under -102): over in 14 of 31 this season (latest first: 6, 1, 4, 3, 2); 33 of 69 last season (48%, avg 3.6).",
-    "3-PT Made 1.5 (FanDuel over -174, under +136): over in 17 of 31 this season (latest first: 0, 1, 2, 1, 2); 38 of 69 last season (55%, avg 1.8).",
-    "Pts+Rebs+Asts 26.5 (FanDuel over -122, under -104): over in 14 of 31 this season (latest first: 22, 10, 24, 41, 24); 21 of 69 last season (30%, avg 21.9).",
-    "Against OKC \u2014 this season (2026-27): 1 game, 16.0 pts (Nov 25: 16); last season (2025-26): 1 game, 18.0 pts (Mar 15: 18)."
-   ]
-  },
-  {
-   "player": "Rudy Gobert",
-   "team": "MIN",
-   "opp": "OKC",
-   "game": "OKC @ MIN",
-   "start_time": "2026-12-26T01:10:00.000Z",
-   "games_cur": 29,
-   "games_prev": 76,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 10.5,
-     "over": -111,
-     "under": -115
-    },
-    {
-     "stat": "Rebounds",
-     "line": 11.5,
-     "over": -106,
-     "under": -120
-    },
-    {
-     "stat": "Assists",
-     "line": 1.5,
-     "over": -158,
-     "under": 124
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 23.5,
-     "over": -128,
-     "under": 100
-    }
-   ],
-   "text": [
-    "Rudy Gobert (MIN) hosts OKC tonight. This season (2026-27): 9.4 pts, 10.4 reb, 2.2 ast in 30.8 min over 29 games. Last season (2025-26): 10.9 pts, 11.5 reb, 1.7 ast over 76 games.",
-    "Points 10.5 (FanDuel over -111, under -115): over in 10 of 29 this season (latest first: 23, 13, 13, 5, 9); 37 of 76 last season (49%, avg 10.9).",
-    "Rebounds 11.5 (FanDuel over -106, under -120): over in 11 of 29 this season (latest first: 18, 14, 10, 5, 12); 44 of 76 last season (58%, avg 11.5).",
-    "Assists 1.5 (FanDuel over -158, under +124): over in 18 of 29 this season (latest first: 3, 6, 1, 3, 2); 36 of 76 last season (47%, avg 1.7).",
-    "Pts+Rebs+Asts 23.5 (FanDuel over -128, under +100): over in 13 of 29 this season (latest first: 44, 33, 24, 13, 23); 42 of 76 last season (55%, avg 24.1).",
-    "Against OKC \u2014 this season (2026-27): 1 game, 9.0 pts (Nov 25: 9); last season (2025-26): 4 games, 7.5 pts (Nov 26: 5, Dec 19: 9, Jan 29: 14, Mar 15: 2)."
-   ]
-  },
-  {
-   "player": "Trey Lyles",
-   "team": "MIN",
-   "opp": "OKC",
-   "game": "OKC @ MIN",
-   "start_time": "2026-12-26T01:10:00.000Z",
-   "games_cur": 31,
-   "games_prev": 0,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 10.5,
-     "over": 104,
-     "under": -132
-    },
-    {
-     "stat": "Rebounds",
-     "line": 6.5,
-     "over": 112,
-     "under": -142
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": -148,
-     "under": 116
-    }
-   ],
-   "text": [
-    "Trey Lyles (MIN) hosts OKC tonight. This season (2026-27): 7.5 pts, 4.7 reb, 1.2 ast in 20.7 min over 31 games. No 2025-26 NBA games to compare against.",
-    "Points 10.5 (FanDuel over +104, under -132): over in 5 of 31 this season (latest first: 8, 7, 2, 21, 11).",
-    "Rebounds 6.5 (FanDuel over +112, under -142): over in 7 of 31 this season (latest first: 3, 5, 4, 7, 4).",
-    "3-PT Made 1.5 (FanDuel over -148, under +116): over in 12 of 31 this season (latest first: 2, 1, 0, 4, 2).",
-    "Against OKC \u2014 this season (2026-27): 1 game, 9.0 pts (Nov 25: 9); last season (2025-26): none."
-   ]
-  },
-  {
-   "player": "Donte DiVincenzo",
-   "team": "MIN",
-   "opp": "OKC",
-   "game": "OKC @ MIN",
-   "start_time": "2026-12-26T01:10:00.000Z",
-   "games_cur": 0,
-   "games_prev": 82,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 8.5,
-     "over": -108,
-     "under": -118
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": -140,
-     "under": 110
-    }
-   ],
-   "text": [
-    "Donte DiVincenzo (MIN) hosts OKC tonight. He has not played a 2026-27 game yet, so everything below is last season. Last season (2025-26): 12.2 pts, 4.1 reb, 3.8 ast over 82 games.",
-    "Points 8.5 (FanDuel over -108, under -118): 59 of 82 last season (72%, avg 12.2).",
-    "3-PT Made 1.5 (FanDuel over -140, under +110): 63 of 82 last season (77%, avg 3.0).",
-    "Against OKC \u2014 this season (2026-27): none; last season (2025-26): 4 games, 13.2 pts (Nov 26: 11, Dec 19: 15, Jan 29: 11, Mar 15: 16)."
-   ]
-  },
-  {
-   "player": "Shai Gilgeous-Alexander",
-   "team": "OKC",
-   "opp": "MIN",
-   "game": "OKC @ MIN",
-   "start_time": "2026-12-26T01:10:00.000Z",
-   "games_cur": 29,
-   "games_prev": 68,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 31.5,
-     "over": -128,
-     "under": 100
-    },
-    {
-     "stat": "Rebounds",
-     "line": 4.5,
-     "over": 132,
-     "under": -170
-    },
-    {
-     "stat": "Assists",
-     "line": 5.5,
-     "over": 112,
-     "under": -142
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": -142,
-     "under": 112
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 41.5,
-     "over": -122,
-     "under": -104
-    }
-   ],
-   "text": [
-    "Shai Gilgeous-Alexander (OKC) visits MIN tonight. This season (2026-27): 30.5 pts, 4.1 reb, 5.1 ast in 34.4 min over 29 games. Last season (2025-26): 31.1 pts, 4.3 reb, 6.6 ast over 68 games.",
-    "Points 31.5 (FanDuel over -128, under +100): over in 13 of 29 this season (latest first: 20, 31, 34, 20, 27); 28 of 68 last season (41%, avg 31.1).",
-    "Rebounds 4.5 (FanDuel over +132, under -170): over in 12 of 29 this season (latest first: 4, 2, 6, 2, 5); 32 of 68 last season (47%, avg 4.3).",
-    "Assists 5.5 (FanDuel over +112, under -142): over in 10 of 29 this season (latest first: 4, 4, 6, 4, 5); 43 of 68 last season (63%, avg 6.6).",
-    "3-PT Made 1.5 (FanDuel over -142, under +112): over in 18 of 29 this season (latest first: 3, 1, 0, 2, 2); 34 of 68 last season (50%, avg 1.7).",
-    "Pts+Rebs+Asts 41.5 (FanDuel over -122, under -104): over in 11 of 29 this season (latest first: 28, 37, 46, 26, 37); 36 of 68 last season (53%, avg 42.0).",
-    "Against MIN \u2014 this season (2026-27): 1 game, 32.0 pts (Nov 25: 32); last season (2025-26): 4 games, 31.2 pts (Nov 26: 40, Dec 19: 35, Jan 29: 30, Mar 15: 20)."
-   ]
-  },
-  {
-   "player": "Jared McCain",
-   "team": "OKC",
-   "opp": "MIN",
-   "game": "OKC @ MIN",
-   "start_time": "2026-12-26T01:10:00.000Z",
-   "games_cur": 30,
    "games_prev": 67,
    "props": [
     {
      "stat": "Points",
-     "line": 16.5,
-     "over": 104,
-     "under": -132
-    },
-    {
-     "stat": "Rebounds",
-     "line": 2.5,
-     "over": -170,
-     "under": 132
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 2.5,
-     "over": 108,
-     "under": -138
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 20.5,
-     "over": -118,
-     "under": -108
-    }
-   ],
-   "text": [
-    "Jared McCain (OKC) visits MIN tonight. This season (2026-27): 15.5 pts, 3.0 reb, 1.8 ast in 28.9 min over 30 games. Last season (2025-26): 8.3 pts, 2.0 reb, 1.3 ast over 67 games. That is 7.2 points a game up on last season, on 30 games.",
-    "Points 16.5 (FanDuel over +104, under -132): over in 16 of 30 this season (latest first: 22, 15, 25, 23, 16); 7 of 67 last season (10%, avg 8.3).",
-    "Rebounds 2.5 (FanDuel over -170, under +132): over in 17 of 30 this season (latest first: 5, 4, 2, 1, 1); 24 of 67 last season (36%, avg 2.0).",
-    "3-PT Made 2.5 (FanDuel over +108, under -138): over in 12 of 30 this season (latest first: 4, 2, 5, 4, 2); 16 of 67 last season (24%, avg 1.5).",
-    "Pts+Rebs+Asts 20.5 (FanDuel over -118, under -108): over in 17 of 30 this season (latest first: 30, 21, 28, 29, 18); 11 of 67 last season (16%, avg 11.7).",
-    "Against MIN \u2014 this season (2026-27): 1 game, 9.0 pts (Nov 25: 9); last season (2025-26): 1 game, 15.0 pts (Mar 15: 15)."
-   ]
-  },
-  {
-   "player": "Aday Mara",
-   "team": "OKC",
-   "opp": "MIN",
-   "game": "OKC @ MIN",
-   "start_time": "2026-12-26T01:10:00.000Z",
-   "games_cur": 25,
-   "games_prev": 0,
-   "props": [
-    {
-     "stat": "Points",
      "line": 12.5,
-     "over": -115,
-     "under": -111
-    },
-    {
-     "stat": "Rebounds",
-     "line": 8.5,
-     "over": -104,
-     "under": -122
-    },
-    {
-     "stat": "Assists",
-     "line": 2.5,
-     "over": 126,
-     "under": -162
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 23.5,
-     "over": -122,
-     "under": -104
-    }
-   ],
-   "text": [
-    "Aday Mara (OKC) visits MIN tonight. This season (2026-27): 11.7 pts, 7.7 reb, 2.3 ast in 24.3 min over 25 games. No 2025-26 NBA games to compare against.",
-    "Points 12.5 (FanDuel over -115, under -111): over in 8 of 25 this season (latest first: 25, 16, 12, 6, 21).",
-    "Rebounds 8.5 (FanDuel over -104, under -122): over in 9 of 25 this season (latest first: 7, 7, 7, 4, 8).",
-    "Assists 2.5 (FanDuel over +126, under -162): over in 7 of 25 this season (latest first: 7, 6, 2, 1, 2).",
-    "Pts+Rebs+Asts 23.5 (FanDuel over -122, under -104): over in 10 of 25 this season (latest first: 39, 29, 21, 11, 31).",
-    "Against MIN \u2014 this season (2026-27): none; last season (2025-26): none."
-   ]
-  },
-  {
-   "player": "Isaiah Hartenstein",
-   "team": "OKC",
-   "opp": "MIN",
-   "game": "OKC @ MIN",
-   "start_time": "2026-12-26T01:10:00.000Z",
-   "games_cur": 28,
-   "games_prev": 47,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 9.5,
-     "over": -115,
-     "under": -111
-    },
-    {
-     "stat": "Rebounds",
-     "line": 11.5,
-     "over": -120,
-     "under": -106
-    },
-    {
-     "stat": "Assists",
-     "line": 4.5,
-     "over": 134,
-     "under": -172
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 25.5,
-     "over": -113,
-     "under": -113
-    }
-   ],
-   "text": [
-    "Isaiah Hartenstein (OKC) visits MIN tonight. This season (2026-27): 8.6 pts, 11.1 reb, 3.6 ast in 27.2 min over 28 games. Last season (2025-26): 9.2 pts, 9.4 reb, 3.5 ast over 47 games.",
-    "Points 9.5 (FanDuel over -115, under -111): over in 12 of 28 this season (latest first: 13, 19, 10, 11, 10); 24 of 47 last season (51%, avg 9.2).",
-    "Rebounds 11.5 (FanDuel over -120, under -106): over in 15 of 28 this season (latest first: 11, 12, 16, 5, 12); 16 of 47 last season (34%, avg 9.4).",
-    "Assists 4.5 (FanDuel over +134, under -172): over in 8 of 28 this season (latest first: 6, 2, 3, 4, 2); 14 of 47 last season (30%, avg 3.5).",
-    "Pts+Rebs+Asts 25.5 (FanDuel over -113, under -113): over in 10 of 28 this season (latest first: 30, 33, 29, 20, 24); 12 of 47 last season (26%, avg 22.1).",
-    "Against MIN \u2014 this season (2026-27): 1 game, 8.0 pts (Nov 25: 8); last season (2025-26): 4 games, 6.8 pts (Nov 26: 15, Dec 19: 1, Jan 29: 11, Mar 15: 0)."
-   ]
-  },
-  {
-   "player": "Kenrich Williams",
-   "team": "OKC",
-   "opp": "MIN",
-   "game": "OKC @ MIN",
-   "start_time": "2026-12-26T01:10:00.000Z",
-   "games_cur": 30,
-   "games_prev": 56,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 9.5,
-     "over": 100,
-     "under": -128
-    },
-    {
-     "stat": "Rebounds",
-     "line": 4.5,
-     "over": -115,
-     "under": -111
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": 114,
-     "under": -146
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 15.5,
-     "over": -115,
-     "under": -111
-    }
-   ],
-   "text": [
-    "Kenrich Williams (OKC) visits MIN tonight. This season (2026-27): 8.9 pts, 4.1 reb, 1.6 ast in 23.3 min over 30 games. Last season (2025-26): 6.5 pts, 3.3 reb, 1.4 ast over 56 games. That is 2.4 points a game up on last season, on 30 games.",
-    "Points 9.5 (FanDuel over +100, under -128): over in 14 of 30 this season (latest first: 10, 14, 14, 12, 6); 16 of 56 last season (29%, avg 6.5).",
-    "Rebounds 4.5 (FanDuel over -115, under -111): over in 12 of 30 this season (latest first: 8, 2, 2, 4, 3); 15 of 56 last season (27%, avg 3.3).",
-    "3-PT Made 1.5 (FanDuel over +114, under -146): over in 15 of 30 this season (latest first: 2, 2, 2, 1, 0); 14 of 56 last season (25%, avg 0.9).",
-    "Pts+Rebs+Asts 15.5 (FanDuel over -115, under -111): over in 13 of 30 this season (latest first: 23, 16, 18, 19, 12); 14 of 56 last season (25%, avg 11.2).",
-    "Against MIN \u2014 this season (2026-27): 1 game, 13.0 pts (Nov 25: 13); last season (2025-26): 3 games, 2.3 pts (Nov 26: 0, Dec 19: 0, Jan 29: 7)."
-   ]
-  },
-  {
-   "player": "Alex Caruso",
-   "team": "OKC",
-   "opp": "MIN",
-   "game": "OKC @ MIN",
-   "start_time": "2026-12-26T01:10:00.000Z",
-   "games_cur": 20,
-   "games_prev": 56,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 8.5,
-     "over": -104,
-     "under": -122
-    },
-    {
-     "stat": "Rebounds",
-     "line": 3.5,
-     "over": 102,
-     "under": -130
-    },
-    {
-     "stat": "Assists",
-     "line": 2.5,
-     "over": -104,
-     "under": -122
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": 110,
-     "under": -140
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 14.5,
-     "over": -113,
-     "under": -113
-    }
-   ],
-   "text": [
-    "Alex Caruso (OKC) visits MIN tonight. This season (2026-27): 8.8 pts, 3.6 reb, 2.8 ast in 21.4 min over 20 games. Last season (2025-26): 6.2 pts, 2.8 reb, 2.0 ast over 56 games. That is 2.6 points a game up on last season, on 20 games.",
-    "Points 8.5 (FanDuel over -104, under -122): over in 11 of 20 this season (latest first: 4, 11, 5, 9, 19); 12 of 56 last season (21%, avg 6.2).",
-    "Rebounds 3.5 (FanDuel over +102, under -130): over in 9 of 20 this season (latest first: 3, 7, 4, 2, 4); 19 of 56 last season (34%, avg 2.8).",
-    "Assists 2.5 (FanDuel over -104, under -122): over in 11 of 20 this season (latest first: 1, 4, 2, 5, 4); 19 of 56 last season (34%, avg 2.0).",
-    "3-PT Made 1.5 (FanDuel over +110, under -140): over in 8 of 20 this season (latest first: 0, 1, 1, 1, 2); 17 of 56 last season (30%, avg 0.9).",
-    "Pts+Rebs+Asts 14.5 (FanDuel over -113, under -113): over in 11 of 20 this season (latest first: 8, 22, 11, 16, 27); 9 of 56 last season (16%, avg 10.9).",
-    "Against MIN \u2014 this season (2026-27): 1 game, 11.0 pts (Nov 25: 11); last season (2025-26): 3 games, 9.7 pts (Nov 26: 5, Dec 19: 7, Mar 15: 17)."
-   ]
-  },
-  {
-   "player": "Bennett Stirtz",
-   "team": "OKC",
-   "opp": "MIN",
-   "game": "OKC @ MIN",
-   "start_time": "2026-12-26T01:10:00.000Z",
-   "games_cur": 30,
-   "games_prev": 0,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 8.5,
-     "over": -102,
+     "over": -106,
      "under": -125
     },
     {
      "stat": "Rebounds",
-     "line": 2.5,
-     "over": 128,
-     "under": -164
-    },
-    {
-     "stat": "Assists",
-     "line": 1.5,
-     "over": -146,
-     "under": 114
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": -125,
-     "under": -102
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 12.5,
-     "over": -115,
-     "under": -111
-    }
-   ],
-   "text": [
-    "Bennett Stirtz (OKC) visits MIN tonight. This season (2026-27): 8.7 pts, 1.9 reb, 1.7 ast in 20.6 min over 30 games. No 2025-26 NBA games to compare against.",
-    "Points 8.5 (FanDuel over -102, under -125): over in 14 of 30 this season (latest first: 10, 5, 13, 7, 6).",
-    "Rebounds 2.5 (FanDuel over +128, under -164): over in 8 of 30 this season (latest first: 5, 2, 2, 3, 3).",
-    "Assists 1.5 (FanDuel over -146, under +114): over in 15 of 30 this season (latest first: 3, 3, 5, 0, 4).",
-    "3-PT Made 1.5 (FanDuel over -125, under -102): over in 18 of 30 this season (latest first: 2, 1, 3, 1, 2).",
-    "Pts+Rebs+Asts 12.5 (FanDuel over -115, under -111): over in 15 of 30 this season (latest first: 18, 10, 20, 10, 13).",
-    "Against MIN \u2014 this season (2026-27): 1 game, 6.0 pts (Nov 25: 6); last season (2025-26): none."
-   ]
-  },
-  {
-   "player": "Jamal Murray",
-   "team": "DEN",
-   "opp": "GSW",
-   "game": "DEN @ GSW",
-   "start_time": "2026-12-26T03:40:00.000Z",
-   "games_cur": 27,
-   "games_prev": 75,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 25.5,
-     "over": -111,
-     "under": -115
-    },
-    {
-     "stat": "Rebounds",
      "line": 4.5,
-     "over": 128,
-     "under": -164
-    },
-    {
-     "stat": "Assists",
-     "line": 5.5,
-     "over": -164,
-     "under": 128
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 2.5,
-     "over": -122,
-     "under": -104
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 36.5,
      "over": -104,
-     "under": -122
-    }
-   ],
-   "text": [
-    "Jamal Murray (DEN) visits GSW tonight. This season (2026-27): 26.1 pts, 4.5 reb, 5.6 ast in 35.7 min over 27 games. Last season (2025-26): 25.4 pts, 4.4 reb, 7.1 ast over 75 games.",
-    "Points 25.5 (FanDuel over -111, under -115): over in 13 of 27 this season (latest first: 39, 15, 29, 33, 20); 32 of 75 last season (43%, avg 25.4).",
-    "Rebounds 4.5 (FanDuel over +128, under -164): over in 14 of 27 this season (latest first: 7, 3, 7, 5, 2); 37 of 75 last season (49%, avg 4.4).",
-    "Assists 5.5 (FanDuel over -164, under +128): over in 15 of 27 this season (latest first: 7, 5, 10, 10, 2); 50 of 75 last season (67%, avg 7.1).",
-    "3-PT Made 2.5 (FanDuel over -122, under -104): over in 14 of 27 this season (latest first: 8, 1, 3, 4, 2); 41 of 75 last season (55%, avg 3.3).",
-    "Pts+Rebs+Asts 36.5 (FanDuel over -104, under -122): over in 13 of 27 this season (latest first: 53, 23, 46, 48, 24); 39 of 75 last season (52%, avg 36.9).",
-    "Against GSW \u2014 this season (2026-27): 2 games, 18.0 pts (Oct 26: 19, Dec 10: 17); last season (2025-26): 4 games, 22.2 pts (Oct 23: 25, Nov 7: 23, Feb 22: 21, Mar 29: 20)."
-   ]
-  },
-  {
-   "player": "Nikola Jokic",
-   "team": "DEN",
-   "opp": "GSW",
-   "game": "DEN @ GSW",
-   "start_time": "2026-12-26T03:40:00.000Z",
-   "games_cur": 28,
-   "games_prev": 65,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 24.5,
-     "over": -106,
-     "under": -120
-    },
-    {
-     "stat": "Rebounds",
-     "line": 11.5,
-     "over": 114,
-     "under": -146
+     "under": -128
     },
     {
      "stat": "Assists",
-     "line": 9.5,
-     "over": 108,
-     "under": -138
+     "line": 1.5,
+     "over": 138,
+     "under": -186
     },
     {
      "stat": "3-PT Made",
      "line": 1.5,
-     "over": 134,
-     "under": -172
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 44.5,
-     "over": -118,
-     "under": -108
-    }
-   ],
-   "text": [
-    "Nikola Jokic (DEN) visits GSW tonight. This season (2026-27): 23.3 pts, 10.0 reb, 8.9 ast in 35.9 min over 28 games. Last season (2025-26): 27.7 pts, 12.9 reb, 10.7 ast over 65 games. That is 4.4 points a game down from last season, on 28 games.",
-    "Points 24.5 (FanDuel over -106, under -120): over in 13 of 28 this season (latest first: 14, 13, 18, 29, 30); 38 of 65 last season (58%, avg 27.7).",
-    "Rebounds 11.5 (FanDuel over +114, under -146): over in 9 of 28 this season (latest first: 6, 8, 4, 11, 5); 44 of 65 last season (68%, avg 12.9).",
-    "Assists 9.5 (FanDuel over +108, under -138): over in 14 of 28 this season (latest first: 10, 12, 7, 9, 6); 42 of 65 last season (65%, avg 10.7).",
-    "3-PT Made 1.5 (FanDuel over +134, under -172): over in 11 of 28 this season (latest first: 2, 1, 1, 2, 1); 32 of 65 last season (49%, avg 1.7).",
-    "Pts+Rebs+Asts 44.5 (FanDuel over -118, under -108): over in 9 of 28 this season (latest first: 30, 33, 29, 49, 41); 46 of 65 last season (71%, avg 51.3).",
-    "Against GSW \u2014 this season (2026-27): 2 games, 18.5 pts (Oct 26: 19, Dec 10: 18); last season (2025-26): 4 games, 26.8 pts (Oct 23: 21, Nov 7: 26, Feb 22: 35, Mar 29: 25)."
-   ]
-  },
-  {
-   "player": "Christian Braun",
-   "team": "DEN",
-   "opp": "GSW",
-   "game": "DEN @ GSW",
-   "start_time": "2026-12-26T03:40:00.000Z",
-   "games_cur": 27,
-   "games_prev": 44,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 11.5,
-     "over": -108,
-     "under": -118
-    },
-    {
-     "stat": "Rebounds",
-     "line": 4.5,
-     "over": 114,
-     "under": -146
-    },
-    {
-     "stat": "Assists",
-     "line": 2.5,
-     "over": 108,
-     "under": -138
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": 124,
-     "under": -158
+     "over": 130,
+     "under": -174
     },
     {
      "stat": "Pts+Rebs+Asts",
      "line": 18.5,
-     "over": -106,
-     "under": -120
+     "over": -108,
+     "under": -122
     }
    ],
    "text": [
-    "Christian Braun (DEN) visits GSW tonight. This season (2026-27): 12.3 pts, 4.4 reb, 2.6 ast in 31.9 min over 27 games. Last season (2025-26): 12.0 pts, 4.8 reb, 2.7 ast over 44 games.",
-    "Points 11.5 (FanDuel over -108, under -118): over in 12 of 27 this season (latest first: 9, 4, 9, 6, 9); 21 of 44 last season (48%, avg 12.0).",
-    "Rebounds 4.5 (FanDuel over +114, under -146): over in 13 of 27 this season (latest first: 2, 4, 5, 3, 7); 23 of 44 last season (52%, avg 4.8).",
-    "Assists 2.5 (FanDuel over +108, under -138): over in 15 of 27 this season (latest first: 2, 1, 4, 3, 1); 20 of 44 last season (45%, avg 2.7).",
-    "3-PT Made 1.5 (FanDuel over +124, under -158): over in 10 of 27 this season (latest first: 1, 0, 2, 0, 1); 11 of 44 last season (25%, avg 1.0).",
-    "Pts+Rebs+Asts 18.5 (FanDuel over -106, under -120): over in 13 of 27 this season (latest first: 13, 9, 18, 12, 17); 21 of 44 last season (48%, avg 19.5).",
-    "Against GSW \u2014 this season (2026-27): 2 games, 9.5 pts (Oct 26: 9, Dec 10: 10); last season (2025-26): 4 games, 12.0 pts (Oct 23: 6, Nov 7: 12, Feb 22: 18, Mar 29: 12)."
+    "Zaccharie Risacher (DAL) hosts PHX tonight. This season (2026-27): 9.8 pts, 4.4 reb, 1.1 ast in 24.8 min over 29 games. Last season (2025-26, with ATL): 9.6 pts, 3.8 reb, 1.1 ast over 67 games.",
+    "Points 12.5 (FanDuel over -106, under -125): over in 9 of 29 this season (latest first: 14, 20, 15, 12, 13); 18 of 67 last season (27%, avg 9.6).",
+    "Rebounds 4.5 (FanDuel over -104, under -128): over in 15 of 29 this season (latest first: 7, 2, 5, 3, 3); 22 of 67 last season (33%, avg 3.8).",
+    "Assists 1.5 (FanDuel over +138, under -186): over in 9 of 29 this season (latest first: 0, 2, 2, 1, 1); 20 of 67 last season (30%, avg 1.1).",
+    "3-PT Made 1.5 (FanDuel over +130, under -174): over in 6 of 29 this season (latest first: 0, 2, 1, 2, 1); 24 of 67 last season (36%, avg 1.4).",
+    "Pts+Rebs+Asts 18.5 (FanDuel over -108, under -122): over in 11 of 29 this season (latest first: 21, 24, 22, 16, 17); 19 of 67 last season (28%, avg 14.5).",
+    "Against PHX \u2014 this season (2026-27): 1 game, 10.0 pts (Nov 27: 10); last season (2025-26): 1 game, 15.0 pts (Nov 16: 15)."
    ]
   },
   {
-   "player": "Derrick Jones Jr.",
-   "team": "DEN",
-   "opp": "GSW",
-   "game": "DEN @ GSW",
-   "start_time": "2026-12-26T03:40:00.000Z",
-   "games_cur": 27,
-   "games_prev": 50,
+   "player": "Caleb Martin",
+   "team": "DAL",
+   "opp": "PHX",
+   "game": "PHX @ DAL",
+   "start_time": "2026-12-27T01:10:00.000Z",
+   "games_cur": 22,
+   "games_prev": 58,
    "props": [
     {
      "stat": "Points",
-     "line": 11.5,
-     "over": 102,
-     "under": -130
-    },
-    {
-     "stat": "Rebounds",
-     "line": 4.5,
-     "over": -106,
-     "under": -120
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": 128,
-     "under": -164
-    }
-   ],
-   "text": [
-    "Derrick Jones Jr. (DEN) visits GSW tonight. This season (2026-27): 10.9 pts, 4.6 reb, 1.1 ast in 27.0 min over 27 games. Last season (2025-26, with LAC): 10.1 pts, 3.5 reb, 1.4 ast over 50 games.",
-    "Points 11.5 (FanDuel over +102, under -130): over in 11 of 27 this season (latest first: 12, 9, 12, 8, 16); 21 of 50 last season (42%, avg 10.1).",
-    "Rebounds 4.5 (FanDuel over -106, under -120): over in 12 of 27 this season (latest first: 4, 11, 3, 3, 3); 10 of 50 last season (20%, avg 3.5).",
-    "3-PT Made 1.5 (FanDuel over +128, under -164): over in 11 of 27 this season (latest first: 1, 1, 2, 0, 4); 16 of 50 last season (32%, avg 1.1).",
-    "Against GSW \u2014 this season (2026-27): 2 games, 12.5 pts (Nov 1: 9, Nov 29: 16); last season (2025-26): 3 games, 4.0 pts (Oct 28: 3, Mar 2: 9, Apr 12: 0)."
-   ]
-  },
-  {
-   "player": "Julian Strawther",
-   "team": "DEN",
-   "opp": "GSW",
-   "game": "DEN @ GSW",
-   "start_time": "2026-12-26T03:40:00.000Z",
-   "games_cur": 12,
-   "games_prev": 57,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 10.5,
-     "over": -125,
-     "under": -102
-    },
-    {
-     "stat": "Rebounds",
-     "line": 2.5,
-     "over": -128,
-     "under": 100
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 1.5,
-     "over": -115,
-     "under": -111
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 15.5,
-     "over": -118,
+     "line": 8.5,
+     "over": -122,
      "under": -108
-    }
-   ],
-   "text": [
-    "Julian Strawther (DEN) visits GSW tonight. This season (2026-27): 10.5 pts, 3.2 reb, 2.0 ast in 17.9 min over 12 games. Last season (2025-26): 7.2 pts, 2.0 reb, 1.1 ast over 57 games. That is 3.3 points a game up on last season, on 12 games.",
-    "Points 10.5 (FanDuel over -125, under -102): over in 6 of 12 this season (latest first: 15, 13, 0, 10, 10); 17 of 57 last season (30%, avg 7.2).",
-    "Rebounds 2.5 (FanDuel over -128, under +100): over in 7 of 12 this season (latest first: 6, 3, 2, 1, 1); 17 of 57 last season (30%, avg 2.0).",
-    "3-PT Made 1.5 (FanDuel over -115, under -111): over in 6 of 12 this season (latest first: 3, 1, 0, 2, 0); 17 of 57 last season (30%, avg 1.0).",
-    "Pts+Rebs+Asts 15.5 (FanDuel over -118, under -108): over in 5 of 12 this season (latest first: 23, 17, 3, 13, 15); 13 of 57 last season (23%, avg 10.3).",
-    "Against GSW \u2014 this season (2026-27): 1 game, 17.0 pts (Dec 10: 17); last season (2025-26): 3 games, 5.7 pts (Nov 7: 4, Feb 22: 6, Mar 29: 7)."
-   ]
-  },
-  {
-   "player": "Kris Dunn",
-   "team": "DEN",
-   "opp": "GSW",
-   "game": "DEN @ GSW",
-   "start_time": "2026-12-26T03:40:00.000Z",
-   "games_cur": 28,
-   "games_prev": 82,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 5.5,
-     "over": -113,
-     "under": -113
     },
     {
      "stat": "Rebounds",
-     "line": 2.5,
-     "over": -156,
+     "line": 3.5,
+     "over": -162,
      "under": 122
     },
     {
      "stat": "Assists",
      "line": 3.5,
-     "over": -113,
-     "under": -113
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 0.5,
-     "over": -162,
-     "under": 126
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 12.5,
-     "over": -113,
-     "under": -113
-    }
-   ],
-   "text": [
-    "Kris Dunn (DEN) visits GSW tonight. This season (2026-27): 6.2 pts, 3.7 reb, 3.8 ast in 23.3 min over 28 games. Last season (2025-26, with LAC): 7.3 pts, 3.3 reb, 3.6 ast over 82 games.",
-    "Points 5.5 (FanDuel over -113, under -113): over in 12 of 28 this season (latest first: 11, 4, 5, 0, 4); 52 of 82 last season (63%, avg 7.3).",
-    "Rebounds 2.5 (FanDuel over -156, under +122): over in 19 of 28 this season (latest first: 2, 3, 1, 2, 0); 45 of 82 last season (55%, avg 3.3).",
-    "Assists 3.5 (FanDuel over -113, under -113): over in 16 of 28 this season (latest first: 5, 7, 2, 3, 1); 39 of 82 last season (48%, avg 3.6).",
-    "3-PT Made 0.5 (FanDuel over -162, under +126): over in 15 of 28 this season (latest first: 3, 1, 1, 0, 0); 48 of 82 last season (59%, avg 1.0).",
-    "Pts+Rebs+Asts 12.5 (FanDuel over -113, under -113): over in 15 of 28 this season (latest first: 18, 14, 8, 5, 5); 48 of 82 last season (59%, avg 14.2).",
-    "Against GSW \u2014 this season (2026-27): 2 games, 10.5 pts (Nov 1: 12, Nov 29: 9); last season (2025-26): 4 games, 10.2 pts (Oct 28: 5, Jan 5: 16, Mar 2: 16, Apr 12: 4)."
-   ]
-  },
-  {
-   "player": "Stephen Curry",
-   "team": "GSW",
-   "opp": "DEN",
-   "game": "DEN @ GSW",
-   "start_time": "2026-12-26T03:40:00.000Z",
-   "games_cur": 17,
-   "games_prev": 43,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 26.5,
-     "over": -118,
-     "under": -108
-    },
-    {
-     "stat": "Rebounds",
-     "line": 3.5,
-     "over": -113,
-     "under": -113
-    },
-    {
-     "stat": "Assists",
-     "line": 4.5,
-     "over": 118,
-     "under": -150
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 4.5,
-     "over": 100,
-     "under": -128
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 34.5,
-     "over": -120,
-     "under": -106
-    }
-   ],
-   "text": [
-    "Stephen Curry (GSW) hosts DEN tonight. This season (2026-27): 29.1 pts, 3.9 reb, 4.1 ast in 28.4 min over 17 games. Last season (2025-26): 26.6 pts, 3.6 reb, 4.7 ast over 43 games. That is 2.5 points a game up on last season, on 17 games.",
-    "Points 26.5 (FanDuel over -118, under -108): over in 9 of 17 this season (latest first: 32, 31, 19, 40, 24); 23 of 43 last season (53%, avg 26.6).",
-    "Rebounds 3.5 (FanDuel over -113, under -113): over in 9 of 17 this season (latest first: 10, 2, 7, 4, 4); 19 of 43 last season (44%, avg 3.6).",
-    "Assists 4.5 (FanDuel over +118, under -150): over in 7 of 17 this season (latest first: 3, 6, 7, 3, 2); 21 of 43 last season (49%, avg 4.7).",
-    "3-PT Made 4.5 (FanDuel over +100, under -128): over in 10 of 17 this season (latest first: 5, 6, 2, 8, 3); 17 of 43 last season (40%, avg 4.4).",
-    "Pts+Rebs+Asts 34.5 (FanDuel over -120, under -106): over in 8 of 17 this season (latest first: 45, 39, 33, 47, 30); 23 of 43 last season (53%, avg 34.9).",
-    "Against DEN \u2014 this season (2026-27): 2 games, 23.5 pts (Oct 26: 24, Dec 10: 23); last season (2025-26): 1 game, 42.0 pts (Oct 23: 42)."
-   ]
-  },
-  {
-   "player": "Yaxel Lendeborg",
-   "team": "GSW",
-   "opp": "DEN",
-   "game": "DEN @ GSW",
-   "start_time": "2026-12-26T03:40:00.000Z",
-   "games_cur": 30,
-   "games_prev": 0,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 18.5,
-     "over": -128,
-     "under": 100
-    },
-    {
-     "stat": "Rebounds",
-     "line": 7.5,
-     "over": 116,
-     "under": -148
-    },
-    {
-     "stat": "Assists",
-     "line": 4.5,
-     "over": 122,
-     "under": -156
+     "over": 120,
+     "under": -160
     },
     {
      "stat": "3-PT Made",
      "line": 1.5,
-     "over": -115,
-     "under": -111
+     "over": -106,
+     "under": -125
     },
     {
      "stat": "Pts+Rebs+Asts",
-     "line": 30.5,
-     "over": -120,
-     "under": -106
-    }
-   ],
-   "text": [
-    "Yaxel Lendeborg (GSW) hosts DEN tonight. This season (2026-27): 18.3 pts, 7.2 reb, 4.2 ast in 32.0 min over 30 games. No 2025-26 NBA games to compare against.",
-    "Points 18.5 (FanDuel over -128, under +100): over in 13 of 30 this season (latest first: 9, 13, 26, 6, 15).",
-    "Rebounds 7.5 (FanDuel over +116, under -148): over in 17 of 30 this season (latest first: 10, 4, 6, 2, 5).",
-    "Assists 4.5 (FanDuel over +122, under -156): over in 13 of 30 this season (latest first: 8, 6, 4, 6, 4).",
-    "3-PT Made 1.5 (FanDuel over -115, under -111): over in 13 of 30 this season (latest first: 1, 1, 2, 0, 1).",
-    "Pts+Rebs+Asts 30.5 (FanDuel over -120, under -106): over in 15 of 30 this season (latest first: 27, 23, 36, 14, 24).",
-    "Against DEN \u2014 this season (2026-27): 2 games, 28.0 pts (Oct 26: 31, Dec 10: 25); last season (2025-26): none."
-   ]
-  },
-  {
-   "player": "Brandin Podziemski",
-   "team": "GSW",
-   "opp": "DEN",
-   "game": "DEN @ GSW",
-   "start_time": "2026-12-26T03:40:00.000Z",
-   "games_cur": 28,
-   "games_prev": 82,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 15.5,
-     "over": -113,
-     "under": -113
-    },
-    {
-     "stat": "Rebounds",
-     "line": 5.5,
-     "over": 108,
-     "under": -138
-    },
-    {
-     "stat": "Assists",
-     "line": 3.5,
-     "over": -162,
-     "under": 126
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 2.5,
-     "over": -120,
-     "under": -106
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 25.5,
-     "over": -104,
+     "line": 16.5,
+     "over": -108,
      "under": -122
     }
    ],
    "text": [
-    "Brandin Podziemski (GSW) hosts DEN tonight. This season (2026-27): 17.3 pts, 4.9 reb, 4.0 ast in 33.3 min over 28 games. Last season (2025-26): 13.8 pts, 5.1 reb, 3.7 ast over 82 games. That is 3.5 points a game up on last season, on 28 games.",
-    "Points 15.5 (FanDuel over -113, under -113): over in 16 of 28 this season (latest first: 24, 29, 15, 14, 26); 32 of 82 last season (39%, avg 13.8).",
-    "Rebounds 5.5 (FanDuel over +108, under -138): over in 12 of 28 this season (latest first: 5, 4, 5, 6, 4); 34 of 82 last season (41%, avg 5.1).",
-    "Assists 3.5 (FanDuel over -162, under +126): over in 16 of 28 this season (latest first: 1, 11, 3, 4, 4); 39 of 82 last season (48%, avg 3.7).",
-    "3-PT Made 2.5 (FanDuel over -120, under -106): over in 18 of 28 this season (latest first: 5, 7, 3, 2, 2); 22 of 82 last season (27%, avg 1.9).",
-    "Pts+Rebs+Asts 25.5 (FanDuel over -104, under -122): over in 13 of 28 this season (latest first: 30, 44, 23, 24, 34); 25 of 82 last season (30%, avg 22.6).",
-    "Against DEN \u2014 this season (2026-27): 2 games, 20.5 pts (Oct 26: 18, Dec 10: 23); last season (2025-26): 4 games, 14.8 pts (Oct 23: 11, Nov 7: 7, Feb 22: 18, Mar 29: 23)."
+    "Caleb Martin (DAL) hosts PHX tonight. This season (2026-27): 7.8 pts, 3.4 reb, 2.8 ast in 23.5 min over 22 games. Last season (2025-26): 3.9 pts, 2.5 reb, 1.4 ast over 58 games. That is 3.9 points a game up on last season, on 22 games.",
+    "Points 8.5 (FanDuel over -122, under -108): over in 8 of 22 this season (latest first: 26, 16, 7, 2, 11); 9 of 58 last season (16%, avg 3.9).",
+    "Rebounds 3.5 (FanDuel over -162, under +122): over in 9 of 22 this season (latest first: 6, 1, 3, 3, 4); 17 of 58 last season (29%, avg 2.5).",
+    "Assists 3.5 (FanDuel over +120, under -160): over in 9 of 22 this season (latest first: 0, 4, 5, 3, 2); 5 of 58 last season (9%, avg 1.4).",
+    "3-PT Made 1.5 (FanDuel over -106, under -125): over in 9 of 22 this season (latest first: 4, 4, 1, 0, 2); 4 of 58 last season (7%, avg 0.3).",
+    "Pts+Rebs+Asts 16.5 (FanDuel over -108, under -122): over in 7 of 22 this season (latest first: 32, 21, 15, 8, 17); 8 of 58 last season (14%, avg 7.8).",
+    "Against PHX \u2014 this season (2026-27): 1 game, 5.0 pts (Nov 27: 5); last season (2025-26): 2 games, 1.0 pts (Nov 12: 0, Feb 10: 2)."
    ]
   },
   {
-   "player": "Brandon Williams",
-   "team": "GSW",
-   "opp": "DEN",
-   "game": "DEN @ GSW",
-   "start_time": "2026-12-26T03:40:00.000Z",
-   "games_cur": 23,
-   "games_prev": 66,
+   "player": "Devin Booker",
+   "team": "PHX",
+   "opp": "DAL",
+   "game": "PHX @ DAL",
+   "start_time": "2026-12-27T01:10:00.000Z",
+   "games_cur": 30,
+   "games_prev": 64,
    "props": [
     {
      "stat": "Points",
-     "line": 9.5,
-     "over": -118,
+     "line": 29.5,
+     "over": -122,
      "under": -108
     },
     {
      "stat": "Rebounds",
-     "line": 1.5,
-     "over": -150,
+     "line": 3.5,
+     "over": -104,
+     "under": -128
+    },
+    {
+     "stat": "Assists",
+     "line": 4.5,
+     "over": -152,
+     "under": 114
+    },
+    {
+     "stat": "3-PT Made",
+     "line": 2.5,
+     "over": 100,
+     "under": -132
+    },
+    {
+     "stat": "Pts+Rebs+Asts",
+     "line": 38.5,
+     "over": -118,
+     "under": -112
+    }
+   ],
+   "text": [
+    "Devin Booker (PHX) visits DAL tonight. This season (2026-27): 26.5 pts, 3.0 reb, 5.0 ast in 35.0 min over 30 games. Last season (2025-26): 26.1 pts, 3.9 reb, 6.0 ast over 64 games.",
+    "Points 29.5 (FanDuel over -122, under -108): over in 13 of 30 this season (latest first: 26, 40, 35, 34, 40); 24 of 64 last season (38%, avg 26.1).",
+    "Rebounds 3.5 (FanDuel over -104, under -128): over in 12 of 30 this season (latest first: 2, 4, 9, 7, 4); 31 of 64 last season (48%, avg 3.9).",
+    "Assists 4.5 (FanDuel over -152, under +114): over in 19 of 30 this season (latest first: 1, 7, 5, 6, 4); 45 of 64 last season (70%, avg 6.0).",
+    "3-PT Made 2.5 (FanDuel over +100, under -132): over in 9 of 30 this season (latest first: 2, 3, 1, 6, 2); 17 of 64 last season (27%, avg 1.9).",
+    "Pts+Rebs+Asts 38.5 (FanDuel over -118, under -112): over in 8 of 30 this season (latest first: 29, 51, 49, 47, 48); 26 of 64 last season (41%, avg 36.0).",
+    "Against DAL \u2014 this season (2026-27): 1 game, 31.0 pts (Nov 27: 31); last season (2025-26): 3 games, 27.3 pts (Nov 12: 26, Feb 10: 19, Apr 8: 37)."
+   ]
+  },
+  {
+   "player": "Miles Bridges",
+   "team": "PHX",
+   "opp": "DAL",
+   "game": "PHX @ DAL",
+   "start_time": "2026-12-27T01:10:00.000Z",
+   "games_cur": 30,
+   "games_prev": 77,
+   "props": [
+    {
+     "stat": "Points",
+     "line": 16.5,
+     "over": 102,
+     "under": -136
+    },
+    {
+     "stat": "Rebounds",
+     "line": 5.5,
+     "over": -158,
      "under": 118
     },
     {
      "stat": "Assists",
      "line": 2.5,
-     "over": 126,
-     "under": -162
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 14.5,
-     "over": -106,
-     "under": -120
-    }
-   ],
-   "text": [
-    "Brandon Williams (GSW) hosts DEN tonight. This season (2026-27): 11.0 pts, 2.0 reb, 2.1 ast in 16.0 min over 23 games. Last season (2025-26, with DAL): 13.0 pts, 2.9 reb, 3.9 ast over 66 games. That is 2.1 points a game down from last season, on 23 games.",
-    "Points 9.5 (FanDuel over -118, under -108): over in 14 of 23 this season (latest first: 17, 4, 11, 12, 11); 50 of 66 last season (76%, avg 13.0).",
-    "Rebounds 1.5 (FanDuel over -150, under +118): over in 14 of 23 this season (latest first: 1, 1, 3, 0, 3); 48 of 66 last season (73%, avg 2.9).",
-    "Assists 2.5 (FanDuel over +126, under -162): over in 8 of 23 this season (latest first: 2, 3, 2, 2, 1); 46 of 66 last season (70%, avg 3.9).",
-    "Pts+Rebs+Asts 14.5 (FanDuel over -106, under -120): over in 14 of 23 this season (latest first: 20, 8, 16, 14, 15); 51 of 66 last season (77%, avg 19.8).",
-    "Against DEN \u2014 this season (2026-27): 2 games, 9.0 pts (Oct 26: 6, Dec 10: 12); last season (2025-26): 4 games, 10.5 pts (Dec 1: 2, Dec 23: 9, Jan 14: 20, Mar 25: 11)."
-   ]
-  },
-  {
-   "player": "Gui Santos",
-   "team": "GSW",
-   "opp": "DEN",
-   "game": "DEN @ GSW",
-   "start_time": "2026-12-26T03:40:00.000Z",
-   "games_cur": 27,
-   "games_prev": 68,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 8.5,
-     "over": -130,
-     "under": 102
-    },
-    {
-     "stat": "Rebounds",
-     "line": 3.5,
-     "over": -138,
-     "under": 108
-    },
-    {
-     "stat": "Assists",
-     "line": 2.5,
-     "over": 114,
+     "over": 110,
      "under": -146
     },
     {
      "stat": "3-PT Made",
-     "line": 0.5,
-     "over": -220,
-     "under": 168
+     "line": 1.5,
+     "over": -178,
+     "under": 132
     },
     {
      "stat": "Pts+Rebs+Asts",
-     "line": 15.5,
-     "over": -111,
-     "under": -115
+     "line": 24.5,
+     "over": -120,
+     "under": -110
     }
    ],
    "text": [
-    "Gui Santos (GSW) hosts DEN tonight. This season (2026-27): 8.4 pts, 3.6 reb, 2.1 ast in 20.8 min over 27 games. Last season (2025-26): 9.2 pts, 3.9 reb, 2.3 ast over 68 games.",
-    "Points 8.5 (FanDuel over -130, under +102): over in 11 of 27 this season (latest first: 2, 18, 2, 12, 16); 32 of 68 last season (47%, avg 9.2).",
-    "Rebounds 3.5 (FanDuel over -138, under +108): over in 13 of 27 this season (latest first: 1, 3, 5, 4, 2); 36 of 68 last season (53%, avg 3.9).",
-    "Assists 2.5 (FanDuel over +114, under -146): over in 10 of 27 this season (latest first: 2, 3, 3, 2, 2); 25 of 68 last season (37%, avg 2.3).",
-    "3-PT Made 0.5 (FanDuel over -220, under +168): over in 14 of 27 this season (latest first: 0, 4, 0, 0, 2); 45 of 68 last season (66%, avg 1.1).",
-    "Pts+Rebs+Asts 15.5 (FanDuel over -111, under -115): over in 12 of 27 this season (latest first: 5, 24, 10, 18, 20); 35 of 68 last season (51%, avg 15.4).",
-    "Against DEN \u2014 this season (2026-27): 2 games, 14.5 pts (Oct 26: 13, Dec 10: 16); last season (2025-26): 3 games, 9.0 pts (Nov 7: 1, Feb 22: 17, Mar 29: 9)."
+    "Miles Bridges (PHX) visits DAL tonight. This season (2026-27): 15.1 pts, 6.5 reb, 2.7 ast in 29.7 min over 30 games. Last season (2025-26, with CHA): 17.1 pts, 5.8 reb, 3.2 ast over 77 games.",
+    "Points 16.5 (FanDuel over +102, under -136): over in 12 of 30 this season (latest first: 8, 23, 19, 26, 12); 39 of 77 last season (51%, avg 17.1).",
+    "Rebounds 5.5 (FanDuel over -158, under +118): over in 19 of 30 this season (latest first: 4, 4, 6, 5, 5); 41 of 77 last season (53%, avg 5.8).",
+    "Assists 2.5 (FanDuel over +110, under -146): over in 15 of 30 this season (latest first: 0, 1, 1, 2, 3); 40 of 77 last season (52%, avg 3.2).",
+    "3-PT Made 1.5 (FanDuel over -178, under +132): over in 19 of 30 this season (latest first: 0, 3, 2, 3, 3); 38 of 77 last season (49%, avg 1.9).",
+    "Pts+Rebs+Asts 24.5 (FanDuel over -120, under -110): over in 16 of 30 this season (latest first: 12, 28, 26, 33, 20); 44 of 77 last season (57%, avg 26.1).",
+    "Against DAL \u2014 this season (2026-27): 1 game, 13.0 pts (Nov 27: 13); last season (2025-26): 2 games, 14.0 pts (Jan 29: 17, Mar 3: 11)."
    ]
   },
   {
-   "player": "Charles Bassey",
-   "team": "GSW",
-   "opp": "DEN",
-   "game": "DEN @ GSW",
-   "start_time": "2026-12-26T03:40:00.000Z",
-   "games_cur": 28,
-   "games_prev": 13,
+   "player": "Dejounte Murray",
+   "team": "PHX",
+   "opp": "DAL",
+   "game": "PHX @ DAL",
+   "start_time": "2026-12-27T01:10:00.000Z",
+   "games_cur": 17,
+   "games_prev": 14,
    "props": [
     {
      "stat": "Points",
-     "line": 7.5,
-     "over": -113,
-     "under": -113
+     "line": 14.5,
+     "over": -125,
+     "under": -106
     },
     {
      "stat": "Rebounds",
-     "line": 5.5,
-     "over": -111,
-     "under": -115
-    }
-   ],
-   "text": [
-    "Charles Bassey (GSW) hosts DEN tonight. This season (2026-27): 9.7 pts, 6.9 reb, 1.2 ast in 18.6 min over 28 games. Last season (2025-26): 5.8 pts, 4.4 reb, 0.5 ast over 13 games. That is 3.8 points a game up on last season, on 28 games.",
-    "Points 7.5 (FanDuel over -113, under -113): over in 19 of 28 this season (latest first: 12, 13, 13, 8, 4); 3 of 13 last season (23%, avg 5.8).",
-    "Rebounds 5.5 (FanDuel over -111, under -115): over in 18 of 28 this season (latest first: 5, 13, 13, 4, 6); 3 of 13 last season (23%, avg 4.4).",
-    "Against DEN \u2014 this season (2026-27): 2 games, 7.0 pts (Oct 26: 0, Dec 10: 14); last season (2025-26): none."
-   ]
-  },
-  {
-   "player": "Draymond Green",
-   "team": "GSW",
-   "opp": "DEN",
-   "game": "DEN @ GSW",
-   "start_time": "2026-12-26T03:40:00.000Z",
-   "games_cur": 22,
-   "games_prev": 68,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 5.5,
-     "over": 100,
-     "under": -128
-    },
-    {
-     "stat": "Rebounds",
-     "line": 4.5,
-     "over": -132,
-     "under": 104
+     "line": 3.5,
+     "over": -166,
+     "under": 124
     },
     {
      "stat": "Assists",
-     "line": 6.5,
-     "over": 102,
-     "under": -130
+     "line": 3.5,
+     "over": -178,
+     "under": 132
     },
     {
      "stat": "3-PT Made",
-     "line": 0.5,
-     "over": -156,
-     "under": 122
+     "line": 1.5,
+     "over": 158,
+     "under": -215
     },
     {
      "stat": "Pts+Rebs+Asts",
-     "line": 16.5,
-     "over": -125,
-     "under": -104
+     "line": 23.5,
+     "over": -110,
+     "under": -122
     }
    ],
    "text": [
-    "Draymond Green (GSW) hosts DEN tonight. This season (2026-27): 4.1 pts, 4.6 reb, 6.0 ast in 26.2 min over 22 games. Last season (2025-26): 8.4 pts, 5.5 reb, 5.5 ast over 68 games. That is 4.2 points a game down from last season, on 22 games.",
-    "Points 5.5 (FanDuel over +100, under -128): over in 6 of 22 this season (latest first: 4, 0, 10, 5, 7); 51 of 68 last season (75%, avg 8.4).",
-    "Rebounds 4.5 (FanDuel over -132, under +104): over in 11 of 22 this season (latest first: 5, 2, 4, 10, 0); 45 of 68 last season (66%, avg 5.5).",
-    "Assists 6.5 (FanDuel over +102, under -130): over in 10 of 22 this season (latest first: 8, 5, 7, 9, 1); 23 of 68 last season (34%, avg 5.5).",
-    "3-PT Made 0.5 (FanDuel over -156, under +122): over in 9 of 22 this season (latest first: 0, 0, 1, 0, 1); 50 of 68 last season (74%, avg 1.5).",
-    "Pts+Rebs+Asts 16.5 (FanDuel over -125, under -104): over in 9 of 22 this season (latest first: 17, 7, 21, 24, 8); 45 of 68 last season (66%, avg 19.4).",
-    "Against DEN \u2014 this season (2026-27): 1 game, 3.0 pts (Oct 26: 3); last season (2025-26): 3 games, 14.3 pts (Oct 23: 13, Nov 7: 17, Mar 29: 13)."
+    "Dejounte Murray (PHX) visits DAL tonight. This season (2026-27): 12.0 pts, 4.1 reb, 3.8 ast in 27.7 min over 17 games. Last season (2025-26, with NOP): 16.7 pts, 5.4 reb, 6.4 ast over 14 games. That is 4.7 points a game down from last season, on 17 games.",
+    "Points 14.5 (FanDuel over -125, under -106): over in 6 of 17 this season (latest first: 3, 18, 15, 9, 7); 9 of 14 last season (64%, avg 16.7).",
+    "Rebounds 3.5 (FanDuel over -166, under +124): over in 8 of 17 this season (latest first: 2, 5, 3, 4, 4); 11 of 14 last season (79%, avg 5.4).",
+    "Assists 3.5 (FanDuel over -178, under +132): over in 10 of 17 this season (latest first: 3, 5, 5, 3, 1); 12 of 14 last season (86%, avg 6.4).",
+    "3-PT Made 1.5 (FanDuel over +158, under -215): over in 2 of 17 this season (latest first: 1, 0, 1, 1, 1); 5 of 14 last season (36%, avg 1.4).",
+    "Pts+Rebs+Asts 23.5 (FanDuel over -110, under -122): over in 5 of 17 this season (latest first: 8, 28, 23, 16, 12); 11 of 14 last season (79%, avg 28.4).",
+    "Against DAL \u2014 this season (2026-27): none; last season (2025-26): none."
+   ]
+  },
+  {
+   "player": "Khaman Maluach",
+   "team": "PHX",
+   "opp": "DAL",
+   "game": "PHX @ DAL",
+   "start_time": "2026-12-27T01:10:00.000Z",
+   "games_cur": 30,
+   "games_prev": 46,
+   "props": [
+    {
+     "stat": "Points",
+     "line": 8.5,
+     "over": -108,
+     "under": -122
+    },
+    {
+     "stat": "Rebounds",
+     "line": 7.5,
+     "over": 108,
+     "under": -144
+    }
+   ],
+   "text": [
+    "Khaman Maluach (PHX) visits DAL tonight. This season (2026-27): 7.6 pts, 6.5 reb, 0.8 ast in 20.1 min over 30 games. Last season (2025-26): 3.0 pts, 2.9 reb, 0.1 ast over 46 games. That is 4.6 points a game up on last season, on 30 games.",
+    "Points 8.5 (FanDuel over -108, under -122): over in 13 of 30 this season (latest first: 4, 2, 4, 14, 15); 2 of 46 last season (4%, avg 3.0).",
+    "Rebounds 7.5 (FanDuel over +108, under -144): over in 7 of 30 this season (latest first: 4, 7, 6, 12, 7); 5 of 46 last season (11%, avg 2.9).",
+    "Against DAL \u2014 this season (2026-27): 1 game, 6.0 pts (Nov 27: 6); last season (2025-26): 1 game, 4.0 pts (Apr 8: 4)."
    ]
   }
  ]
