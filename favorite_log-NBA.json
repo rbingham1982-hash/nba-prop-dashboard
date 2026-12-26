@@ -14061,7 +14061,7 @@
    "home_odds": 290,
    "away_odds": -360
   },
-  "last_seen": "2026-12-26T14:40:56"
+  "last_seen": "2026-12-26T16:51:14"
  },
  "POR @ WAS|2026-12-26T18:10": {
   "label": "POR @ WAS",
@@ -14076,8 +14076,8 @@
    "home_odds": 176,
    "away_odds": -210
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "fav": "away",
    "fav_prob": 0.6565,
@@ -14110,5 +14110,29 @@
    "away_odds": 175
   },
   "last_seen": "2026-12-26T00:03:25"
+ },
+ "OKC @ HOU|2026-12-27T20:40": {
+  "label": "OKC @ HOU",
+  "home_name": "Houston Rockets",
+  "away_name": "Oklahoma City Thunder",
+  "start_time": "2026-12-27T20:40:00.000Z",
+  "first_seen": "2026-12-26T16:51:14",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.7044,
+   "odds": -275,
+   "home_odds": -275,
+   "away_odds": 225
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.7044,
+   "odds": -275,
+   "home_odds": -275,
+   "away_odds": 225
+  },
+  "last_seen": "2026-12-26T16:51:14"
  }
 }
