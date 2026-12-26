@@ -2,7 +2,7 @@
  "date": "2026-12-25",
  "season": "2026-27",
  "prev": "2025-26",
- "updated": "2026-12-25T17:30",
+ "updated": "2026-12-25T21:26",
  "players": [
   {
    "player": "Jalen Brunson",
@@ -2183,6 +2183,56 @@
    ]
   },
   {
+   "player": "Jamal Murray",
+   "team": "DEN",
+   "opp": "GSW",
+   "game": "DEN @ GSW",
+   "start_time": "2026-12-26T03:40:00.000Z",
+   "games_cur": 27,
+   "games_prev": 75,
+   "props": [
+    {
+     "stat": "Points",
+     "line": 25.5,
+     "over": -111,
+     "under": -115
+    },
+    {
+     "stat": "Rebounds",
+     "line": 4.5,
+     "over": 128,
+     "under": -164
+    },
+    {
+     "stat": "Assists",
+     "line": 5.5,
+     "over": -164,
+     "under": 128
+    },
+    {
+     "stat": "3-PT Made",
+     "line": 2.5,
+     "over": -122,
+     "under": -104
+    },
+    {
+     "stat": "Pts+Rebs+Asts",
+     "line": 36.5,
+     "over": -104,
+     "under": -122
+    }
+   ],
+   "text": [
+    "Jamal Murray (DEN) visits GSW tonight. This season (2026-27): 26.1 pts, 4.5 reb, 5.6 ast in 35.7 min over 27 games. Last season (2025-26): 25.4 pts, 4.4 reb, 7.1 ast over 75 games.",
+    "Points 25.5 (FanDuel over -111, under -115): over in 13 of 27 this season (latest first: 39, 15, 29, 33, 20); 32 of 75 last season (43%, avg 25.4).",
+    "Rebounds 4.5 (FanDuel over +128, under -164): over in 14 of 27 this season (latest first: 7, 3, 7, 5, 2); 37 of 75 last season (49%, avg 4.4).",
+    "Assists 5.5 (FanDuel over -164, under +128): over in 15 of 27 this season (latest first: 7, 5, 10, 10, 2); 50 of 75 last season (67%, avg 7.1).",
+    "3-PT Made 2.5 (FanDuel over -122, under -104): over in 14 of 27 this season (latest first: 8, 1, 3, 4, 2); 41 of 75 last season (55%, avg 3.3).",
+    "Pts+Rebs+Asts 36.5 (FanDuel over -104, under -122): over in 13 of 27 this season (latest first: 53, 23, 46, 48, 24); 39 of 75 last season (52%, avg 36.9).",
+    "Against GSW \u2014 this season (2026-27): 2 games, 18.0 pts (Oct 26: 19, Dec 10: 17); last season (2025-26): 4 games, 22.2 pts (Oct 23: 25, Nov 7: 23, Feb 22: 21, Mar 29: 20)."
+   ]
+  },
+  {
    "player": "Nikola Jokic",
    "team": "DEN",
    "opp": "GSW",
@@ -2194,92 +2244,42 @@
     {
      "stat": "Points",
      "line": 24.5,
-     "over": -110,
+     "over": -106,
      "under": -120
     },
     {
      "stat": "Rebounds",
      "line": 11.5,
-     "over": 110,
+     "over": 114,
      "under": -146
     },
     {
      "stat": "Assists",
      "line": 9.5,
      "over": 108,
-     "under": -144
+     "under": -138
     },
     {
      "stat": "3-PT Made",
      "line": 1.5,
-     "over": 130,
-     "under": -174
+     "over": 134,
+     "under": -172
     },
     {
      "stat": "Pts+Rebs+Asts",
      "line": 44.5,
-     "over": -120,
-     "under": -110
+     "over": -118,
+     "under": -108
     }
    ],
    "text": [
     "Nikola Jokic (DEN) visits GSW tonight. This season (2026-27): 23.3 pts, 10.0 reb, 8.9 ast in 35.9 min over 28 games. Last season (2025-26): 27.7 pts, 12.9 reb, 10.7 ast over 65 games. That is 4.4 points a game down from last season, on 28 games.",
-    "Points 24.5 (FanDuel over -110, under -120): over in 13 of 28 this season (latest first: 14, 13, 18, 29, 30); 38 of 65 last season (58%, avg 27.7).",
-    "Rebounds 11.5 (FanDuel over +110, under -146): over in 9 of 28 this season (latest first: 6, 8, 4, 11, 5); 44 of 65 last season (68%, avg 12.9).",
-    "Assists 9.5 (FanDuel over +108, under -144): over in 14 of 28 this season (latest first: 10, 12, 7, 9, 6); 42 of 65 last season (65%, avg 10.7).",
-    "3-PT Made 1.5 (FanDuel over +130, under -174): over in 11 of 28 this season (latest first: 2, 1, 1, 2, 1); 32 of 65 last season (49%, avg 1.7).",
-    "Pts+Rebs+Asts 44.5 (FanDuel over -120, under -110): over in 9 of 28 this season (latest first: 30, 33, 29, 49, 41); 46 of 65 last season (71%, avg 51.3).",
+    "Points 24.5 (FanDuel over -106, under -120): over in 13 of 28 this season (latest first: 14, 13, 18, 29, 30); 38 of 65 last season (58%, avg 27.7).",
+    "Rebounds 11.5 (FanDuel over +114, under -146): over in 9 of 28 this season (latest first: 6, 8, 4, 11, 5); 44 of 65 last season (68%, avg 12.9).",
+    "Assists 9.5 (FanDuel over +108, under -138): over in 14 of 28 this season (latest first: 10, 12, 7, 9, 6); 42 of 65 last season (65%, avg 10.7).",
+    "3-PT Made 1.5 (FanDuel over +134, under -172): over in 11 of 28 this season (latest first: 2, 1, 1, 2, 1); 32 of 65 last season (49%, avg 1.7).",
+    "Pts+Rebs+Asts 44.5 (FanDuel over -118, under -108): over in 9 of 28 this season (latest first: 30, 33, 29, 49, 41); 46 of 65 last season (71%, avg 51.3).",
     "Against GSW \u2014 this season (2026-27): 2 games, 18.5 pts (Oct 26: 19, Dec 10: 18); last season (2025-26): 4 games, 26.8 pts (Oct 23: 21, Nov 7: 26, Feb 22: 35, Mar 29: 25)."
-   ]
-  },
-  {
-   "player": "Jamal Murray",
-   "team": "DEN",
-   "opp": "GSW",
-   "game": "DEN @ GSW",
-   "start_time": "2026-12-26T03:40:00.000Z",
-   "games_cur": 27,
-   "games_prev": 75,
-   "props": [
-    {
-     "stat": "Points",
-     "line": 23.5,
-     "over": -114,
-     "under": -114
-    },
-    {
-     "stat": "Rebounds",
-     "line": 4.5,
-     "over": 118,
-     "under": -158
-    },
-    {
-     "stat": "Assists",
-     "line": 6.5,
-     "over": -114,
-     "under": -114
-    },
-    {
-     "stat": "3-PT Made",
-     "line": 2.5,
-     "over": -130,
-     "under": -102
-    },
-    {
-     "stat": "Pts+Rebs+Asts",
-     "line": 34.5,
-     "over": -120,
-     "under": -110
-    }
-   ],
-   "text": [
-    "Jamal Murray (DEN) visits GSW tonight. This season (2026-27): 26.1 pts, 4.5 reb, 5.6 ast in 35.7 min over 27 games. Last season (2025-26): 25.4 pts, 4.4 reb, 7.1 ast over 75 games.",
-    "Points 23.5 (FanDuel over -114, under -114): over in 13 of 27 this season (latest first: 39, 15, 29, 33, 20); 39 of 75 last season (52%, avg 25.4).",
-    "Rebounds 4.5 (FanDuel over +118, under -158): over in 14 of 27 this season (latest first: 7, 3, 7, 5, 2); 37 of 75 last season (49%, avg 4.4).",
-    "Assists 6.5 (FanDuel over -114, under -114): over in 11 of 27 this season (latest first: 7, 5, 10, 10, 2); 39 of 75 last season (52%, avg 7.1).",
-    "3-PT Made 2.5 (FanDuel over -130, under -102): over in 14 of 27 this season (latest first: 8, 1, 3, 4, 2); 41 of 75 last season (55%, avg 3.3).",
-    "Pts+Rebs+Asts 34.5 (FanDuel over -120, under -110): over in 14 of 27 this season (latest first: 53, 23, 46, 48, 24); 45 of 75 last season (60%, avg 36.9).",
-    "Against GSW \u2014 this season (2026-27): 2 games, 18.0 pts (Oct 26: 19, Dec 10: 17); last season (2025-26): 4 games, 22.2 pts (Oct 23: 25, Nov 7: 23, Feb 22: 21, Mar 29: 20)."
    ]
   },
   {
@@ -2295,40 +2295,40 @@
      "stat": "Points",
      "line": 11.5,
      "over": -108,
-     "under": -122
+     "under": -118
     },
     {
      "stat": "Rebounds",
      "line": 4.5,
-     "over": 118,
-     "under": -158
+     "over": 114,
+     "under": -146
     },
     {
      "stat": "Assists",
      "line": 2.5,
-     "over": -102,
-     "under": -130
+     "over": 108,
+     "under": -138
     },
     {
      "stat": "3-PT Made",
      "line": 1.5,
-     "over": 120,
-     "under": -160
+     "over": 124,
+     "under": -158
     },
     {
      "stat": "Pts+Rebs+Asts",
      "line": 18.5,
-     "over": -108,
-     "under": -122
+     "over": -106,
+     "under": -120
     }
    ],
    "text": [
     "Christian Braun (DEN) visits GSW tonight. This season (2026-27): 12.3 pts, 4.4 reb, 2.6 ast in 31.9 min over 27 games. Last season (2025-26): 12.0 pts, 4.8 reb, 2.7 ast over 44 games.",
-    "Points 11.5 (FanDuel over -108, under -122): over in 12 of 27 this season (latest first: 9, 4, 9, 6, 9); 21 of 44 last season (48%, avg 12.0).",
-    "Rebounds 4.5 (FanDuel over +118, under -158): over in 13 of 27 this season (latest first: 2, 4, 5, 3, 7); 23 of 44 last season (52%, avg 4.8).",
-    "Assists 2.5 (FanDuel over -102, under -130): over in 15 of 27 this season (latest first: 2, 1, 4, 3, 1); 20 of 44 last season (45%, avg 2.7).",
-    "3-PT Made 1.5 (FanDuel over +120, under -160): over in 10 of 27 this season (latest first: 1, 0, 2, 0, 1); 11 of 44 last season (25%, avg 1.0).",
-    "Pts+Rebs+Asts 18.5 (FanDuel over -108, under -122): over in 13 of 27 this season (latest first: 13, 9, 18, 12, 17); 21 of 44 last season (48%, avg 19.5).",
+    "Points 11.5 (FanDuel over -108, under -118): over in 12 of 27 this season (latest first: 9, 4, 9, 6, 9); 21 of 44 last season (48%, avg 12.0).",
+    "Rebounds 4.5 (FanDuel over +114, under -146): over in 13 of 27 this season (latest first: 2, 4, 5, 3, 7); 23 of 44 last season (52%, avg 4.8).",
+    "Assists 2.5 (FanDuel over +108, under -138): over in 15 of 27 this season (latest first: 2, 1, 4, 3, 1); 20 of 44 last season (45%, avg 2.7).",
+    "3-PT Made 1.5 (FanDuel over +124, under -158): over in 10 of 27 this season (latest first: 1, 0, 2, 0, 1); 11 of 44 last season (25%, avg 1.0).",
+    "Pts+Rebs+Asts 18.5 (FanDuel over -106, under -120): over in 13 of 27 this season (latest first: 13, 9, 18, 12, 17); 21 of 44 last season (48%, avg 19.5).",
     "Against GSW \u2014 this season (2026-27): 2 games, 9.5 pts (Oct 26: 9, Dec 10: 10); last season (2025-26): 4 games, 12.0 pts (Oct 23: 6, Nov 7: 12, Feb 22: 18, Mar 29: 12)."
    ]
   },
@@ -2344,28 +2344,71 @@
     {
      "stat": "Points",
      "line": 11.5,
-     "over": 100,
-     "under": -132
+     "over": 102,
+     "under": -130
     },
     {
      "stat": "Rebounds",
      "line": 4.5,
-     "over": -120,
-     "under": -110
+     "over": -106,
+     "under": -120
     },
     {
      "stat": "3-PT Made",
      "line": 1.5,
-     "over": 124,
-     "under": -166
+     "over": 128,
+     "under": -164
     }
    ],
    "text": [
     "Derrick Jones Jr. (DEN) visits GSW tonight. This season (2026-27): 10.9 pts, 4.6 reb, 1.1 ast in 27.0 min over 27 games. Last season (2025-26, with LAC): 10.1 pts, 3.5 reb, 1.4 ast over 50 games.",
-    "Points 11.5 (FanDuel over +100, under -132): over in 11 of 27 this season (latest first: 12, 9, 12, 8, 16); 21 of 50 last season (42%, avg 10.1).",
-    "Rebounds 4.5 (FanDuel over -120, under -110): over in 12 of 27 this season (latest first: 4, 11, 3, 3, 3); 10 of 50 last season (20%, avg 3.5).",
-    "3-PT Made 1.5 (FanDuel over +124, under -166): over in 11 of 27 this season (latest first: 1, 1, 2, 0, 4); 16 of 50 last season (32%, avg 1.1).",
+    "Points 11.5 (FanDuel over +102, under -130): over in 11 of 27 this season (latest first: 12, 9, 12, 8, 16); 21 of 50 last season (42%, avg 10.1).",
+    "Rebounds 4.5 (FanDuel over -106, under -120): over in 12 of 27 this season (latest first: 4, 11, 3, 3, 3); 10 of 50 last season (20%, avg 3.5).",
+    "3-PT Made 1.5 (FanDuel over +128, under -164): over in 11 of 27 this season (latest first: 1, 1, 2, 0, 4); 16 of 50 last season (32%, avg 1.1).",
     "Against GSW \u2014 this season (2026-27): 2 games, 12.5 pts (Nov 1: 9, Nov 29: 16); last season (2025-26): 3 games, 4.0 pts (Oct 28: 3, Mar 2: 9, Apr 12: 0)."
+   ]
+  },
+  {
+   "player": "Julian Strawther",
+   "team": "DEN",
+   "opp": "GSW",
+   "game": "DEN @ GSW",
+   "start_time": "2026-12-26T03:40:00.000Z",
+   "games_cur": 12,
+   "games_prev": 57,
+   "props": [
+    {
+     "stat": "Points",
+     "line": 10.5,
+     "over": -125,
+     "under": -102
+    },
+    {
+     "stat": "Rebounds",
+     "line": 2.5,
+     "over": -128,
+     "under": 100
+    },
+    {
+     "stat": "3-PT Made",
+     "line": 1.5,
+     "over": -115,
+     "under": -111
+    },
+    {
+     "stat": "Pts+Rebs+Asts",
+     "line": 15.5,
+     "over": -118,
+     "under": -108
+    }
+   ],
+   "text": [
+    "Julian Strawther (DEN) visits GSW tonight. This season (2026-27): 10.5 pts, 3.2 reb, 2.0 ast in 17.9 min over 12 games. Last season (2025-26): 7.2 pts, 2.0 reb, 1.1 ast over 57 games. That is 3.3 points a game up on last season, on 12 games.",
+    "Points 10.5 (FanDuel over -125, under -102): over in 6 of 12 this season (latest first: 15, 13, 0, 10, 10); 17 of 57 last season (30%, avg 7.2).",
+    "Rebounds 2.5 (FanDuel over -128, under +100): over in 7 of 12 this season (latest first: 6, 3, 2, 1, 1); 17 of 57 last season (30%, avg 2.0).",
+    "3-PT Made 1.5 (FanDuel over -115, under -111): over in 6 of 12 this season (latest first: 3, 1, 0, 2, 0); 17 of 57 last season (30%, avg 1.0).",
+    "Pts+Rebs+Asts 15.5 (FanDuel over -118, under -108): over in 5 of 12 this season (latest first: 23, 17, 3, 13, 15); 13 of 57 last season (23%, avg 10.3).",
+    "Against GSW \u2014 this season (2026-27): 1 game, 17.0 pts (Dec 10: 17); last season (2025-26): 3 games, 5.7 pts (Nov 7: 4, Feb 22: 6, Mar 29: 7)."
    ]
   },
   {
@@ -2379,42 +2422,42 @@
    "props": [
     {
      "stat": "Points",
-     "line": 6.5,
-     "over": 102,
-     "under": -136
+     "line": 5.5,
+     "over": -113,
+     "under": -113
     },
     {
      "stat": "Rebounds",
      "line": 2.5,
-     "over": -162,
+     "over": -156,
      "under": 122
     },
     {
      "stat": "Assists",
      "line": 3.5,
-     "over": -114,
-     "under": -114
+     "over": -113,
+     "under": -113
     },
     {
      "stat": "3-PT Made",
      "line": 0.5,
-     "over": -172,
-     "under": 128
+     "over": -162,
+     "under": 126
     },
     {
      "stat": "Pts+Rebs+Asts",
-     "line": 13.5,
-     "over": 100,
-     "under": -132
+     "line": 12.5,
+     "over": -113,
+     "under": -113
     }
    ],
    "text": [
     "Kris Dunn (DEN) visits GSW tonight. This season (2026-27): 6.2 pts, 3.7 reb, 3.8 ast in 23.3 min over 28 games. Last season (2025-26, with LAC): 7.3 pts, 3.3 reb, 3.6 ast over 82 games.",
-    "Points 6.5 (FanDuel over +102, under -136): over in 11 of 28 this season (latest first: 11, 4, 5, 0, 4); 42 of 82 last season (51%, avg 7.3).",
-    "Rebounds 2.5 (FanDuel over -162, under +122): over in 19 of 28 this season (latest first: 2, 3, 1, 2, 0); 45 of 82 last season (55%, avg 3.3).",
-    "Assists 3.5 (FanDuel over -114, under -114): over in 16 of 28 this season (latest first: 5, 7, 2, 3, 1); 39 of 82 last season (48%, avg 3.6).",
-    "3-PT Made 0.5 (FanDuel over -172, under +128): over in 15 of 28 this season (latest first: 3, 1, 1, 0, 0); 48 of 82 last season (59%, avg 1.0).",
-    "Pts+Rebs+Asts 13.5 (FanDuel over +100, under -132): over in 12 of 28 this season (latest first: 18, 14, 8, 5, 5); 44 of 82 last season (54%, avg 14.2).",
+    "Points 5.5 (FanDuel over -113, under -113): over in 12 of 28 this season (latest first: 11, 4, 5, 0, 4); 52 of 82 last season (63%, avg 7.3).",
+    "Rebounds 2.5 (FanDuel over -156, under +122): over in 19 of 28 this season (latest first: 2, 3, 1, 2, 0); 45 of 82 last season (55%, avg 3.3).",
+    "Assists 3.5 (FanDuel over -113, under -113): over in 16 of 28 this season (latest first: 5, 7, 2, 3, 1); 39 of 82 last season (48%, avg 3.6).",
+    "3-PT Made 0.5 (FanDuel over -162, under +126): over in 15 of 28 this season (latest first: 3, 1, 1, 0, 0); 48 of 82 last season (59%, avg 1.0).",
+    "Pts+Rebs+Asts 12.5 (FanDuel over -113, under -113): over in 15 of 28 this season (latest first: 18, 14, 8, 5, 5); 48 of 82 last season (59%, avg 14.2).",
     "Against GSW \u2014 this season (2026-27): 2 games, 10.5 pts (Nov 1: 12, Nov 29: 9); last season (2025-26): 4 games, 10.2 pts (Oct 28: 5, Jan 5: 16, Mar 2: 16, Apr 12: 4)."
    ]
   },
@@ -2430,41 +2473,41 @@
     {
      "stat": "Points",
      "line": 26.5,
-     "over": -122,
+     "over": -118,
      "under": -108
     },
     {
      "stat": "Rebounds",
      "line": 3.5,
-     "over": -128,
-     "under": -104
+     "over": -113,
+     "under": -113
     },
     {
      "stat": "Assists",
      "line": 4.5,
-     "over": 116,
-     "under": -154
+     "over": 118,
+     "under": -150
     },
     {
      "stat": "3-PT Made",
      "line": 4.5,
      "over": 100,
-     "under": -132
+     "under": -128
     },
     {
      "stat": "Pts+Rebs+Asts",
-     "line": 35.5,
-     "over": -106,
-     "under": -125
+     "line": 34.5,
+     "over": -120,
+     "under": -106
     }
    ],
    "text": [
     "Stephen Curry (GSW) hosts DEN tonight. This season (2026-27): 29.1 pts, 3.9 reb, 4.1 ast in 28.4 min over 17 games. Last season (2025-26): 26.6 pts, 3.6 reb, 4.7 ast over 43 games. That is 2.5 points a game up on last season, on 17 games.",
-    "Points 26.5 (FanDuel over -122, under -108): over in 9 of 17 this season (latest first: 32, 31, 19, 40, 24); 23 of 43 last season (53%, avg 26.6).",
-    "Rebounds 3.5 (FanDuel over -128, under -104): over in 9 of 17 this season (latest first: 10, 2, 7, 4, 4); 19 of 43 last season (44%, avg 3.6).",
-    "Assists 4.5 (FanDuel over +116, under -154): over in 7 of 17 this season (latest first: 3, 6, 7, 3, 2); 21 of 43 last season (49%, avg 4.7).",
-    "3-PT Made 4.5 (FanDuel over +100, under -132): over in 10 of 17 this season (latest first: 5, 6, 2, 8, 3); 17 of 43 last season (40%, avg 4.4).",
-    "Pts+Rebs+Asts 35.5 (FanDuel over -106, under -125): over in 8 of 17 this season (latest first: 45, 39, 33, 47, 30); 19 of 43 last season (44%, avg 34.9).",
+    "Points 26.5 (FanDuel over -118, under -108): over in 9 of 17 this season (latest first: 32, 31, 19, 40, 24); 23 of 43 last season (53%, avg 26.6).",
+    "Rebounds 3.5 (FanDuel over -113, under -113): over in 9 of 17 this season (latest first: 10, 2, 7, 4, 4); 19 of 43 last season (44%, avg 3.6).",
+    "Assists 4.5 (FanDuel over +118, under -150): over in 7 of 17 this season (latest first: 3, 6, 7, 3, 2); 21 of 43 last season (49%, avg 4.7).",
+    "3-PT Made 4.5 (FanDuel over +100, under -128): over in 10 of 17 this season (latest first: 5, 6, 2, 8, 3); 17 of 43 last season (40%, avg 4.4).",
+    "Pts+Rebs+Asts 34.5 (FanDuel over -120, under -106): over in 8 of 17 this season (latest first: 45, 39, 33, 47, 30); 23 of 43 last season (53%, avg 34.9).",
     "Against DEN \u2014 this season (2026-27): 2 games, 23.5 pts (Oct 26: 24, Dec 10: 23); last season (2025-26): 1 game, 42.0 pts (Oct 23: 42)."
    ]
   },
@@ -2481,40 +2524,40 @@
      "stat": "Points",
      "line": 18.5,
      "over": -128,
-     "under": -104
+     "under": 100
     },
     {
      "stat": "Rebounds",
      "line": 7.5,
      "over": 116,
-     "under": -154
+     "under": -148
     },
     {
      "stat": "Assists",
      "line": 4.5,
-     "over": 118,
-     "under": -158
+     "over": 122,
+     "under": -156
     },
     {
      "stat": "3-PT Made",
      "line": 1.5,
-     "over": -128,
-     "under": -104
+     "over": -115,
+     "under": -111
     },
     {
      "stat": "Pts+Rebs+Asts",
      "line": 30.5,
-     "over": -114,
-     "under": -114
+     "over": -120,
+     "under": -106
     }
    ],
    "text": [
     "Yaxel Lendeborg (GSW) hosts DEN tonight. This season (2026-27): 18.3 pts, 7.2 reb, 4.2 ast in 32.0 min over 30 games. No 2025-26 NBA games to compare against.",
-    "Points 18.5 (FanDuel over -128, under -104): over in 13 of 30 this season (latest first: 9, 13, 26, 6, 15).",
-    "Rebounds 7.5 (FanDuel over +116, under -154): over in 17 of 30 this season (latest first: 10, 4, 6, 2, 5).",
-    "Assists 4.5 (FanDuel over +118, under -158): over in 13 of 30 this season (latest first: 8, 6, 4, 6, 4).",
-    "3-PT Made 1.5 (FanDuel over -128, under -104): over in 13 of 30 this season (latest first: 1, 1, 2, 0, 1).",
-    "Pts+Rebs+Asts 30.5 (FanDuel over -114, under -114): over in 15 of 30 this season (latest first: 27, 23, 36, 14, 24).",
+    "Points 18.5 (FanDuel over -128, under +100): over in 13 of 30 this season (latest first: 9, 13, 26, 6, 15).",
+    "Rebounds 7.5 (FanDuel over +116, under -148): over in 17 of 30 this season (latest first: 10, 4, 6, 2, 5).",
+    "Assists 4.5 (FanDuel over +122, under -156): over in 13 of 30 this season (latest first: 8, 6, 4, 6, 4).",
+    "3-PT Made 1.5 (FanDuel over -115, under -111): over in 13 of 30 this season (latest first: 1, 1, 2, 0, 1).",
+    "Pts+Rebs+Asts 30.5 (FanDuel over -120, under -106): over in 15 of 30 this season (latest first: 27, 23, 36, 14, 24).",
     "Against DEN \u2014 this season (2026-27): 2 games, 28.0 pts (Oct 26: 31, Dec 10: 25); last season (2025-26): none."
    ]
   },
@@ -2530,41 +2573,41 @@
     {
      "stat": "Points",
      "line": 15.5,
-     "over": -114,
-     "under": -114
+     "over": -113,
+     "under": -113
     },
     {
      "stat": "Rebounds",
      "line": 5.5,
      "over": 108,
-     "under": -144
+     "under": -138
     },
     {
      "stat": "Assists",
      "line": 3.5,
-     "over": -166,
-     "under": 124
+     "over": -162,
+     "under": 126
     },
     {
      "stat": "3-PT Made",
      "line": 2.5,
-     "over": -118,
-     "under": -112
+     "over": -120,
+     "under": -106
     },
     {
      "stat": "Pts+Rebs+Asts",
      "line": 25.5,
-     "over": -106,
-     "under": -125
+     "over": -104,
+     "under": -122
     }
    ],
    "text": [
     "Brandin Podziemski (GSW) hosts DEN tonight. This season (2026-27): 17.3 pts, 4.9 reb, 4.0 ast in 33.3 min over 28 games. Last season (2025-26): 13.8 pts, 5.1 reb, 3.7 ast over 82 games. That is 3.5 points a game up on last season, on 28 games.",
-    "Points 15.5 (FanDuel over -114, under -114): over in 16 of 28 this season (latest first: 24, 29, 15, 14, 26); 32 of 82 last season (39%, avg 13.8).",
-    "Rebounds 5.5 (FanDuel over +108, under -144): over in 12 of 28 this season (latest first: 5, 4, 5, 6, 4); 34 of 82 last season (41%, avg 5.1).",
-    "Assists 3.5 (FanDuel over -166, under +124): over in 16 of 28 this season (latest first: 1, 11, 3, 4, 4); 39 of 82 last season (48%, avg 3.7).",
-    "3-PT Made 2.5 (FanDuel over -118, under -112): over in 18 of 28 this season (latest first: 5, 7, 3, 2, 2); 22 of 82 last season (27%, avg 1.9).",
-    "Pts+Rebs+Asts 25.5 (FanDuel over -106, under -125): over in 13 of 28 this season (latest first: 30, 44, 23, 24, 34); 25 of 82 last season (30%, avg 22.6).",
+    "Points 15.5 (FanDuel over -113, under -113): over in 16 of 28 this season (latest first: 24, 29, 15, 14, 26); 32 of 82 last season (39%, avg 13.8).",
+    "Rebounds 5.5 (FanDuel over +108, under -138): over in 12 of 28 this season (latest first: 5, 4, 5, 6, 4); 34 of 82 last season (41%, avg 5.1).",
+    "Assists 3.5 (FanDuel over -162, under +126): over in 16 of 28 this season (latest first: 1, 11, 3, 4, 4); 39 of 82 last season (48%, avg 3.7).",
+    "3-PT Made 2.5 (FanDuel over -120, under -106): over in 18 of 28 this season (latest first: 5, 7, 3, 2, 2); 22 of 82 last season (27%, avg 1.9).",
+    "Pts+Rebs+Asts 25.5 (FanDuel over -104, under -122): over in 13 of 28 this season (latest first: 30, 44, 23, 24, 34); 25 of 82 last season (30%, avg 22.6).",
     "Against DEN \u2014 this season (2026-27): 2 games, 20.5 pts (Oct 26: 18, Dec 10: 23); last season (2025-26): 4 games, 14.8 pts (Oct 23: 11, Nov 7: 7, Feb 22: 18, Mar 29: 23)."
    ]
   },
@@ -2579,35 +2622,35 @@
    "props": [
     {
      "stat": "Points",
-     "line": 10.5,
-     "over": -114,
-     "under": -114
+     "line": 9.5,
+     "over": -118,
+     "under": -108
     },
     {
      "stat": "Rebounds",
      "line": 1.5,
-     "over": -198,
-     "under": 146
+     "over": -150,
+     "under": 118
     },
     {
      "stat": "Assists",
      "line": 2.5,
-     "over": 118,
-     "under": -158
+     "over": 126,
+     "under": -162
     },
     {
      "stat": "Pts+Rebs+Asts",
-     "line": 15.5,
-     "over": -110,
+     "line": 14.5,
+     "over": -106,
      "under": -120
     }
    ],
    "text": [
     "Brandon Williams (GSW) hosts DEN tonight. This season (2026-27): 11.0 pts, 2.0 reb, 2.1 ast in 16.0 min over 23 games. Last season (2025-26, with DAL): 13.0 pts, 2.9 reb, 3.9 ast over 66 games. That is 2.1 points a game down from last season, on 23 games.",
-    "Points 10.5 (FanDuel over -114, under -114): over in 13 of 23 this season (latest first: 17, 4, 11, 12, 11); 47 of 66 last season (71%, avg 13.0).",
-    "Rebounds 1.5 (FanDuel over -198, under +146): over in 14 of 23 this season (latest first: 1, 1, 3, 0, 3); 48 of 66 last season (73%, avg 2.9).",
-    "Assists 2.5 (FanDuel over +118, under -158): over in 8 of 23 this season (latest first: 2, 3, 2, 2, 1); 46 of 66 last season (70%, avg 3.9).",
-    "Pts+Rebs+Asts 15.5 (FanDuel over -110, under -120): over in 10 of 23 this season (latest first: 20, 8, 16, 14, 15); 49 of 66 last season (74%, avg 19.8).",
+    "Points 9.5 (FanDuel over -118, under -108): over in 14 of 23 this season (latest first: 17, 4, 11, 12, 11); 50 of 66 last season (76%, avg 13.0).",
+    "Rebounds 1.5 (FanDuel over -150, under +118): over in 14 of 23 this season (latest first: 1, 1, 3, 0, 3); 48 of 66 last season (73%, avg 2.9).",
+    "Assists 2.5 (FanDuel over +126, under -162): over in 8 of 23 this season (latest first: 2, 3, 2, 2, 1); 46 of 66 last season (70%, avg 3.9).",
+    "Pts+Rebs+Asts 14.5 (FanDuel over -106, under -120): over in 14 of 23 this season (latest first: 20, 8, 16, 14, 15); 51 of 66 last season (77%, avg 19.8).",
     "Against DEN \u2014 this season (2026-27): 2 games, 9.0 pts (Oct 26: 6, Dec 10: 12); last season (2025-26): 4 games, 10.5 pts (Dec 1: 2, Dec 23: 9, Jan 14: 20, Mar 25: 11)."
    ]
   },
@@ -2622,42 +2665,42 @@
    "props": [
     {
      "stat": "Points",
-     "line": 9.5,
-     "over": -102,
-     "under": -130
+     "line": 8.5,
+     "over": -130,
+     "under": 102
     },
     {
      "stat": "Rebounds",
      "line": 3.5,
-     "over": -144,
+     "over": -138,
      "under": 108
     },
     {
      "stat": "Assists",
      "line": 2.5,
-     "over": 108,
-     "under": -144
+     "over": 114,
+     "under": -146
     },
     {
      "stat": "3-PT Made",
      "line": 0.5,
-     "over": -230,
+     "over": -220,
      "under": 168
     },
     {
      "stat": "Pts+Rebs+Asts",
      "line": 15.5,
-     "over": -120,
-     "under": -110
+     "over": -111,
+     "under": -115
     }
    ],
    "text": [
     "Gui Santos (GSW) hosts DEN tonight. This season (2026-27): 8.4 pts, 3.6 reb, 2.1 ast in 20.8 min over 27 games. Last season (2025-26): 9.2 pts, 3.9 reb, 2.3 ast over 68 games.",
-    "Points 9.5 (FanDuel over -102, under -130): over in 10 of 27 this season (latest first: 2, 18, 2, 12, 16); 28 of 68 last season (41%, avg 9.2).",
-    "Rebounds 3.5 (FanDuel over -144, under +108): over in 13 of 27 this season (latest first: 1, 3, 5, 4, 2); 36 of 68 last season (53%, avg 3.9).",
-    "Assists 2.5 (FanDuel over +108, under -144): over in 10 of 27 this season (latest first: 2, 3, 3, 2, 2); 25 of 68 last season (37%, avg 2.3).",
-    "3-PT Made 0.5 (FanDuel over -230, under +168): over in 14 of 27 this season (latest first: 0, 4, 0, 0, 2); 45 of 68 last season (66%, avg 1.1).",
-    "Pts+Rebs+Asts 15.5 (FanDuel over -120, under -110): over in 12 of 27 this season (latest first: 5, 24, 10, 18, 20); 35 of 68 last season (51%, avg 15.4).",
+    "Points 8.5 (FanDuel over -130, under +102): over in 11 of 27 this season (latest first: 2, 18, 2, 12, 16); 32 of 68 last season (47%, avg 9.2).",
+    "Rebounds 3.5 (FanDuel over -138, under +108): over in 13 of 27 this season (latest first: 1, 3, 5, 4, 2); 36 of 68 last season (53%, avg 3.9).",
+    "Assists 2.5 (FanDuel over +114, under -146): over in 10 of 27 this season (latest first: 2, 3, 3, 2, 2); 25 of 68 last season (37%, avg 2.3).",
+    "3-PT Made 0.5 (FanDuel over -220, under +168): over in 14 of 27 this season (latest first: 0, 4, 0, 0, 2); 45 of 68 last season (66%, avg 1.1).",
+    "Pts+Rebs+Asts 15.5 (FanDuel over -111, under -115): over in 12 of 27 this season (latest first: 5, 24, 10, 18, 20); 35 of 68 last season (51%, avg 15.4).",
     "Against DEN \u2014 this season (2026-27): 2 games, 14.5 pts (Oct 26: 13, Dec 10: 16); last season (2025-26): 3 games, 9.0 pts (Nov 7: 1, Feb 22: 17, Mar 29: 9)."
    ]
   },
@@ -2673,20 +2716,20 @@
     {
      "stat": "Points",
      "line": 7.5,
-     "over": -136,
-     "under": 102
+     "over": -113,
+     "under": -113
     },
     {
      "stat": "Rebounds",
-     "line": 6.5,
-     "over": 118,
-     "under": -158
+     "line": 5.5,
+     "over": -111,
+     "under": -115
     }
    ],
    "text": [
     "Charles Bassey (GSW) hosts DEN tonight. This season (2026-27): 9.7 pts, 6.9 reb, 1.2 ast in 18.6 min over 28 games. Last season (2025-26): 5.8 pts, 4.4 reb, 0.5 ast over 13 games. That is 3.8 points a game up on last season, on 28 games.",
-    "Points 7.5 (FanDuel over -136, under +102): over in 19 of 28 this season (latest first: 12, 13, 13, 8, 4); 3 of 13 last season (23%, avg 5.8).",
-    "Rebounds 6.5 (FanDuel over +118, under -158): over in 15 of 28 this season (latest first: 5, 13, 13, 4, 6); 3 of 13 last season (23%, avg 4.4).",
+    "Points 7.5 (FanDuel over -113, under -113): over in 19 of 28 this season (latest first: 12, 13, 13, 8, 4); 3 of 13 last season (23%, avg 5.8).",
+    "Rebounds 5.5 (FanDuel over -111, under -115): over in 18 of 28 this season (latest first: 5, 13, 13, 4, 6); 3 of 13 last season (23%, avg 4.4).",
     "Against DEN \u2014 this season (2026-27): 2 games, 7.0 pts (Oct 26: 0, Dec 10: 14); last season (2025-26): none."
    ]
   },
@@ -2702,41 +2745,41 @@
     {
      "stat": "Points",
      "line": 5.5,
-     "over": -102,
-     "under": -130
+     "over": 100,
+     "under": -128
     },
     {
      "stat": "Rebounds",
      "line": 4.5,
-     "over": -136,
-     "under": 102
+     "over": -132,
+     "under": 104
     },
     {
      "stat": "Assists",
      "line": 6.5,
-     "over": 108,
-     "under": -144
+     "over": 102,
+     "under": -130
     },
     {
      "stat": "3-PT Made",
      "line": 0.5,
-     "over": -158,
-     "under": 118
+     "over": -156,
+     "under": 122
     },
     {
      "stat": "Pts+Rebs+Asts",
      "line": 16.5,
      "over": -125,
-     "under": -106
+     "under": -104
     }
    ],
    "text": [
     "Draymond Green (GSW) hosts DEN tonight. This season (2026-27): 4.1 pts, 4.6 reb, 6.0 ast in 26.2 min over 22 games. Last season (2025-26): 8.4 pts, 5.5 reb, 5.5 ast over 68 games. That is 4.2 points a game down from last season, on 22 games.",
-    "Points 5.5 (FanDuel over -102, under -130): over in 6 of 22 this season (latest first: 4, 0, 10, 5, 7); 51 of 68 last season (75%, avg 8.4).",
-    "Rebounds 4.5 (FanDuel over -136, under +102): over in 11 of 22 this season (latest first: 5, 2, 4, 10, 0); 45 of 68 last season (66%, avg 5.5).",
-    "Assists 6.5 (FanDuel over +108, under -144): over in 10 of 22 this season (latest first: 8, 5, 7, 9, 1); 23 of 68 last season (34%, avg 5.5).",
-    "3-PT Made 0.5 (FanDuel over -158, under +118): over in 9 of 22 this season (latest first: 0, 0, 1, 0, 1); 50 of 68 last season (74%, avg 1.5).",
-    "Pts+Rebs+Asts 16.5 (FanDuel over -125, under -106): over in 9 of 22 this season (latest first: 17, 7, 21, 24, 8); 45 of 68 last season (66%, avg 19.4).",
+    "Points 5.5 (FanDuel over +100, under -128): over in 6 of 22 this season (latest first: 4, 0, 10, 5, 7); 51 of 68 last season (75%, avg 8.4).",
+    "Rebounds 4.5 (FanDuel over -132, under +104): over in 11 of 22 this season (latest first: 5, 2, 4, 10, 0); 45 of 68 last season (66%, avg 5.5).",
+    "Assists 6.5 (FanDuel over +102, under -130): over in 10 of 22 this season (latest first: 8, 5, 7, 9, 1); 23 of 68 last season (34%, avg 5.5).",
+    "3-PT Made 0.5 (FanDuel over -156, under +122): over in 9 of 22 this season (latest first: 0, 0, 1, 0, 1); 50 of 68 last season (74%, avg 1.5).",
+    "Pts+Rebs+Asts 16.5 (FanDuel over -125, under -104): over in 9 of 22 this season (latest first: 17, 7, 21, 24, 8); 45 of 68 last season (66%, avg 19.4).",
     "Against DEN \u2014 this season (2026-27): 1 game, 3.0 pts (Oct 26: 3); last season (2025-26): 3 games, 14.3 pts (Oct 23: 13, Nov 7: 17, Mar 29: 13)."
    ]
   }
