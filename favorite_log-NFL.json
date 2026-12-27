@@ -2397,7 +2397,7 @@
    "home_odds": -295,
    "away_odds": 240
   },
-  "last_seen": "2026-12-27T14:54:29"
+  "last_seen": "2026-12-27T16:35:21"
  },
  "LA @ SEA|2026-12-26T01:15": {
   "label": "LA @ SEA",
@@ -2484,8 +2484,8 @@
    "home_odds": 176,
    "away_odds": -210
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "fav": "away",
    "fav_prob": 0.6613,
@@ -2508,8 +2508,8 @@
    "home_odds": -210,
    "away_odds": 176
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "fav": "home",
    "fav_prob": 0.7447,
@@ -2541,7 +2541,7 @@
    "home_odds": 152,
    "away_odds": -180
   },
-  "last_seen": "2026-12-27T14:54:29"
+  "last_seen": "2026-12-27T16:35:21"
  },
  "BAL @ CIN|2027-01-01T01:16": {
   "label": "BAL @ CIN",
@@ -2560,12 +2560,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.7472,
-   "odds": -350,
-   "home_odds": -350,
-   "away_odds": 280
+   "fav_prob": 0.7595,
+   "odds": -375,
+   "home_odds": -375,
+   "away_odds": 300
   },
-  "last_seen": "2026-12-26T23:55:05"
+  "last_seen": "2026-12-27T16:35:21"
  },
  "KC @ LAC|2027-01-03T01:01": {
   "label": "KC @ LAC",
@@ -2584,12 +2584,12 @@
   "winner": null,
   "last": {
    "fav": "away",
-   "fav_prob": 0.7907,
-   "odds": -460,
-   "home_odds": 360,
-   "away_odds": -460
+   "fav_prob": 0.7955,
+   "odds": -480,
+   "home_odds": 370,
+   "away_odds": -480
   },
-  "last_seen": "2026-12-26T23:55:05"
+  "last_seen": "2026-12-27T16:35:21"
  },
  "WAS @ JAX|2027-01-02T21:31": {
   "label": "WAS @ JAX",
@@ -2613,7 +2613,7 @@
    "home_odds": -405,
    "away_odds": 320
   },
-  "last_seen": "2026-12-26T23:55:05"
+  "last_seen": "2026-12-27T16:35:21"
  },
  "IND @ CLE|2027-01-03T18:01": {
   "label": "IND @ CLE",
@@ -2632,12 +2632,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.7258,
-   "odds": -310,
-   "home_odds": -310,
-   "away_odds": 250
+   "fav_prob": 0.7175,
+   "odds": -295,
+   "home_odds": -295,
+   "away_odds": 240
   },
-  "last_seen": "2026-12-26T23:55:05"
+  "last_seen": "2026-12-27T16:35:21"
  },
  "BUF @ MIA|2027-01-03T18:01": {
   "label": "BUF @ MIA",
@@ -2656,12 +2656,12 @@
   "winner": null,
   "last": {
    "fav": "away",
-   "fav_prob": 0.911,
-   "odds": -1800,
-   "home_odds": 980,
-   "away_odds": -1800
+   "fav_prob": 0.9195,
+   "odds": -2000,
+   "home_odds": 1100,
+   "away_odds": -2000
   },
-  "last_seen": "2026-12-26T23:55:05"
+  "last_seen": "2026-12-27T16:35:21"
  },
  "LA @ TB|2027-01-03T18:01": {
   "label": "LA @ TB",
@@ -2680,12 +2680,12 @@
   "winner": null,
   "last": {
    "fav": "away",
-   "fav_prob": 0.6565,
-   "odds": -215,
-   "home_odds": 180,
-   "away_odds": -215
+   "fav_prob": 0.6301,
+   "odds": -190,
+   "home_odds": 160,
+   "away_odds": -190
   },
-  "last_seen": "2026-12-26T23:55:05"
+  "last_seen": "2026-12-27T16:35:21"
  },
  "PHI @ SF|2027-01-03T21:26": {
   "label": "PHI @ SF",
@@ -2734,5 +2734,29 @@
    "away_odds": 184
   },
   "last_seen": "2026-12-26T23:55:05"
+ },
+ "MIN @ NYJ|2027-01-03T18:01": {
+  "label": "MIN @ NYJ",
+  "home_name": "New York Jets",
+  "away_name": "Minnesota Vikings",
+  "start_time": "2027-01-03T18:01:00.000Z",
+  "first_seen": "2026-12-27T16:35:21",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.6565,
+   "odds": -215,
+   "home_odds": 180,
+   "away_odds": -215
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.6565,
+   "odds": -215,
+   "home_odds": 180,
+   "away_odds": -215
+  },
+  "last_seen": "2026-12-27T16:35:21"
  }
 }

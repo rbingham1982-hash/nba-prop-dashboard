@@ -6200,8 +6200,8 @@
     "edge": -8.16,
     "pick": "away",
     "pick_label": "NE +3.0",
-    "outcome": null,
-    "result": null
+    "outcome": "loss",
+    "result": 34.0
    },
    {
     "game": "CIN @ IND",
@@ -6224,8 +6224,8 @@
     "edge": 5.12,
     "pick": "home",
     "pick_label": "PIT +3.0",
-    "outcome": null,
-    "result": null
+    "outcome": "loss",
+    "result": -10.0
    },
    {
     "game": "SF @ KC",
@@ -6248,8 +6248,8 @@
     "edge": 4.2,
     "pick": "home",
     "pick_label": "MIA +4.5",
-    "outcome": null,
-    "result": null
+    "outcome": "win",
+    "result": -2.0
    }
   ],
   "parlay": [],
@@ -6449,9 +6449,9 @@
     "wind_mph": 11.9,
     "expected_adj": -4.63,
     "gameday": "2026-12-27",
-    "outcome": null,
-    "actual_total": null,
-    "residual": null
+    "outcome": "under",
+    "actual_total": 35.0,
+    "residual": -7.5
    },
    {
     "game": "CIN @ IND",

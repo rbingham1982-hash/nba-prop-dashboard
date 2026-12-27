@@ -1223,10 +1223,13 @@
   "start_time": "2026-12-27T18:00:00.000Z",
   "first_seen": "2026-12-15T13:39:12",
   "first_line": 3.0,
-  "outcome": null,
+  "outcome": "graded",
   "last_line": 3.5,
   "last_odds": 100,
-  "last_seen": "2026-12-26T23:55:05"
+  "last_seen": "2026-12-26T23:55:05",
+  "margin": -2.0,
+  "last_result": "win",
+  "first_result": "win"
  },
  "Tampa Bay Buccaneers @ Atlanta Falcons|2026-12-27T18:00": {
   "dog": "Atlanta Falcons",
@@ -1236,10 +1239,13 @@
   "start_time": "2026-12-27T18:00:00.000Z",
   "first_seen": "2026-12-15T13:39:12",
   "first_line": 3.5,
-  "outcome": null,
+  "outcome": "graded",
   "last_line": 3.5,
   "last_odds": -115,
-  "last_seen": "2026-12-26T23:55:05"
+  "last_seen": "2026-12-26T23:55:05",
+  "margin": -17.0,
+  "last_result": "loss",
+  "first_result": "loss"
  },
  "Arizona Cardinals @ New Orleans Saints|2026-12-27T18:00": {
   "dog": "Arizona Cardinals",
@@ -1249,10 +1255,13 @@
   "start_time": "2026-12-27T18:00:00.000Z",
   "first_seen": "2026-12-15T13:39:12",
   "first_line": 3.0,
-  "outcome": null,
+  "outcome": "graded",
   "last_line": 7.0,
   "last_odds": -110,
-  "last_seen": "2026-12-26T23:55:05"
+  "last_seen": "2026-12-26T23:55:05",
+  "margin": -25.0,
+  "last_result": "loss",
+  "first_result": "loss"
  },
  "Tennessee Titans @ Las Vegas Raiders|2026-12-27T21:05": {
   "dog": "Tennessee Titans",
@@ -1288,10 +1297,13 @@
   "start_time": "2026-12-27T18:00:00.000Z",
   "first_seen": "2026-12-15T13:39:12",
   "first_line": 2.5,
-  "outcome": null,
+  "outcome": "graded",
   "last_line": 2.5,
   "last_odds": 100,
-  "last_seen": "2026-12-26T23:55:05"
+  "last_seen": "2026-12-26T23:55:05",
+  "margin": -34.0,
+  "last_result": "loss",
+  "first_result": "loss"
  },
  "Jacksonville Jaguars @ Dallas Cowboys|2026-12-28T01:20": {
   "dog": "Dallas Cowboys",
@@ -1304,7 +1316,7 @@
   "outcome": null,
   "last_line": 3.5,
   "last_odds": -120,
-  "last_seen": "2026-12-27T14:54:29"
+  "last_seen": "2026-12-27T16:35:21"
  },
  "Carolina Panthers @ Pittsburgh Steelers|2026-12-27T18:00": {
   "dog": "Pittsburgh Steelers",
@@ -1314,10 +1326,13 @@
   "start_time": "2026-12-27T18:00:00.000Z",
   "first_seen": "2026-12-15T13:39:12",
   "first_line": 2.5,
-  "outcome": null,
+  "outcome": "graded",
   "last_line": 3.0,
   "last_odds": -115,
-  "last_seen": "2026-12-26T23:55:05"
+  "last_seen": "2026-12-26T23:55:05",
+  "margin": -10.0,
+  "last_result": "loss",
+  "first_result": "loss"
  },
  "Cleveland Browns @ Baltimore Ravens|2026-12-27T18:00": {
   "dog": "Cleveland Browns",
@@ -1327,10 +1342,13 @@
   "start_time": "2026-12-27T18:00:00.000Z",
   "first_seen": "2026-12-15T13:39:12",
   "first_line": 1.5,
-  "outcome": null,
+  "outcome": "graded",
   "last_line": 3.0,
   "last_odds": -112,
-  "last_seen": "2026-12-26T23:55:05"
+  "last_seen": "2026-12-26T23:55:05",
+  "margin": -3.0,
+  "last_result": "win",
+  "first_result": "win"
  },
  "Green Bay Packers @ Chicago Bears|2026-12-25T18:01": {
   "dog": "Green Bay Packers",
@@ -1374,21 +1392,21 @@
   "first_line": 3.5,
   "outcome": null,
   "last_line": 3.5,
-  "last_odds": -110,
-  "last_seen": "2026-12-26T23:55:05"
+  "last_odds": -105,
+  "last_seen": "2026-12-27T16:35:21"
  },
  "New Orleans Saints @ Atlanta Falcons|2027-01-03T18:01": {
-  "dog": "New Orleans Saints",
-  "dog_home": false,
+  "dog": "Atlanta Falcons",
+  "dog_home": true,
   "home_name": "Atlanta Falcons",
   "away_name": "New Orleans Saints",
   "start_time": "2027-01-03T18:01:00.000Z",
   "first_seen": "2026-12-22T17:55:48",
   "first_line": 1.5,
   "outcome": null,
-  "last_line": 1.5,
-  "last_odds": -110,
-  "last_seen": "2026-12-26T23:55:05"
+  "last_line": 2.5,
+  "last_odds": 100,
+  "last_seen": "2026-12-27T16:35:21"
  },
  "New York Giants @ Dallas Cowboys|2027-01-03T18:01": {
   "dog": "New York Giants",
@@ -1401,7 +1419,7 @@
   "outcome": null,
   "last_line": 2.5,
   "last_odds": -116,
-  "last_seen": "2026-12-26T23:55:05"
+  "last_seen": "2026-12-27T16:35:21"
  },
  "Denver Broncos @ New England Patriots|2027-01-04T01:21": {
   "dog": "New England Patriots",
@@ -1425,9 +1443,9 @@
   "first_seen": "2026-12-22T17:55:48",
   "first_line": 3.5,
   "outcome": null,
-  "last_line": 3.0,
-  "last_odds": -110,
-  "last_seen": "2026-12-26T23:55:05"
+  "last_line": 5.5,
+  "last_odds": -115,
+  "last_seen": "2026-12-27T16:35:21"
  },
  "Pittsburgh Steelers @ Tennessee Titans|2027-01-03T18:01": {
   "dog": "Tennessee Titans",
@@ -1439,8 +1457,8 @@
   "first_line": 1.5,
   "outcome": null,
   "last_line": 1.5,
-  "last_odds": -108,
-  "last_seen": "2026-12-26T23:55:05"
+  "last_odds": -112,
+  "last_seen": "2026-12-27T16:35:21"
  },
  "Las Vegas Raiders @ Arizona Cardinals|2027-01-03T21:06": {
   "dog": "Arizona Cardinals",
@@ -1477,8 +1495,8 @@
   "first_seen": "2026-12-26T00:03:25",
   "first_line": 3.5,
   "outcome": null,
-  "last_line": 4.5,
-  "last_odds": -115,
-  "last_seen": "2026-12-26T23:55:05"
+  "last_line": 3.5,
+  "last_odds": -110,
+  "last_seen": "2026-12-27T16:35:21"
  }
 }
