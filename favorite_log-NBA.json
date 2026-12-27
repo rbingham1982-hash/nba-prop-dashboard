@@ -13740,7 +13740,7 @@
    "home_odds": 175,
    "away_odds": -265
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "away",
@@ -13764,7 +13764,7 @@
    "home_odds": -900,
    "away_odds": 425
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "home",
@@ -13788,7 +13788,7 @@
    "home_odds": 290,
    "away_odds": -500
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "away",
@@ -14056,12 +14056,12 @@
   "winner": null,
   "last": {
    "fav": "away",
-   "fav_prob": 0.7532,
-   "odds": -360,
-   "home_odds": 290,
-   "away_odds": -360
+   "fav_prob": 0.7567,
+   "odds": -370,
+   "home_odds": 295,
+   "away_odds": -370
   },
-  "last_seen": "2026-12-26T16:51:14"
+  "last_seen": "2026-12-26T20:40:07"
  },
  "POR @ WAS|2026-12-26T18:10": {
   "label": "POR @ WAS",
@@ -14128,11 +14128,179 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.7044,
-   "odds": -275,
-   "home_odds": -275,
-   "away_odds": 225
+   "fav_prob": 0.8842,
+   "odds": -1150,
+   "home_odds": -1150,
+   "away_odds": 730
   },
-  "last_seen": "2026-12-26T16:51:14"
+  "last_seen": "2026-12-26T20:40:07"
+ },
+ "IND @ DEN|2026-12-28T01:10": {
+  "label": "IND @ DEN",
+  "home_name": "Denver Nuggets",
+  "away_name": "Indiana Pacers",
+  "start_time": "2026-12-28T01:10:00.000Z",
+  "first_seen": "2026-12-26T20:40:07",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.7764,
+   "odds": -420,
+   "home_odds": -420,
+   "away_odds": 330
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.7764,
+   "odds": -420,
+   "home_odds": -420,
+   "away_odds": 330
+  },
+  "last_seen": "2026-12-26T20:40:07"
+ },
+ "BKN @ NYK|2026-12-27T23:10": {
+  "label": "BKN @ NYK",
+  "home_name": "New York Knicks",
+  "away_name": "Brooklyn Nets",
+  "start_time": "2026-12-27T23:10:00.000Z",
+  "first_seen": "2026-12-26T20:40:07",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.8105,
+   "odds": -520,
+   "home_odds": -520,
+   "away_odds": 410
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.8105,
+   "odds": -520,
+   "home_odds": -520,
+   "away_odds": 410
+  },
+  "last_seen": "2026-12-26T20:40:07"
+ },
+ "WAS @ CLE|2026-12-27T23:10": {
+  "label": "WAS @ CLE",
+  "home_name": "Cleveland Cavaliers",
+  "away_name": "Washington Wizards",
+  "start_time": "2026-12-27T23:10:00.000Z",
+  "first_seen": "2026-12-26T20:40:07",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.8119,
+   "odds": -550,
+   "home_odds": -550,
+   "away_odds": 410
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.8119,
+   "odds": -550,
+   "home_odds": -550,
+   "away_odds": 410
+  },
+  "last_seen": "2026-12-26T20:40:07"
+ },
+ "MIL @ ORL|2026-12-27T23:10": {
+  "label": "MIL @ ORL",
+  "home_name": "Orlando Magic",
+  "away_name": "Milwaukee Bucks",
+  "start_time": "2026-12-27T23:10:00.000Z",
+  "first_seen": "2026-12-26T20:40:07",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.7213,
+   "odds": -300,
+   "home_odds": -300,
+   "away_odds": 245
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.7213,
+   "odds": -300,
+   "home_odds": -300,
+   "away_odds": 245
+  },
+  "last_seen": "2026-12-26T20:40:07"
+ },
+ "ATL @ SAS|2026-12-28T00:10": {
+  "label": "ATL @ SAS",
+  "home_name": "San Antonio Spurs",
+  "away_name": "Atlanta Hawks",
+  "start_time": "2026-12-28T00:10:00.000Z",
+  "first_seen": "2026-12-26T20:40:07",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.6778,
+   "odds": -240,
+   "home_odds": -240,
+   "away_odds": 198
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.6778,
+   "odds": -240,
+   "home_odds": -240,
+   "away_odds": 198
+  },
+  "last_seen": "2026-12-26T20:40:07"
+ },
+ "PHI @ LAC|2026-12-28T02:10": {
+  "label": "PHI @ LAC",
+  "home_name": "Los Angeles Clippers",
+  "away_name": "Philadelphia 76ers",
+  "start_time": "2026-12-28T02:10:00.000Z",
+  "first_seen": "2026-12-26T20:40:07",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.7595,
+   "odds": -375,
+   "home_odds": 300,
+   "away_odds": -375
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.7595,
+   "odds": -375,
+   "home_odds": 300,
+   "away_odds": -375
+  },
+  "last_seen": "2026-12-26T20:40:07"
+ },
+ "CHA @ MIA|2026-12-27T23:10": {
+  "label": "CHA @ MIA",
+  "home_name": "Miami Heat",
+  "away_name": "Charlotte Hornets",
+  "start_time": "2026-12-27T23:10:00.000Z",
+  "first_seen": "2026-12-26T20:40:07",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.7864,
+   "odds": -450,
+   "home_odds": -450,
+   "away_odds": 350
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.7864,
+   "odds": -450,
+   "home_odds": -450,
+   "away_odds": 350
+  },
+  "last_seen": "2026-12-26T20:40:07"
  }
 }

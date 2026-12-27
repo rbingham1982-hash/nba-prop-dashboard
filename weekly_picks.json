@@ -6212,8 +6212,8 @@
     "edge": 7.95,
     "pick": "home",
     "pick_label": "IND +7.5",
-    "outcome": null,
-    "result": null
+    "outcome": "loss",
+    "result": -18.0
    },
    {
     "game": "CAR @ PIT",
@@ -6461,9 +6461,9 @@
     "wind_mph": 11.6,
     "expected_adj": -4.51,
     "gameday": "2026-12-26",
-    "outcome": null,
-    "actual_total": null,
-    "residual": null
+    "outcome": "over",
+    "actual_total": 64.0,
+    "residual": 10.5
    },
    {
     "game": "LA @ SEA",

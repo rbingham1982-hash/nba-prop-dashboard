@@ -6177,13 +6177,59 @@
    "away_odds": 148,
    "home_prob": 0.6126
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "home_odds": -196,
    "away_odds": 164,
    "home_prob": 0.6361
   },
   "last_seen": "2026-12-26T00:03:28"
+ },
+ "POR @ DET|2026-12-28T00:10": {
+  "label": "POR @ DET",
+  "home_name": "Detroit Pistons",
+  "away_name": "Portland Trail Blazers",
+  "start_time": "2026-12-28T00:10:00.000Z",
+  "luck_home": 1.83,
+  "luck_away": -1.22,
+  "bet": "away",
+  "first_seen": "2026-12-26T20:40:09",
+  "first": {
+   "home_odds": -152,
+   "away_odds": 128,
+   "home_prob": 0.579
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -152,
+   "away_odds": 128,
+   "home_prob": 0.579
+  },
+  "last_seen": "2026-12-26T20:40:09"
+ },
+ "CHA @ MIA|2026-12-27T23:10": {
+  "label": "CHA @ MIA",
+  "home_name": "Miami Heat",
+  "away_name": "Charlotte Hornets",
+  "start_time": "2026-12-27T23:10:00.000Z",
+  "luck_home": -1.19,
+  "luck_away": 2.81,
+  "bet": "home",
+  "first_seen": "2026-12-26T20:40:09",
+  "first": {
+   "home_odds": -450,
+   "away_odds": 350,
+   "home_prob": 0.7864
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -450,
+   "away_odds": 350,
+   "home_prob": 0.7864
+  },
+  "last_seen": "2026-12-26T20:40:09"
  }
 }
