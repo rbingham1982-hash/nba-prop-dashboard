@@ -9718,9 +9718,9 @@
     "edge": 11.43,
     "pick": "away",
     "pick_label": "OKC +17.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 102,
+    "away_pts": 119,
     "published": false
    },
    {
@@ -9735,9 +9735,9 @@
     "edge": 7.02,
     "pick": "away",
     "pick_label": "IND +10.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 125,
+    "away_pts": 102,
     "published": false
    },
    {
@@ -9752,9 +9752,9 @@
     "edge": 6.76,
     "pick": "away",
     "pick_label": "CHA +10.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 123,
+    "away_pts": 129,
     "published": false
    },
    {
@@ -9769,9 +9769,9 @@
     "edge": 6.05,
     "pick": "home",
     "pick_label": "LAC +9.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 117,
+    "away_pts": 119,
     "published": false
    },
    {
@@ -9786,9 +9786,9 @@
     "edge": 3.98,
     "pick": "away",
     "pick_label": "WAS +9.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 123,
+    "away_pts": 104,
     "published": true
    },
    {
@@ -9803,9 +9803,9 @@
     "edge": 3.39,
     "pick": "away",
     "pick_label": "BKN +10.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 115,
+    "away_pts": 106,
     "published": true
    },
    {
@@ -9820,9 +9820,9 @@
     "edge": 2.71,
     "pick": "away",
     "pick_label": "MEM +2.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 110,
+    "away_pts": 98,
     "published": true
    },
    {
@@ -9837,9 +9837,9 @@
     "edge": 2.62,
     "pick": "away",
     "pick_label": "MIN -1.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 105,
+    "away_pts": 104,
     "published": false
    },
    {
@@ -9854,9 +9854,9 @@
     "edge": 1.48,
     "pick": "away",
     "pick_label": "UTA -2.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 117,
+    "away_pts": 122,
     "published": false
    },
    {
@@ -9871,9 +9871,9 @@
     "edge": 1.46,
     "pick": "home",
     "pick_label": "SAS -4.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 132,
+    "away_pts": 96,
     "published": false
    },
    {
@@ -9888,9 +9888,9 @@
     "edge": 1.38,
     "pick": "home",
     "pick_label": "DET -1.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 104,
+    "away_pts": 97,
     "published": false
    },
    {
@@ -9905,9 +9905,9 @@
     "edge": 0.63,
     "pick": "home",
     "pick_label": "ORL -8.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 113,
+    "away_pts": 92,
     "published": false
    }
   ],
@@ -9927,8 +9927,8 @@
     "implied_prob": 0.7071,
     "blended_prob": 0.7071,
     "edge": -0.0528,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 2.0
    },
    {
     "player": "Jaren Jackson Jr.",
@@ -9942,8 +9942,8 @@
     "implied_prob": 0.6287,
     "blended_prob": 0.6287,
     "edge": -0.0973,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 7.0
    },
    {
     "player": "Pascal Siakam",
@@ -9957,7 +9957,7 @@
     "implied_prob": 0.6257,
     "blended_prob": 0.6257,
     "edge": 0.0214,
-    "outcome": null,
+    "outcome": "dnp",
     "actual": null
    },
    {
@@ -9972,8 +9972,8 @@
     "implied_prob": 0.5708,
     "blended_prob": 0.5708,
     "edge": 0.1535,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 2.0
    },
    {
     "player": "Daniss Jenkins",
@@ -9987,8 +9987,8 @@
     "implied_prob": 0.5532,
     "blended_prob": 0.5532,
     "edge": -0.0946,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 14.0
    }
   ],
   "parlay_withheld_price": {

@@ -13980,7 +13980,7 @@
    "home_odds": -550,
    "away_odds": 300
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "home",
@@ -14148,8 +14148,8 @@
    "home_odds": -420,
    "away_odds": 330
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "fav": "home",
    "fav_prob": 0.822,
@@ -14172,8 +14172,8 @@
    "home_odds": -520,
    "away_odds": 410
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "fav": "home",
    "fav_prob": 0.7871,
@@ -14196,8 +14196,8 @@
    "home_odds": -550,
    "away_odds": 410
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "fav": "home",
    "fav_prob": 0.7764,
@@ -14220,8 +14220,8 @@
    "home_odds": -300,
    "away_odds": 245
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "fav": "home",
    "fav_prob": 0.7369,
@@ -14244,8 +14244,8 @@
    "home_odds": -240,
    "away_odds": 198
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "fav": "home",
    "fav_prob": 0.5965,
@@ -14292,8 +14292,8 @@
    "home_odds": -450,
    "away_odds": 350
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "fav": "home",
    "fav_prob": 0.7711,
@@ -14536,12 +14536,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.669,
-   "odds": -230,
-   "home_odds": -230,
-   "away_odds": 190
+   "fav_prob": 0.6274,
+   "odds": -188,
+   "home_odds": -188,
+   "away_odds": 158
   },
-  "last_seen": "2026-12-27T20:54:01"
+  "last_seen": "2026-12-28T00:48:29"
  },
  "CLE @ BOS|2026-12-29T01:10": {
   "label": "CLE @ BOS",
@@ -14565,7 +14565,7 @@
    "home_odds": -420,
    "away_odds": 330
   },
-  "last_seen": "2026-12-27T20:54:01"
+  "last_seen": "2026-12-28T00:48:29"
  },
  "ORL @ DEN|2026-12-28T02:55": {
   "label": "ORL @ DEN",
@@ -14686,5 +14686,29 @@
    "away_odds": 180
   },
   "last_seen": "2026-12-27T20:54:01"
+ },
+ "GSW @ PHX|2026-12-29T02:10": {
+  "label": "GSW @ PHX",
+  "home_name": "Phoenix Suns",
+  "away_name": "Golden State Warriors",
+  "start_time": "2026-12-29T02:10:00.000Z",
+  "first_seen": "2026-12-28T00:48:29",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.7711,
+   "odds": -405,
+   "home_odds": -405,
+   "away_odds": 320
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.7711,
+   "odds": -405,
+   "home_odds": -405,
+   "away_odds": 320
+  },
+  "last_seen": "2026-12-28T00:48:29"
  }
 }
