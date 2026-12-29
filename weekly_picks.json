@@ -6262,8 +6262,8 @@
     "fair_prob": 0.7367,
     "blended_prob": 0.6375,
     "edge": -0.0992,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 2.0
    },
    {
     "player": "Jonah Coleman",
@@ -6273,8 +6273,8 @@
     "fair_prob": 0.5131,
     "blended_prob": 0.5516,
     "edge": 0.0385,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Chuba Hubbard",
@@ -6284,8 +6284,8 @@
     "fair_prob": 0.586,
     "blended_prob": 0.5463,
     "edge": -0.0397,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Derrick Henry",
@@ -6295,8 +6295,8 @@
     "fair_prob": 0.4951,
     "blended_prob": 0.5353,
     "edge": 0.0401,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Javonte Williams",
@@ -6306,8 +6306,8 @@
     "fair_prob": 0.6126,
     "blended_prob": 0.5322,
     "edge": -0.0804,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Jonathan Taylor",
@@ -6317,8 +6317,8 @@
     "fair_prob": 0.5713,
     "blended_prob": 0.5265,
     "edge": -0.0448,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "James Cook",
@@ -6328,8 +6328,8 @@
     "fair_prob": 0.5788,
     "blended_prob": 0.5262,
     "edge": -0.0526,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Christian McCaffrey",
@@ -6339,8 +6339,8 @@
     "fair_prob": 0.593,
     "blended_prob": 0.5232,
     "edge": -0.0698,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Bhayshul Tuten",
@@ -6350,8 +6350,8 @@
     "fair_prob": 0.6188,
     "blended_prob": 0.506,
     "edge": -0.1128,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Josh Jacobs",
@@ -6361,8 +6361,8 @@
     "fair_prob": 0.5294,
     "blended_prob": 0.5045,
     "edge": -0.0249,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    }
   ],
   "receivers_rule": "edge",
@@ -6376,8 +6376,8 @@
     "fair_prob": 0.5214,
     "blended_prob": 0.2237,
     "edge": -0.2977,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Ja'Marr Chase",
@@ -6388,8 +6388,8 @@
     "fair_prob": 0.6188,
     "blended_prob": 0.3368,
     "edge": -0.282,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Xavier Restrepo",
@@ -6400,8 +6400,8 @@
     "fair_prob": 0.3239,
     "blended_prob": 0.0857,
     "edge": -0.2382,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Gunnar Helm",
@@ -6412,8 +6412,8 @@
     "fair_prob": 0.3344,
     "blended_prob": 0.154,
     "edge": -0.1804,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    },
    {
     "player": "Sam LaPorta",
@@ -6424,8 +6424,8 @@
     "fair_prob": 0.4647,
     "blended_prob": 0.2913,
     "edge": -0.1734,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 0.0
    }
   ],
   "wind": [
@@ -6499,8 +6499,8 @@
      "games": 14,
      "tilt": 0.362
     },
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 0.0
    },
    {
     "player": "Sam Roush",
@@ -6520,8 +6520,8 @@
      "games": 14,
      "tilt": 0.31
     },
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 2.0
    },
    {
     "player": "Luther Burden III",
@@ -6534,8 +6534,8 @@
     "implied_prob": 0.6384,
     "team": "",
     "matchup": null,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 0.0
    },
    {
     "player": "Jordan Mason",
@@ -6555,8 +6555,8 @@
      "games": 14,
      "tilt": 0.202
     },
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 13.0
    },
    {
     "player": "Caleb Williams",
@@ -6576,8 +6576,8 @@
      "games": 14,
      "tilt": 0.146
     },
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 120.0
    }
   ],
   "parlay_withheld_price": {
@@ -6647,6 +6647,6 @@
    "breakeven": 0.3252,
    "frozen_at": "2026-12-25T00:17:04"
   },
-  "graded": false
+  "graded": true
  }
 }

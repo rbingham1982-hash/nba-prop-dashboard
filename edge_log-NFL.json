@@ -28922,8 +28922,8 @@
   "start_time": "2026-12-29T01:15:00.000Z",
   "game_day": "2026-12-28",
   "logged_at": "2026-12-22T17:55:47",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 275.0
  },
  "cam skattebo|Receptions|1.5|36441776": {
   "player": "Cam Skattebo",
@@ -28940,8 +28940,8 @@
   "start_time": "2026-12-29T01:15:00.000Z",
   "game_day": "2026-12-28",
   "logged_at": "2026-12-22T17:55:47",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 2.0
  },
  "tyrone tracy|Receptions|1.5|36441776": {
   "player": "Tyrone Tracy Jr",
@@ -28958,8 +28958,8 @@
   "start_time": "2026-12-29T01:15:00.000Z",
   "game_day": "2026-12-28",
   "logged_at": "2026-12-22T17:55:47",
-  "outcome": null,
-  "actual": null
+  "outcome": "win",
+  "actual": 2.0
  },
  "cam skattebo|Rushing Yards|49.5|36441776": {
   "player": "Cam Skattebo",
@@ -28976,8 +28976,8 @@
   "start_time": "2026-12-29T01:15:00.000Z",
   "game_day": "2026-12-28",
   "logged_at": "2026-12-22T17:55:47",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 16.0
  },
  "devonta smith|Receiving Yards|55.5|35610172": {
   "player": "DeVonta Smith",
@@ -29606,8 +29606,8 @@
   "start_time": "2026-12-29T01:15:00.000Z",
   "game_day": "2026-12-28",
   "logged_at": "2026-12-23T17:50:43",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 7.0
  },
  "nico collins|Receiving Yards|49.5|35610172": {
   "player": "Nico Collins",
@@ -30884,8 +30884,8 @@
   "start_time": "2026-12-29T01:15:00.000Z",
   "game_day": "2026-12-28",
   "logged_at": "2026-12-27T13:50:24",
-  "outcome": null,
-  "actual": null
+  "outcome": "loss",
+  "actual": 5.0
  },
  "brock purdy|Passing Yards|253.5|36441772": {
   "player": "Brock Purdy",
@@ -31172,6 +31172,60 @@
   "start_time": "2027-01-04T01:21:00.000Z",
   "game_day": "2027-01-03",
   "logged_at": "2026-12-28T20:32:45",
+  "outcome": null,
+  "actual": null
+ },
+ "baker mayfield|Passing TDs|1.5|36462857": {
+  "player": "Baker Mayfield",
+  "stat": "Passing TDs",
+  "line": 1.5,
+  "side": "over",
+  "american_odds": 178,
+  "model_prob": 0.3756,
+  "fair_prob": 0.3112,
+  "edge": 0.0644,
+  "sample_n": 29,
+  "depth": 1,
+  "game": "LA @ TB",
+  "start_time": "2027-01-03T18:01:00.000Z",
+  "game_day": "2027-01-03",
+  "logged_at": "2026-12-29T01:17:32",
+  "outcome": null,
+  "actual": null
+ },
+ "baker mayfield|Passing Yards|196.5|36462857": {
+  "player": "Baker Mayfield",
+  "stat": "Passing Yards",
+  "line": 196.5,
+  "side": "over",
+  "american_odds": -114,
+  "model_prob": 0.5933,
+  "fair_prob": 0.475,
+  "edge": 0.1183,
+  "sample_n": 29,
+  "depth": 1,
+  "game": "LA @ TB",
+  "start_time": "2027-01-03T18:01:00.000Z",
+  "game_day": "2027-01-03",
+  "logged_at": "2026-12-29T01:17:32",
+  "outcome": null,
+  "actual": null
+ },
+ "cj stroud|Passing TDs|1.5|36462859": {
+  "player": "C.J. Stroud",
+  "stat": "Passing TDs",
+  "line": 1.5,
+  "side": "over",
+  "american_odds": 146,
+  "model_prob": 0.5098,
+  "fair_prob": 0.3546,
+  "edge": 0.1552,
+  "sample_n": 29,
+  "depth": 1,
+  "game": "HOU @ GB",
+  "start_time": "2027-01-05T01:16:00.000Z",
+  "game_day": "2027-01-04",
+  "logged_at": "2026-12-29T01:17:32",
   "outcome": null,
   "actual": null
  }
