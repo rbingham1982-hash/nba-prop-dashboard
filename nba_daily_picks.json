@@ -9999,5 +9999,116 @@
    "fair_prob": 0.08783,
    "breakeven_prob": 0.09982
   }
+ },
+ "2026-12-28": {
+  "date": "2026-12-28",
+  "generated": "2026-12-28T20:32:50",
+  "ats": [
+   {
+    "event": "401910210",
+    "game": "MIN @ DEN",
+    "home": "DEN",
+    "away": "MIN",
+    "start_time": "2026-12-29T03:30Z",
+    "home_spread": -6.5,
+    "book": "DraftKings",
+    "pred_margin": -0.78,
+    "edge": 7.28,
+    "pick": "away",
+    "pick_label": "MIN +6.5",
+    "outcome": null,
+    "home_pts": null,
+    "away_pts": null,
+    "published": false
+   }
+  ],
+  "ats_rule": "published when the model and the line differ by 2-6 points",
+  "parlay": [],
+  "parlay_rule": "market",
+  "parlay_withheld": [
+   {
+    "player": "Derrick Jones Jr.",
+    "stat_type": "3-PT Made",
+    "line": 1.5,
+    "side": "under",
+    "american_odds": -220,
+    "game": "MIN @ DEN",
+    "start_time": "2026-12-29T03:40:00.000Z",
+    "model_prob": 0.6786,
+    "implied_prob": 0.6732,
+    "blended_prob": 0.6732,
+    "edge": 0.0054,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Christian Braun",
+    "stat_type": "Assists",
+    "line": 2.5,
+    "side": "under",
+    "american_odds": -178,
+    "game": "MIN @ DEN",
+    "start_time": "2026-12-29T03:40:00.000Z",
+    "model_prob": 0.5814,
+    "implied_prob": 0.6288,
+    "blended_prob": 0.6288,
+    "edge": -0.0474,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Ayo Dosunmu",
+    "stat_type": "Rebounds",
+    "line": 4.5,
+    "side": "under",
+    "american_odds": -162,
+    "game": "MIN @ DEN",
+    "start_time": "2026-12-29T03:40:00.000Z",
+    "model_prob": 0.64,
+    "implied_prob": 0.6079,
+    "blended_prob": 0.6079,
+    "edge": 0.0321,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Donte DiVincenzo",
+    "stat_type": "Points",
+    "line": 10.5,
+    "side": "under",
+    "american_odds": -138,
+    "game": "MIN @ DEN",
+    "start_time": "2026-12-29T03:40:00.000Z",
+    "model_prob": 0.4371,
+    "implied_prob": 0.5717,
+    "blended_prob": 0.5717,
+    "edge": -0.1346,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Kris Dunn",
+    "stat_type": "Pts+Rebs+Asts",
+    "line": 12.5,
+    "side": "under",
+    "american_odds": -122,
+    "game": "MIN @ DEN",
+    "start_time": "2026-12-29T03:40:00.000Z",
+    "model_prob": 0.5629,
+    "implied_prob": 0.5438,
+    "blended_prob": 0.5438,
+    "edge": 0.0191,
+    "outcome": null,
+    "actual": null
+   }
+  ],
+  "parlay_withheld_price": {
+   "decimal": 11.53,
+   "american": 1053,
+   "model_prob": 0.06213,
+   "blended_prob": 0.08,
+   "fair_prob": 0.08,
+   "breakeven_prob": 0.08673
+  }
  }
 }
