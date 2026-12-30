@@ -28706,7 +28706,7 @@
   "start_time": "2026-12-27T18:00:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-22T17:55:47",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "eli raridon|Receiving Yards|23.5|36441773": {
@@ -28724,7 +28724,7 @@
   "start_time": "2026-12-27T18:00:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-22T17:55:47",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "mack hollins|Receptions|3.5|36441773": {
@@ -28742,7 +28742,7 @@
   "start_time": "2026-12-27T18:00:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-22T17:55:47",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "breece hall|Rushing Yards|41.5|36441773": {
@@ -28850,7 +28850,7 @@
   "start_time": "2026-12-27T18:00:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-22T17:55:47",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "pat freiermuth|Receptions|2.5|36441775": {
@@ -28868,7 +28868,7 @@
   "start_time": "2026-12-27T18:00:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-22T17:55:47",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "rico dowdle|Receptions|1.5|36441775": {
@@ -29462,7 +29462,7 @@
   "start_time": "2026-12-27T21:05:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-23T17:50:43",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "emmett johnson|Receptions|1.5|36441772": {
@@ -29516,7 +29516,7 @@
   "start_time": "2026-12-27T18:00:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-23T17:50:43",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "garrett wilson|Receiving Yards|54.5|36441773": {
@@ -29588,7 +29588,7 @@
   "start_time": "2026-12-27T18:00:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-23T17:50:43",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "cam skattebo|Receiving Yards|9.5|36441776": {
@@ -30506,7 +30506,7 @@
   "start_time": "2026-12-27T21:05:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-26T14:40:55",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "noah gray|Receptions|1.5|36441772": {
@@ -32036,6 +32036,96 @@
   "start_time": "2027-01-05T01:16:00.000Z",
   "game_day": "2027-01-04",
   "logged_at": "2026-12-29T18:50:51",
+  "outcome": null,
+  "actual": null
+ },
+ "matthew hibner|Receiving Yards|12.5|36462846": {
+  "player": "Matthew Hibner",
+  "stat": "Receiving Yards",
+  "line": 12.5,
+  "side": "over",
+  "american_odds": -114,
+  "model_prob": 0.5351,
+  "fair_prob": 0.475,
+  "edge": 0.0601,
+  "sample_n": 11,
+  "depth": null,
+  "game": "BAL @ CIN",
+  "start_time": "2027-01-01T01:16:00.000Z",
+  "game_day": "2026-12-31",
+  "logged_at": "2026-12-30T00:40:49",
+  "outcome": null,
+  "actual": null
+ },
+ "demario douglas|Receptions|2.5|36462850": {
+  "player": "Demario Douglas",
+  "stat": "Receptions",
+  "line": 2.5,
+  "side": "over",
+  "american_odds": 144,
+  "model_prob": 0.5104,
+  "fair_prob": 0.3581,
+  "edge": 0.1523,
+  "sample_n": 31,
+  "depth": null,
+  "game": "DEN @ NE",
+  "start_time": "2027-01-04T01:21:00.000Z",
+  "game_day": "2027-01-03",
+  "logged_at": "2026-12-30T00:40:49",
+  "outcome": null,
+  "actual": null
+ },
+ "tutu atwell|Receptions|1.5|36462857": {
+  "player": "Tutu Atwell",
+  "stat": "Receptions",
+  "line": 1.5,
+  "side": "over",
+  "american_odds": 182,
+  "model_prob": 0.4794,
+  "fair_prob": 0.3068,
+  "edge": 0.1726,
+  "sample_n": 18,
+  "depth": 2,
+  "game": "LA @ TB",
+  "start_time": "2027-01-03T18:01:00.000Z",
+  "game_day": "2027-01-03",
+  "logged_at": "2026-12-30T00:40:49",
+  "outcome": null,
+  "actual": null
+ },
+ "brock purdy|Passing Yards|246.5|36462858": {
+  "player": "Brock Purdy",
+  "stat": "Passing Yards",
+  "line": 246.5,
+  "side": "over",
+  "american_odds": -114,
+  "model_prob": 0.5629,
+  "fair_prob": 0.475,
+  "edge": 0.0879,
+  "sample_n": 23,
+  "depth": 1,
+  "game": "PHI @ SF",
+  "start_time": "2027-01-03T21:26:00.000Z",
+  "game_day": "2027-01-03",
+  "logged_at": "2026-12-30T00:40:49",
+  "outcome": null,
+  "actual": null
+ },
+ "brock purdy|Passing TDs|1.5|36462858": {
+  "player": "Brock Purdy",
+  "stat": "Passing TDs",
+  "line": 1.5,
+  "side": "over",
+  "american_odds": -154,
+  "model_prob": 0.6661,
+  "fair_prob": 0.542,
+  "edge": 0.1241,
+  "sample_n": 23,
+  "depth": 1,
+  "game": "PHI @ SF",
+  "start_time": "2027-01-03T21:26:00.000Z",
+  "game_day": "2027-01-03",
+  "logged_at": "2026-12-30T00:40:49",
   "outcome": null,
   "actual": null
  }

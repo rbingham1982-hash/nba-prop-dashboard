@@ -10127,9 +10127,9 @@
     "edge": 5.82,
     "pick": "home",
     "pick_label": "DAL +2.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 115,
+    "away_pts": 99,
     "published": true
    },
    {
@@ -10144,9 +10144,9 @@
     "edge": 2.55,
     "pick": "home",
     "pick_label": "MEM +5.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 104,
+    "away_pts": 123,
     "published": true
    },
    {
@@ -10161,9 +10161,9 @@
     "edge": 1.87,
     "pick": "away",
     "pick_label": "BKN +9.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 132,
+    "away_pts": 118,
     "published": false
    },
    {
@@ -10178,9 +10178,9 @@
     "edge": 1.0,
     "pick": "home",
     "pick_label": "SAC +8.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 85,
+    "away_pts": 128,
     "published": false
    },
    {
@@ -10195,9 +10195,9 @@
     "edge": 0.57,
     "pick": "home",
     "pick_label": "LAL +3.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 131,
+    "away_pts": 113,
     "published": false
    },
    {
@@ -10212,9 +10212,9 @@
     "edge": 0.55,
     "pick": "home",
     "pick_label": "OKC -12.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 116,
+    "away_pts": 104,
     "published": false
    }
   ],
@@ -10234,8 +10234,8 @@
     "implied_prob": 0.8056,
     "blended_prob": 0.8056,
     "edge": -0.1356,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 2.0
    },
    {
     "player": "Klay Thompson",
@@ -10249,8 +10249,8 @@
     "implied_prob": 0.6476,
     "blended_prob": 0.6476,
     "edge": -0.0676,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Daniel Gafford",
@@ -10264,8 +10264,8 @@
     "implied_prob": 0.6317,
     "blended_prob": 0.6317,
     "edge": -0.056,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 2.0
    },
    {
     "player": "Marcus Smart",
@@ -10279,8 +10279,8 @@
     "implied_prob": 0.5678,
     "blended_prob": 0.5678,
     "edge": -0.0235,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 6.0
    },
    {
     "player": "Fred VanVleet",
@@ -10294,8 +10294,8 @@
     "implied_prob": 0.5539,
     "blended_prob": 0.5539,
     "edge": 0.0675,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 13.0
    }
   ],
   "parlay_withheld_price": {

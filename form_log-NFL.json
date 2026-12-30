@@ -102582,7 +102582,7 @@
   "start_time": "2026-12-27T21:05:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-22T17:55:15",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "tre tucker|Receptions|2.5|36441771": {
@@ -102626,7 +102626,7 @@
   "start_time": "2026-12-27T21:05:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-22T17:55:15",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "ashton jeanty|Rushing Yards|43.5|36441771": {
@@ -102736,7 +102736,7 @@
   "start_time": "2026-12-27T21:25:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-22T17:55:15",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "rashee rice|Receiving Yards|36.5|36441772": {
@@ -102890,7 +102890,7 @@
   "start_time": "2026-12-27T21:25:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-22T17:55:15",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "christian mccaffrey|Receiving Yards|37.5|36441772": {
@@ -105310,7 +105310,7 @@
   "start_time": "2026-12-27T18:00:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-23T17:49:52",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "jalen mcmillan|Receptions|2.5|36441769": {
@@ -105332,7 +105332,7 @@
   "start_time": "2026-12-27T18:00:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-23T17:49:52",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "josh williams|Receptions|2.5|36441769": {
@@ -105442,7 +105442,7 @@
   "start_time": "2026-12-27T21:05:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-23T17:49:52",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "tony pollard|Receptions|3.5|36441771": {
@@ -108632,7 +108632,7 @@
   "start_time": "2026-12-27T21:05:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-26T14:40:14",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "jack bech|Receiving Yards|24.5|36441771": {
@@ -108654,7 +108654,7 @@
   "start_time": "2026-12-27T21:05:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-26T14:40:14",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "tre tucker|Receiving Yards|36.5|36441771": {
@@ -108874,7 +108874,7 @@
   "start_time": "2026-12-27T21:25:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-26T14:40:14",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "brock purdy|Rushing Yards|17.5|36441772": {
@@ -109292,7 +109292,7 @@
   "start_time": "2026-12-27T21:05:00.000Z",
   "game_day": "2026-12-27",
   "logged_at": "2026-12-27T12:48:31",
-  "outcome": null,
+  "outcome": "void",
   "actual": null
  },
  "gunnar helm|Receiving Yards|36.5|36441771": {
@@ -113604,6 +113604,270 @@
   "start_time": "2027-01-05T01:16:00.000Z",
   "game_day": "2027-01-04",
   "logged_at": "2026-12-29T18:50:17",
+  "outcome": null,
+  "actual": null
+ },
+ "joe burrow|Passing Yards|279.5|36462846": {
+  "player": "Joe Burrow",
+  "stat": "Passing Yards",
+  "line": 279.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 217.0,
+  "last5": [
+   141.0,
+   306.0,
+   217.0,
+   257.0,
+   117.0
+  ],
+  "game": "BAL @ CIN",
+  "start_time": "2027-01-01T01:16:00.000Z",
+  "game_day": "2026-12-31",
+  "logged_at": "2026-12-30T00:40:09",
+  "outcome": null,
+  "actual": null
+ },
+ "drew sample|Receiving Yards|9.5|36462846": {
+  "player": "Drew Sample",
+  "stat": "Receiving Yards",
+  "line": 9.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 9.0,
+  "last5": [
+   9.0,
+   2.0,
+   22.0,
+   4.0,
+   20.0
+  ],
+  "game": "BAL @ CIN",
+  "start_time": "2027-01-01T01:16:00.000Z",
+  "game_day": "2026-12-31",
+  "logged_at": "2026-12-30T00:40:09",
+  "outcome": null,
+  "actual": null
+ },
+ "samaje perine|Receiving Yards|9.5|36462846": {
+  "player": "Samaje Perine",
+  "stat": "Receiving Yards",
+  "line": 9.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 7.0,
+  "last5": [
+   0.0,
+   0.0,
+   7.0,
+   11.0,
+   29.0
+  ],
+  "game": "BAL @ CIN",
+  "start_time": "2027-01-01T01:16:00.000Z",
+  "game_day": "2026-12-31",
+  "logged_at": "2026-12-30T00:40:09",
+  "outcome": null,
+  "actual": null
+ },
+ "jameis winston|Passing Yards|226.5|36462847": {
+  "player": "Jameis Winston",
+  "stat": "Passing Yards",
+  "line": 226.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 0.0,
+  "last5": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   26.0
+  ],
+  "game": "NYG @ DAL",
+  "start_time": "2027-01-03T18:01:00.000Z",
+  "game_day": "2027-01-03",
+  "logged_at": "2026-12-30T00:40:09",
+  "outcome": null,
+  "actual": null
+ },
+ "malik nabers|Receiving Yards|75.5|36462847": {
+  "player": "Malik Nabers",
+  "stat": "Receiving Yards",
+  "line": 75.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 66.0,
+  "last5": [
+   77.0,
+   27.0,
+   66.0,
+   94.0,
+   34.0
+  ],
+  "game": "NYG @ DAL",
+  "start_time": "2027-01-03T18:01:00.000Z",
+  "game_day": "2027-01-03",
+  "logged_at": "2026-12-30T00:40:09",
+  "outcome": null,
+  "actual": null
+ },
+ "charlie kolar|Receiving Yards|21.5|36462848": {
+  "player": "Charlie Kolar",
+  "stat": "Receiving Yards",
+  "line": 21.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 8.0,
+  "last5": [
+   0.0,
+   6.0,
+   8.0,
+   52.0,
+   44.0
+  ],
+  "game": "KC @ LAC",
+  "start_time": "2027-01-03T01:01:00.000Z",
+  "game_day": "2027-01-02",
+  "logged_at": "2026-12-30T00:40:09",
+  "outcome": null,
+  "actual": null
+ },
+ "jacory croskey-merritt|Rushing Yards|52.5|36462849": {
+  "player": "Jacory Croskey-Merritt",
+  "stat": "Rushing Yards",
+  "line": 52.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 45.0,
+  "last5": [
+   14.0,
+   45.0,
+   130.0,
+   34.0,
+   128.0
+  ],
+  "game": "WAS @ JAX",
+  "start_time": "2027-01-02T21:31:00.000Z",
+  "game_day": "2027-01-02",
+  "logged_at": "2026-12-30T00:40:09",
+  "outcome": null,
+  "actual": null
+ },
+ "demario douglas|Receptions|2.5|36462850": {
+  "player": "Demario Douglas",
+  "stat": "Receptions",
+  "line": 2.5,
+  "side": "under",
+  "american_odds": -194,
+  "fair_prob": 0.6419,
+  "med5": 2.0,
+  "last5": [
+   2.0,
+   5.0,
+   3.0,
+   2.0,
+   1.0
+  ],
+  "game": "DEN @ NE",
+  "start_time": "2027-01-04T01:21:00.000Z",
+  "game_day": "2027-01-03",
+  "logged_at": "2026-12-30T00:40:09",
+  "outcome": null,
+  "actual": null
+ },
+ "reggie virgil|Receiving Yards|30.5|36462855": {
+  "player": "Reggie Virgil",
+  "stat": "Receiving Yards",
+  "line": 30.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 25.0,
+  "last5": [
+   0.0,
+   25.0,
+   114.0,
+   79.0,
+   25.0
+  ],
+  "game": "LV @ ARI",
+  "start_time": "2027-01-03T21:06:00.000Z",
+  "game_day": "2027-01-03",
+  "logged_at": "2026-12-30T00:40:09",
+  "outcome": null,
+  "actual": null
+ },
+ "brock purdy|Rushing Yards|14.5|36462858": {
+  "player": "Brock Purdy",
+  "stat": "Rushing Yards",
+  "line": 14.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 10.0,
+  "last5": [
+   0.0,
+   10.0,
+   28.0,
+   15.0,
+   4.0
+  ],
+  "game": "PHI @ SF",
+  "start_time": "2027-01-03T21:26:00.000Z",
+  "game_day": "2027-01-03",
+  "logged_at": "2026-12-30T00:40:09",
+  "outcome": null,
+  "actual": null
+ },
+ "christian mccaffrey|Rushing Yards|64.5|36462858": {
+  "player": "Christian McCaffrey",
+  "stat": "Rushing Yards",
+  "line": 64.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 55.0,
+  "last5": [
+   55.0,
+   95.0,
+   69.0,
+   39.0,
+   20.0
+  ],
+  "game": "PHI @ SF",
+  "start_time": "2027-01-03T21:26:00.000Z",
+  "game_day": "2027-01-03",
+  "logged_at": "2026-12-30T00:40:09",
+  "outcome": null,
+  "actual": null
+ },
+ "woody marks|Rushing Yards|42.5|36462859": {
+  "player": "Woody Marks",
+  "stat": "Rushing Yards",
+  "line": 42.5,
+  "side": "under",
+  "american_odds": -114,
+  "fair_prob": 0.525,
+  "med5": 40.0,
+  "last5": [
+   13.0,
+   45.0,
+   40.0,
+   7.0,
+   68.0
+  ],
+  "game": "HOU @ GB",
+  "start_time": "2027-01-05T01:16:00.000Z",
+  "game_day": "2027-01-04",
+  "logged_at": "2026-12-30T00:40:09",
   "outcome": null,
   "actual": null
  }
