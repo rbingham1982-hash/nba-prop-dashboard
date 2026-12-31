@@ -32560,5 +32560,41 @@
   "logged_at": "2026-12-30T18:33:53",
   "outcome": null,
   "actual": null
+ },
+ "josh allen|Rushing Yards|22.5|36462852": {
+  "player": "Josh Allen",
+  "stat": "Rushing Yards",
+  "line": 22.5,
+  "side": "over",
+  "american_odds": -114,
+  "model_prob": 0.5886,
+  "fair_prob": 0.475,
+  "edge": 0.1136,
+  "sample_n": 31,
+  "depth": 1,
+  "game": "BUF @ MIA",
+  "start_time": "2027-01-03T18:01:00.000Z",
+  "game_day": "2027-01-03",
+  "logged_at": "2026-12-31T00:35:44",
+  "outcome": null,
+  "actual": null
+ },
+ "germie bernard|Receptions|3.5|36462854": {
+  "player": "Germie Bernard",
+  "stat": "Receptions",
+  "line": 3.5,
+  "side": "over",
+  "american_odds": -106,
+  "model_prob": 0.5148,
+  "fair_prob": 0.4558,
+  "edge": 0.059,
+  "sample_n": 14,
+  "depth": 2,
+  "game": "PIT @ TEN",
+  "start_time": "2027-01-03T18:01:00.000Z",
+  "game_day": "2027-01-03",
+  "logged_at": "2026-12-31T00:35:44",
+  "outcome": null,
+  "actual": null
  }
 }

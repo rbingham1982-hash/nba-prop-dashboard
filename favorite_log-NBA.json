@@ -14268,7 +14268,7 @@
    "home_odds": 300,
    "away_odds": -375
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "away",
@@ -14580,7 +14580,7 @@
    "home_odds": -265,
    "away_odds": 175
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "home",
@@ -14604,7 +14604,7 @@
    "home_odds": 225,
    "away_odds": -360
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "away",
@@ -14628,7 +14628,7 @@
    "home_odds": -500,
    "away_odds": 290
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "home",
@@ -14652,7 +14652,7 @@
    "home_odds": -290,
    "away_odds": 190
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "home",
@@ -14676,7 +14676,7 @@
    "home_odds": -280,
    "away_odds": 180
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "home",
@@ -14916,8 +14916,8 @@
    "home_odds": -360,
    "away_odds": 290
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "fav": "home",
    "fav_prob": 0.7567,
@@ -15060,8 +15060,8 @@
    "home_odds": -295,
    "away_odds": 240
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "fav": "home",
    "fav_prob": 0.7086,
@@ -15084,8 +15084,8 @@
    "home_odds": 176,
    "away_odds": -210
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "fav": "away",
    "fav_prob": 0.6565,
@@ -15108,8 +15108,8 @@
    "home_odds": 420,
    "away_odds": -560
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "fav": "away",
    "fav_prob": 0.8282,
@@ -15160,12 +15160,12 @@
   "winner": null,
   "last": {
    "fav": "away",
-   "fav_prob": 0.7502,
-   "odds": -355,
-   "home_odds": 285,
-   "away_odds": -355
+   "fav_prob": 0.7685,
+   "odds": -400,
+   "home_odds": 315,
+   "away_odds": -400
   },
-  "last_seen": "2026-12-30T18:33:53"
+  "last_seen": "2026-12-31T00:35:44"
  },
  "LAC @ CLE|2026-12-31T20:10": {
   "label": "LAC @ CLE",
@@ -15184,12 +15184,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.8152,
-   "odds": -560,
-   "home_odds": -560,
-   "away_odds": 420
+   "fav_prob": 0.8119,
+   "odds": -550,
+   "home_odds": -550,
+   "away_odds": 410
   },
-  "last_seen": "2026-12-30T18:33:53"
+  "last_seen": "2026-12-31T00:35:44"
  },
  "MIL @ ATL|2026-12-31T20:10": {
   "label": "MIL @ ATL",
@@ -15208,12 +15208,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.7711,
-   "odds": -405,
-   "home_odds": -405,
-   "away_odds": 320
+   "fav_prob": 0.7864,
+   "odds": -450,
+   "home_odds": -450,
+   "away_odds": 350
   },
-  "last_seen": "2026-12-30T18:33:53"
+  "last_seen": "2026-12-31T00:35:44"
  },
  "DEN @ DAL|2026-12-31T00:47": {
   "label": "DEN @ DAL",
@@ -15262,5 +15262,29 @@
    "away_odds": -255
   },
   "last_seen": "2026-12-30T18:33:53"
+ },
+ "LAL @ NOP|2027-01-01T01:10": {
+  "label": "LAL @ NOP",
+  "home_name": "New Orleans Pelicans",
+  "away_name": "Los Angeles Lakers",
+  "start_time": "2027-01-01T01:10:00.000Z",
+  "first_seen": "2026-12-31T00:35:44",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.8475,
+   "odds": -750,
+   "home_odds": 530,
+   "away_odds": -750
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.8475,
+   "odds": -750,
+   "home_odds": 530,
+   "away_odds": -750
+  },
+  "last_seen": "2026-12-31T00:35:44"
  }
 }
