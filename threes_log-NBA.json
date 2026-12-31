@@ -6246,8 +6246,8 @@
    "away_odds": 200,
    "home_prob": 0.6806
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "home_odds": -370,
    "away_odds": 295,
@@ -6341,11 +6341,11 @@
   "outcome": null,
   "winner": null,
   "last": {
-   "home_odds": -295,
-   "away_odds": 240,
-   "home_prob": 0.7175
+   "home_odds": -280,
+   "away_odds": 230,
+   "home_prob": 0.7086
   },
-  "last_seen": "2026-12-30T00:40:51"
+  "last_seen": "2026-12-30T18:33:55"
  },
  "NYK @ UTA|2026-12-31T02:10": {
   "label": "NYK @ UTA",
@@ -6364,11 +6364,11 @@
   "outcome": null,
   "winner": null,
   "last": {
-   "home_odds": 176,
-   "away_odds": -210,
-   "home_prob": 0.3485
+   "home_odds": 180,
+   "away_odds": -215,
+   "home_prob": 0.3435
   },
-  "last_seen": "2026-12-30T00:40:51"
+  "last_seen": "2026-12-30T18:33:55"
  },
  "PHI @ PHX|2026-12-31T02:10": {
   "label": "PHI @ PHX",
@@ -6387,10 +6387,33 @@
   "outcome": null,
   "winner": null,
   "last": {
-   "home_odds": -152,
-   "away_odds": 128,
-   "home_prob": 0.579
+   "home_odds": -158,
+   "away_odds": 134,
+   "home_prob": 0.589
   },
-  "last_seen": "2026-12-30T00:40:51"
+  "last_seen": "2026-12-30T18:33:55"
+ },
+ "ORL @ IND|2026-12-31T20:10": {
+  "label": "ORL @ IND",
+  "home_name": "Indiana Pacers",
+  "away_name": "Orlando Magic",
+  "start_time": "2026-12-31T20:10:00.000Z",
+  "luck_home": 2.2,
+  "luck_away": -0.89,
+  "bet": "away",
+  "first_seen": "2026-12-30T18:33:55",
+  "first": {
+   "home_odds": -142,
+   "away_odds": 120,
+   "home_prob": 0.5635
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -142,
+   "away_odds": 120,
+   "home_prob": 0.5635
+  },
+  "last_seen": "2026-12-30T18:33:55"
  }
 }
