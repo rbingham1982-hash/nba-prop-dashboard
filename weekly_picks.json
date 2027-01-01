@@ -6648,5 +6648,498 @@
    "frozen_at": "2026-12-25T00:17:04"
   },
   "graded": true
+ },
+ "2026-17": {
+  "season": 2026,
+  "week": 17,
+  "generated": "2027-01-01T01:05:52",
+  "ats": [
+   {
+    "game": "BUF @ MIA",
+    "away_team": "BUF",
+    "home_team": "MIA",
+    "spread_line": -16.5,
+    "pred_margin": -9.34,
+    "edge": 7.16,
+    "pick": "home",
+    "pick_label": "MIA +16.5",
+    "outcome": null,
+    "result": null
+   },
+   {
+    "game": "LV @ ARI",
+    "away_team": "LV",
+    "home_team": "ARI",
+    "spread_line": -4.5,
+    "pred_margin": 0.91,
+    "edge": 5.41,
+    "pick": "home",
+    "pick_label": "ARI +4.5",
+    "outcome": null,
+    "result": null
+   },
+   {
+    "game": "WAS @ JAX",
+    "away_team": "WAS",
+    "home_team": "JAX",
+    "spread_line": 6.5,
+    "pred_margin": 11.54,
+    "edge": 5.04,
+    "pick": "home",
+    "pick_label": "JAX -6.5",
+    "outcome": null,
+    "result": null
+   },
+   {
+    "game": "PHI @ SF",
+    "away_team": "PHI",
+    "home_team": "SF",
+    "spread_line": 15.5,
+    "pred_margin": 10.99,
+    "edge": -4.51,
+    "pick": "away",
+    "pick_label": "PHI +15.5",
+    "outcome": null,
+    "result": null
+   },
+   {
+    "game": "DEN @ NE",
+    "away_team": "DEN",
+    "home_team": "NE",
+    "spread_line": -2.5,
+    "pred_margin": 1.87,
+    "edge": 4.37,
+    "pick": "home",
+    "pick_label": "NE +2.5",
+    "outcome": null,
+    "result": null
+   }
+  ],
+  "parlay": [],
+  "td": [
+   {
+    "player": "Jahmyr Gibbs",
+    "game": "Detroit Lions @ Chicago Bears",
+    "american_odds": -210,
+    "model_prob": 0.642,
+    "fair_prob": 0.636,
+    "blended_prob": 0.642,
+    "edge": 0.006,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Sean Tucker",
+    "game": "Los Angeles Rams @ Tampa Bay Buccaneers",
+    "american_odds": 100,
+    "model_prob": 0.5735,
+    "fair_prob": 0.4647,
+    "blended_prob": 0.5735,
+    "edge": 0.1088,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Chuba Hubbard",
+    "game": "Seattle Seahawks @ Carolina Panthers",
+    "american_odds": -150,
+    "model_prob": 0.5463,
+    "fair_prob": 0.5554,
+    "blended_prob": 0.5463,
+    "edge": -0.0091,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Jonathan Taylor",
+    "game": "Indianapolis Colts @ Cleveland Browns",
+    "american_odds": -110,
+    "model_prob": 0.5265,
+    "fair_prob": 0.4855,
+    "blended_prob": 0.5265,
+    "edge": 0.041,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Jonah Coleman",
+    "game": "Denver Broncos @ New England Patriots",
+    "american_odds": 115,
+    "model_prob": 0.5255,
+    "fair_prob": 0.434,
+    "blended_prob": 0.5255,
+    "edge": 0.0914,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Javonte Williams",
+    "game": "New York Giants @ Dallas Cowboys",
+    "american_odds": -210,
+    "model_prob": 0.5244,
+    "fair_prob": 0.636,
+    "blended_prob": 0.5244,
+    "edge": -0.1116,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "James Cook",
+    "game": "Buffalo Bills @ Miami Dolphins",
+    "american_odds": -220,
+    "model_prob": 0.5185,
+    "fair_prob": 0.6467,
+    "blended_prob": 0.5185,
+    "edge": -0.1282,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Bhayshul Tuten",
+    "game": "Washington Commanders @ Jacksonville Jaguars",
+    "american_odds": -125,
+    "model_prob": 0.5056,
+    "fair_prob": 0.5131,
+    "blended_prob": 0.5056,
+    "edge": -0.0075,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Josh Jacobs",
+    "game": "Houston Texans @ Green Bay Packers",
+    "american_odds": -125,
+    "model_prob": 0.5045,
+    "fair_prob": 0.5131,
+    "blended_prob": 0.5045,
+    "edge": -0.0086,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "D'Andre Swift",
+    "game": "Detroit Lions @ Chicago Bears",
+    "american_odds": -170,
+    "model_prob": 0.4979,
+    "fair_prob": 0.586,
+    "blended_prob": 0.4979,
+    "edge": -0.0881,
+    "outcome": null,
+    "actual": null
+   }
+  ],
+  "receivers_rule": "edge",
+  "receivers": [
+   {
+    "player": "Justin Jefferson",
+    "game": "Minnesota Vikings @ New York Jets",
+    "position": "WR",
+    "american_odds": 115,
+    "model_prob": 0.2184,
+    "fair_prob": 0.434,
+    "blended_prob": 0.2184,
+    "edge": -0.2156,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "CeeDee Lamb",
+    "game": "New York Giants @ Dallas Cowboys",
+    "position": "WR",
+    "american_odds": -145,
+    "model_prob": 0.3368,
+    "fair_prob": 0.547,
+    "blended_prob": 0.3368,
+    "edge": -0.2102,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Dallas Goedert",
+    "game": "Philadelphia Eagles @ San Francisco 49ers",
+    "position": "TE",
+    "american_odds": 600,
+    "model_prob": 0.3394,
+    "fair_prob": 0.1375,
+    "blended_prob": 0.3394,
+    "edge": 0.2018,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "George Pickens",
+    "game": "New York Giants @ Dallas Cowboys",
+    "position": "WR",
+    "american_odds": -145,
+    "model_prob": 0.3614,
+    "fair_prob": 0.547,
+    "blended_prob": 0.3614,
+    "edge": -0.1857,
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Malik Nabers",
+    "game": "New York Giants @ Dallas Cowboys",
+    "position": "WR",
+    "american_odds": 110,
+    "model_prob": 0.2586,
+    "fair_prob": 0.4438,
+    "blended_prob": 0.2586,
+    "edge": -0.1852,
+    "outcome": null,
+    "actual": null
+   }
+  ],
+  "wind": [
+   {
+    "game": "HOU @ GB",
+    "home_team": "GB",
+    "away_team": "HOU",
+    "total_line": 40.5,
+    "wind_mph": 19.2,
+    "expected_adj": -7.47,
+    "gameday": "2027-01-04",
+    "outcome": null,
+    "actual_total": null,
+    "residual": null
+   },
+   {
+    "game": "MIN @ NYJ",
+    "home_team": "NYJ",
+    "away_team": "MIN",
+    "total_line": 38.5,
+    "wind_mph": 12.0,
+    "expected_adj": -4.67,
+    "gameday": "2027-01-03",
+    "outcome": null,
+    "actual_total": null,
+    "residual": null
+   },
+   {
+    "game": "DEN @ NE",
+    "home_team": "NE",
+    "away_team": "DEN",
+    "total_line": 38.5,
+    "wind_mph": 11.8,
+    "expected_adj": -4.59,
+    "gameday": "2027-01-03",
+    "outcome": null,
+    "actual_total": null,
+    "residual": null
+   },
+   {
+    "game": "PHI @ SF",
+    "home_team": "SF",
+    "away_team": "PHI",
+    "total_line": 38.5,
+    "wind_mph": 11.6,
+    "expected_adj": -4.51,
+    "gameday": "2027-01-03",
+    "outcome": null,
+    "actual_total": null,
+    "residual": null
+   },
+   {
+    "game": "DET @ CHI",
+    "home_team": "CHI",
+    "away_team": "DET",
+    "total_line": 49.5,
+    "wind_mph": 11.4,
+    "expected_adj": -4.43,
+    "gameday": "2027-01-03",
+    "outcome": null,
+    "actual_total": null,
+    "residual": null
+   },
+   {
+    "game": "NYG @ DAL",
+    "home_team": "DAL",
+    "away_team": "NYG",
+    "total_line": 53.5,
+    "wind_mph": 11.3,
+    "expected_adj": -4.4,
+    "gameday": "2027-01-03",
+    "outcome": null,
+    "actual_total": null,
+    "residual": null
+   }
+  ],
+  "parlay_gate": true,
+  "parlay_rule": "market",
+  "parlay_withheld": [
+   {
+    "player": "Jayden Daniels",
+    "stat_type": "Passing TDs",
+    "line": 1.5,
+    "side": "under",
+    "american_odds": -280,
+    "model_prob": 0.7148,
+    "blended_prob": 0.7135,
+    "implied_prob": 0.7135,
+    "team": "",
+    "matchup": {
+     "role": "QB1",
+     "opp": "JAX",
+     "allowed": 1.27,
+     "avg": 1.44,
+     "games": 15,
+     "tilt": 0.118
+    },
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Ben Sinnott",
+    "stat_type": "Receptions",
+    "line": 1.5,
+    "side": "under",
+    "american_odds": -235,
+    "model_prob": 0.5212,
+    "blended_prob": 0.6811,
+    "implied_prob": 0.6811,
+    "team": "",
+    "matchup": {
+     "role": "TE2",
+     "opp": "JAX",
+     "allowed": 0.93,
+     "avg": 1.44,
+     "games": 15,
+     "tilt": 0.352
+    },
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Chuba Hubbard",
+    "stat_type": "Receiving Yards",
+    "line": 19.5,
+    "side": "under",
+    "american_odds": -140,
+    "model_prob": 0.6492,
+    "blended_prob": 0.5732,
+    "implied_prob": 0.5732,
+    "team": "",
+    "matchup": {
+     "role": "RB1",
+     "opp": "SEA",
+     "allowed": 17.53,
+     "avg": 19.27,
+     "games": 15,
+     "tilt": 0.09
+    },
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Jared Goff",
+    "stat_type": "Rushing Yards",
+    "line": 1.5,
+    "side": "under",
+    "american_odds": -128,
+    "model_prob": 0.6378,
+    "blended_prob": 0.5515,
+    "implied_prob": 0.5515,
+    "team": "",
+    "matchup": {
+     "role": "QB1",
+     "opp": "CHI",
+     "allowed": 16.67,
+     "avg": 14.8,
+     "games": 15,
+     "tilt": -0.126
+    },
+    "outcome": null,
+    "actual": null
+   },
+   {
+    "player": "Sam Darnold",
+    "stat_type": "Passing Yards",
+    "line": 222.5,
+    "side": "under",
+    "american_odds": -114,
+    "model_prob": 0.5341,
+    "blended_prob": 0.525,
+    "implied_prob": 0.525,
+    "team": "",
+    "matchup": {
+     "role": "QB1",
+     "opp": "CAR",
+     "allowed": 238.87,
+     "avg": 222.73,
+     "games": 15,
+     "tilt": -0.072
+    },
+    "outcome": null,
+    "actual": null
+   }
+  ],
+  "parlay_withheld_price": {
+   "decimal": 11.09,
+   "american": 1009,
+   "model_prob": 0.08239,
+   "blended_prob": 0.08065,
+   "fair_prob": 0.08065,
+   "breakeven_prob": 0.09017
+  },
+  "td_parlay": [
+   "Jahmyr Gibbs",
+   "Sean Tucker",
+   "Chuba Hubbard"
+  ],
+  "td_parlay_price": {
+   "decimal": 4.921,
+   "american": 392,
+   "model_prob": 0.20114,
+   "blended_prob": 0.20114,
+   "fair_prob": 0.16415,
+   "breakeven_prob": 0.20323
+  },
+  "td_rule": "model",
+  "form_parlay": {
+   "day": "2027-01-03",
+   "keys": [
+    "isaac teslaa|Receptions|1.5|36462856",
+    "tutu atwell|Receptions|1.5|36462857",
+    "bo nix|Passing TDs|1.5|36462850"
+   ],
+   "legs": [
+    {
+     "player": "Isaac TeSlaa",
+     "stat": "Receptions",
+     "line": 1.5,
+     "american_odds": -260,
+     "fair_prob": 0.7003,
+     "med5": 1.0,
+     "game": "DET @ CHI",
+     "start_time": "2027-01-03T21:26:00.000Z"
+    },
+    {
+     "player": "Tutu Atwell",
+     "stat": "Receptions",
+     "line": 1.5,
+     "american_odds": -250,
+     "fair_prob": 0.6932,
+     "med5": 1.0,
+     "game": "LA @ TB",
+     "start_time": "2027-01-03T18:01:00.000Z"
+    },
+    {
+     "player": "Bo Nix",
+     "stat": "Passing TDs",
+     "line": 1.5,
+     "american_odds": -220,
+     "fair_prob": 0.668,
+     "med5": 1.0,
+     "game": "DEN @ NE",
+     "start_time": "2027-01-04T01:21:00.000Z"
+    }
+   ],
+   "decimal": 2.82,
+   "american": 182,
+   "fair_prob": 0.3243,
+   "breakeven": 0.3547,
+   "frozen_at": "2027-01-01T01:05:52"
+  }
  }
 }

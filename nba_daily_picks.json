@@ -10502,9 +10502,9 @@
     "edge": 3.25,
     "pick": "home",
     "pick_label": "NOP +11.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 111,
+    "away_pts": 116,
     "published": true
    },
    {
@@ -10519,9 +10519,9 @@
     "edge": 2.98,
     "pick": "home",
     "pick_label": "OKC -2.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 114,
+    "away_pts": 109,
     "published": true
    },
    {
@@ -10536,9 +10536,9 @@
     "edge": 0.52,
     "pick": "home",
     "pick_label": "PHX +1.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 121,
+    "away_pts": 102,
     "published": false
    }
   ],
@@ -10558,7 +10558,7 @@
     "implied_prob": 0.6748,
     "blended_prob": 0.6748,
     "edge": 0.1081,
-    "outcome": null,
+    "outcome": "dnp",
     "actual": null
    },
    {
@@ -10573,8 +10573,8 @@
     "implied_prob": 0.6412,
     "blended_prob": 0.6412,
     "edge": 0.1002,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 0.0
    },
    {
     "player": "Klay Thompson",
@@ -10588,8 +10588,8 @@
     "implied_prob": 0.6412,
     "blended_prob": 0.6412,
     "edge": -0.0212,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Ryan Conwell",
@@ -10603,8 +10603,8 @@
     "implied_prob": 0.5678,
     "blended_prob": 0.5678,
     "edge": -0.1507,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 17.0
    },
    {
     "player": "Pelle Larsson",
@@ -10618,8 +10618,8 @@
     "implied_prob": 0.5489,
     "blended_prob": 0.5489,
     "edge": -0.1618,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 12.0
    }
   ],
   "parlay_withheld_price": {

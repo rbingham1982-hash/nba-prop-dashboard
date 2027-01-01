@@ -6430,8 +6430,8 @@
    "away_odds": -130,
    "home_prob": 0.4573
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "home_odds": 110,
    "away_odds": -130,
@@ -6453,13 +6453,36 @@
    "away_odds": -124,
    "home_prob": 0.4672
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "home",
   "last": {
    "home_odds": 106,
    "away_odds": -124,
    "home_prob": 0.4672
   },
   "last_seen": "2026-12-31T18:49:20"
+ },
+ "PHI @ MIL|2027-01-02T01:10": {
+  "label": "PHI @ MIL",
+  "home_name": "Milwaukee Bucks",
+  "away_name": "Philadelphia 76ers",
+  "start_time": "2027-01-02T01:10:00.000Z",
+  "luck_home": -2.3,
+  "luck_away": 1.34,
+  "bet": "home",
+  "first_seen": "2027-01-01T01:04:58",
+  "first": {
+   "home_odds": 460,
+   "away_odds": -620,
+   "home_prob": 0.1718
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": 460,
+   "away_odds": -620,
+   "home_prob": 0.1718
+  },
+  "last_seen": "2027-01-01T01:04:58"
  }
 }
