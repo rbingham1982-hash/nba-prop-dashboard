@@ -6407,8 +6407,8 @@
    "away_odds": 120,
    "home_prob": 0.5635
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "home_odds": -144,
    "away_odds": 122,
@@ -6438,5 +6438,28 @@
    "home_prob": 0.4573
   },
   "last_seen": "2026-12-31T00:35:46"
+ },
+ "NYK @ PHX|2027-01-01T02:11": {
+  "label": "NYK @ PHX",
+  "home_name": "Phoenix Suns",
+  "away_name": "New York Knicks",
+  "start_time": "2027-01-01T02:11:00.000Z",
+  "luck_home": 0.06,
+  "luck_away": -2.61,
+  "bet": "away",
+  "first_seen": "2026-12-31T18:49:20",
+  "first": {
+   "home_odds": 106,
+   "away_odds": -124,
+   "home_prob": 0.4672
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": 106,
+   "away_odds": -124,
+   "home_prob": 0.4672
+  },
+  "last_seen": "2026-12-31T18:49:20"
  }
 }
