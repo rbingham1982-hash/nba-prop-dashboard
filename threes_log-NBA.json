@@ -6476,8 +6476,8 @@
    "away_odds": -620,
    "home_prob": 0.1718
   },
-  "outcome": null,
-  "winner": null,
+  "outcome": "graded",
+  "winner": "away",
   "last": {
    "home_odds": 420,
    "away_odds": -560,
@@ -6502,11 +6502,11 @@
   "outcome": null,
   "winner": null,
   "last": {
-   "home_odds": 110,
-   "away_odds": -130,
-   "home_prob": 0.4573
+   "home_odds": 114,
+   "away_odds": -134,
+   "home_prob": 0.4493
   },
-  "last_seen": "2027-01-01T18:51:04"
+  "last_seen": "2027-01-02T00:36:06"
  },
  "MIA @ NOP|2027-01-03T00:10": {
   "label": "MIA @ NOP",
@@ -6525,10 +6525,33 @@
   "outcome": null,
   "winner": null,
   "last": {
-   "home_odds": 190,
-   "away_odds": -230,
-   "home_prob": 0.331
+   "home_odds": 205,
+   "away_odds": -245,
+   "home_prob": 0.3159
   },
-  "last_seen": "2027-01-01T18:51:04"
+  "last_seen": "2027-01-02T00:36:06"
+ },
+ "BKN @ GSW|2027-01-03T01:40": {
+  "label": "BKN @ GSW",
+  "home_name": "Golden State Warriors",
+  "away_name": "Brooklyn Nets",
+  "start_time": "2027-01-03T01:40:00.000Z",
+  "luck_home": -1.88,
+  "luck_away": 1.63,
+  "bet": "home",
+  "first_seen": "2027-01-02T00:36:06",
+  "first": {
+   "home_odds": -320,
+   "away_odds": 250,
+   "home_prob": 0.7273
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": -320,
+   "away_odds": 250,
+   "home_prob": 0.7273
+  },
+  "last_seen": "2027-01-02T00:36:06"
  }
 }

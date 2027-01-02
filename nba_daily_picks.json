@@ -10647,9 +10647,9 @@
     "edge": 7.47,
     "pick": "away",
     "pick_label": "DAL +13.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 104,
+    "away_pts": 114,
     "published": false
    },
    {
@@ -10664,9 +10664,9 @@
     "edge": 4.7,
     "pick": "home",
     "pick_label": "MIL +11.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "loss",
+    "home_pts": 101,
+    "away_pts": 113,
     "published": true
    },
    {
@@ -10681,9 +10681,9 @@
     "edge": 3.38,
     "pick": "away",
     "pick_label": "BOS -8.5",
-    "outcome": null,
-    "home_pts": null,
-    "away_pts": null,
+    "outcome": "win",
+    "home_pts": 107,
+    "away_pts": 121,
     "published": true
    }
   ],
@@ -10703,8 +10703,8 @@
     "implied_prob": 0.7103,
     "blended_prob": 0.7103,
     "edge": 0.0911,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 1.0
    },
    {
     "player": "Reed Sheppard",
@@ -10718,8 +10718,8 @@
     "implied_prob": 0.6592,
     "blended_prob": 0.6592,
     "edge": 0.2137,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 0.0
    },
    {
     "player": "Brayden Burries",
@@ -10733,8 +10733,8 @@
     "implied_prob": 0.6248,
     "blended_prob": 0.6248,
     "edge": 0.1438,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 2.0
    },
    {
     "player": "Josh Okogie",
@@ -10748,8 +10748,8 @@
     "implied_prob": 0.5678,
     "blended_prob": 0.5678,
     "edge": 0.2465,
-    "outcome": null,
-    "actual": null
+    "outcome": "loss",
+    "actual": 8.0
    },
    {
     "player": "Neemias Queta",
@@ -10763,8 +10763,8 @@
     "implied_prob": 0.5489,
     "blended_prob": 0.5489,
     "edge": 0.0597,
-    "outcome": null,
-    "actual": null
+    "outcome": "win",
+    "actual": 10.0
    }
   ],
   "parlay_withheld_price": {
