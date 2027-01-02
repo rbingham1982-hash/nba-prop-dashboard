@@ -14796,7 +14796,7 @@
    "home_odds": -270,
    "away_odds": 220
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "home",
@@ -14868,7 +14868,7 @@
    "home_odds": -290,
    "away_odds": 190
   },
-  "outcome": null,
+  "outcome": "void",
   "winner": null,
   "last": {
    "fav": "home",
@@ -15304,12 +15304,12 @@
   "winner": null,
   "last": {
    "fav": "home",
-   "fav_prob": 0.87,
-   "odds": -950,
-   "home_odds": -950,
-   "away_odds": 640
+   "fav_prob": 0.837,
+   "odds": -670,
+   "home_odds": -670,
+   "away_odds": 490
   },
-  "last_seen": "2027-01-01T01:04:57"
+  "last_seen": "2027-01-01T18:51:01"
  },
  "BOS @ UTA|2027-01-02T02:40": {
   "label": "BOS @ UTA",
@@ -15328,12 +15328,12 @@
   "winner": null,
   "last": {
    "fav": "away",
-   "fav_prob": 0.7258,
-   "odds": -310,
-   "home_odds": 250,
-   "away_odds": -310
+   "fav_prob": 0.7532,
+   "odds": -360,
+   "home_odds": 290,
+   "away_odds": -360
   },
-  "last_seen": "2027-01-01T01:04:57"
+  "last_seen": "2027-01-01T18:51:01"
  },
  "SAS @ WAS|2027-01-01T22:10": {
   "label": "SAS @ WAS",
@@ -15400,12 +15400,12 @@
   "winner": null,
   "last": {
    "fav": "away",
-   "fav_prob": 0.8282,
-   "odds": -620,
-   "home_odds": 460,
-   "away_odds": -620
+   "fav_prob": 0.8152,
+   "odds": -560,
+   "home_odds": 420,
+   "away_odds": -560
   },
-  "last_seen": "2027-01-01T01:04:57"
+  "last_seen": "2027-01-01T18:51:01"
  },
  "LAC @ TOR|2027-01-02T00:40": {
   "label": "LAC @ TOR",
@@ -15454,5 +15454,125 @@
    "away_odds": 180
   },
   "last_seen": "2027-01-01T01:04:57"
+ },
+ "SAC @ PHX|2027-01-03T02:10": {
+  "label": "SAC @ PHX",
+  "home_name": "Phoenix Suns",
+  "away_name": "Sacramento Kings",
+  "start_time": "2027-01-03T02:10:00.000Z",
+  "first_seen": "2027-01-01T18:51:01",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.8499,
+   "odds": -770,
+   "home_odds": -770,
+   "away_odds": 540
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.8499,
+   "odds": -770,
+   "home_odds": -770,
+   "away_odds": 540
+  },
+  "last_seen": "2027-01-01T18:51:01"
+ },
+ "LAL @ CHI|2027-01-03T01:10": {
+  "label": "LAL @ CHI",
+  "home_name": "Chicago Bulls",
+  "away_name": "Los Angeles Lakers",
+  "start_time": "2027-01-03T01:10:00.000Z",
+  "first_seen": "2027-01-01T18:51:01",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.7213,
+   "odds": -300,
+   "home_odds": 245,
+   "away_odds": -300
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.7213,
+   "odds": -300,
+   "home_odds": 245,
+   "away_odds": -300
+  },
+  "last_seen": "2027-01-01T18:51:01"
+ },
+ "MIA @ NOP|2027-01-03T00:10": {
+  "label": "MIA @ NOP",
+  "home_name": "New Orleans Pelicans",
+  "away_name": "Miami Heat",
+  "start_time": "2027-01-03T00:10:00.000Z",
+  "first_seen": "2027-01-01T18:51:01",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.669,
+   "odds": -230,
+   "home_odds": 190,
+   "away_odds": -230
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.669,
+   "odds": -230,
+   "home_odds": 190,
+   "away_odds": -230
+  },
+  "last_seen": "2027-01-01T18:51:01"
+ },
+ "MEM @ CLE|2027-01-02T00:59": {
+  "label": "MEM @ CLE",
+  "home_name": "CLE Cavaliers",
+  "away_name": "MEM Grizzlies",
+  "start_time": "2027-01-02T00:59:00.000Z",
+  "first_seen": "2027-01-01T18:51:01",
+  "first": {
+   "fav": "away",
+   "fav_prob": 0.6794,
+   "odds": -290,
+   "home_odds": 185,
+   "away_odds": -290
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "away",
+   "fav_prob": 0.6794,
+   "odds": -290,
+   "home_odds": 185,
+   "away_odds": -290
+  },
+  "last_seen": "2027-01-01T18:51:01"
+ },
+ "DEN @ CHA|2027-01-02T01:19": {
+  "label": "DEN @ CHA",
+  "home_name": "CHA Hornets",
+  "away_name": "DEN Nuggets",
+  "start_time": "2027-01-02T01:19:00.000Z",
+  "first_seen": "2027-01-01T18:51:01",
+  "first": {
+   "fav": "home",
+   "fav_prob": 0.6663,
+   "odds": -265,
+   "home_odds": -265,
+   "away_odds": 175
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "fav": "home",
+   "fav_prob": 0.6663,
+   "odds": -265,
+   "home_odds": -265,
+   "away_odds": 175
+  },
+  "last_seen": "2027-01-01T18:51:01"
  }
 }

@@ -6479,10 +6479,56 @@
   "outcome": null,
   "winner": null,
   "last": {
-   "home_odds": 460,
-   "away_odds": -620,
-   "home_prob": 0.1718
+   "home_odds": 420,
+   "away_odds": -560,
+   "home_prob": 0.1848
   },
-  "last_seen": "2027-01-01T01:04:58"
+  "last_seen": "2027-01-01T18:51:04"
+ },
+ "MIN @ IND|2027-01-03T00:10": {
+  "label": "MIN @ IND",
+  "home_name": "Indiana Pacers",
+  "away_name": "Minnesota Timberwolves",
+  "start_time": "2027-01-03T00:10:00.000Z",
+  "luck_home": 1.51,
+  "luck_away": -1.73,
+  "bet": "away",
+  "first_seen": "2027-01-01T18:51:04",
+  "first": {
+   "home_odds": 110,
+   "away_odds": -130,
+   "home_prob": 0.4573
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": 110,
+   "away_odds": -130,
+   "home_prob": 0.4573
+  },
+  "last_seen": "2027-01-01T18:51:04"
+ },
+ "MIA @ NOP|2027-01-03T00:10": {
+  "label": "MIA @ NOP",
+  "home_name": "New Orleans Pelicans",
+  "away_name": "Miami Heat",
+  "start_time": "2027-01-03T00:10:00.000Z",
+  "luck_home": -1.38,
+  "luck_away": 1.24,
+  "bet": "home",
+  "first_seen": "2027-01-01T18:51:04",
+  "first": {
+   "home_odds": 190,
+   "away_odds": -230,
+   "home_prob": 0.331
+  },
+  "outcome": null,
+  "winner": null,
+  "last": {
+   "home_odds": 190,
+   "away_odds": -230,
+   "home_prob": 0.331
+  },
+  "last_seen": "2027-01-01T18:51:04"
  }
 }
